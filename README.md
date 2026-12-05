@@ -77,3 +77,7 @@ The paper has not been published yet. Until then, please cite this repository:
   year         = {2026}
 }
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
