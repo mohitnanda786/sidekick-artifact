@@ -4,13 +4,15 @@ import os
 import subprocess
 import sys
 
+from sidekick.targets import module_name
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def crosshair_cover(target, timeout_s):
     """Return a list of argument lists produced by `crosshair cover`."""
     cmd = [sys.executable, "-m", "crosshair", "cover",
-           f"bench.{target}.entry",
+           f"{module_name(target)}.entry",
            "--coverage_type=path",
            "--example_output_format=arg_dictionary",
            "--per_condition_timeout", str(max(1.0, timeout_s - 2)),

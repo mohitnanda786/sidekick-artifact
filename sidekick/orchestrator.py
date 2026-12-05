@@ -30,11 +30,38 @@ def write_input(corpus, data, prefix):
     return False
 
 
+def run_symbolic_only(target, budget, outdir, corpus, t0, first_timeout=12.0):
+    """Baseline: CrossHair alone, re-run with doubling time limits until the budget is spent."""
+    events, timeout = [], first_timeout
+    while True:
+        remaining = budget - (time.time() - t0)
+        if remaining < 3:
+            break
+        tlim = min(timeout, remaining - 2)
+        s = time.time()
+        examples = crosshair_cover(target, tlim)
+        added = sum(write_input(corpus, encode(ex), "sym-") for ex in examples)
+        events.append({"t": s - t0, "dur": time.time() - s, "examples": len(examples), "added": added})
+        timeout *= 2
+    return events
+
+
 def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_rounds=3):
     corpus = os.path.join(outdir, "corpus")
     os.makedirs(corpus, exist_ok=True)
-    n = len(load(target).FIELDS)
+    mod = load(target)
+    n = len(mod.FIELDS)
     write_input(corpus, encode([""] * n), "seed-")
+    for s in getattr(mod, "SEEDS", []):  # valid inputs a developer would supply (real-code targets)
+        write_input(corpus, encode(s), "seed-")
+    if mode == "symbolic":
+        t0 = time.time()
+        events = run_symbolic_only(target, budget, outdir, corpus, t0)
+        meta = {"target": target, "mode": mode, "budget": budget, "seed": seed,
+                "t0": t0, "t_end": time.time(), "symbolic_rounds": events}
+        with open(os.path.join(outdir, "meta.json"), "w") as f:
+            json.dump(meta, f, indent=1)
+        return meta
     log = open(os.path.join(outdir, "atheris.log"), "w")
     t0 = time.time()
     proc = subprocess.Popen(
@@ -74,7 +101,7 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("target")
-    ap.add_argument("mode", choices=["fuzz", "sidekick"])
+    ap.add_argument("mode", choices=["fuzz", "sidekick", "symbolic"])
     ap.add_argument("--budget", type=int, default=60)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", required=True)

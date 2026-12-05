@@ -1,0 +1,18 @@
+{
+ "target": "rc_gh_rswift_authoriser",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796471155.6625621,
+ "t_end": 1796471172.1156373,
+ "symbolic_rounds": [
+  {
+   "t": 5.506117820739746,
+   "dur": 10.446501016616821,
+   "examples": 223,
+   "added": 205
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

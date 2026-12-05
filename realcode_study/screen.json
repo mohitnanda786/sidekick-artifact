@@ -1,0 +1,2435 @@
+{
+ "asn1crypto": {
+  "files": 23,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "asttokens": {
+  "files": 7,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "asttokens/mark_tokens.py",
+    "line": 310,
+    "expr": "first_token == child_first"
+   },
+   {
+    "file": "asttokens/util.py",
+    "line": 90,
+    "expr": "token.type == tok_type"
+   },
+   {
+    "file": "asttokens/util.py",
+    "line": 90,
+    "expr": "token.string == tok_str"
+   }
+  ]
+ },
+ "atlassian-jwt-auth": {
+  "files": 56,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "atlassian_jwt_auth/frameworks/common/utils.py",
+    "line": 26,
+    "expr": "hash(self) == hash(other)"
+   }
+  ]
+ },
+ "auth0-python": {
+  "files": 4498,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "auth0/authentication/token_verifier.py",
+    "line": 397,
+    "expr": "payload['nonce'] != nonce"
+   }
+  ]
+ },
+ "authlib": {
+  "files": 215,
+  "ct_uses": 7,
+  "eq_hits": [
+   {
+    "file": "authlib/oidc/core/claims.py",
+    "line": 85,
+    "expr": "nonce_value != self['nonce']"
+   },
+   {
+    "file": "authlib/jose/rfc7517/key_set.py",
+    "line": 46,
+    "expr": "designed_use != _use"
+   },
+   {
+    "file": "authlib/jose/rfc7517/key_set.py",
+    "line": 50,
+    "expr": "designed_alg != _alg"
+   },
+   {
+    "file": "authlib/integrations/sqla_oauth2/client_mixin.py",
+    "line": 137,
+    "expr": "self.token_endpoint_auth_method == method"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/client_auth.py",
+    "line": 110,
+    "expr": "self.signature_type == SIGNATURE_TYPE_HEADER"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/client_auth.py",
+    "line": 173,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/client_auth.py",
+    "line": 112,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/client_auth.py",
+    "line": 117,
+    "expr": "self.signature_type == SIGNATURE_TYPE_QUERY"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/base_server.py",
+    "line": 51,
+    "expr": "request.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "authlib/oauth1/rfc5849/models.py",
+    "line": 106,
+    "expr": "self.get('oauth_verifier') == verifier"
+   },
+   {
+    "file": "authlib/oauth2/rfc7636/challenge.py",
+    "line": 25,
+    "expr": "code_verifier == code_challenge"
+   },
+   {
+    "file": "authlib/oauth2/rfc7636/challenge.py",
+    "line": 30,
+    "expr": "create_s256_code_challenge(code_verifier) == code_challenge"
+   }
+  ]
+ },
+ "authres": {
+  "files": 11,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "authres-1.2.0/authres/dkim_b.py",
+    "line": 56,
+    "expr": "self.header_d != signature_d"
+   },
+   {
+    "file": "authres-1.2.0/authres/dkim_b.py",
+    "line": 65,
+    "expr": "self.header_b == signature_b"
+   },
+   {
+    "file": "authres-1.2.0/authres/core.py",
+    "line": 267,
+    "expr": "self.header_d == signature_d"
+   },
+   {
+    "file": "authres-1.2.0/authres/core.py",
+    "line": 303,
+    "expr": "self.header_d == signature_d"
+   },
+   {
+    "file": "authres-1.2.0/authres/core.py",
+    "line": 272,
+    "expr": "self.header_d == signature_d"
+   },
+   {
+    "file": "authres-1.2.0/authres/core.py",
+    "line": 272,
+    "expr": "self.header_a == signature_a"
+   }
+  ]
+ },
+ "authzed": {
+  "files": 38,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "aws-bedrock-token-generator": {
+  "files": 2,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "aws-cryptographic-material-providers": {
+  "files": 99,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 204,
+    "expr": "self.signature == __o.signature"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 204,
+    "expr": "self.symmetricSignature == __o.symmetricSignature"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 457,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 476,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 495,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 533,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 552,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 571,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 590,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 609,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 628,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 647,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 986,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 1250,
+    "expr": "self.signingKey == __o.signingKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 1250,
+    "expr": "self.symmetricSigningKeys == __o.symmetricSigningKeys"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 1597,
+    "expr": "self.hmac == __o.hmac"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyMaterialProvidersTypes.py",
+    "line": 1657,
+    "expr": "self.signingKey == __o.signingKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsKmsEcdhKeyring.py",
+    "line": 131,
+    "expr": "d_4_deriveSharedSecretResponse_.KeyAgreementAlgorithm.value == ComAmazonawsKmsTypes.KeyAgreementAlgorithmSpec_ECDH()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsKmsEcdhKeyring.py",
+    "line": 131,
+    "expr": "d_4_deriveSharedSecretResponse_.KeyId.value == senderAwsKmsKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyKeyStoreOperations.py",
+    "line": 309,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 110,
+    "expr": "kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__512()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 159,
+    "expr": "a.signature.ECDSA.curve == AwsCryptographyPrimitivesTypes.ECDSASignatureAlgorithm_ECDSA__P384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 148,
+    "expr": "a.signature.ECDSA.curve == AwsCryptographyPrimitivesTypes.ECDSASignatureAlgorithm_ECDSA__P256()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 151,
+    "expr": "a.signature.ECDSA.curve == AwsCryptographyPrimitivesTypes.ECDSASignatureAlgorithm_ECDSA__P384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 154,
+    "expr": "a.signature.ECDSA.curve == AwsCryptographyPrimitivesTypes.ECDSASignatureAlgorithm_ECDSA__P384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 139,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__256()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 142,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__256()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 145,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__256()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 157,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__512()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 159,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__512()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 148,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__256()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 151,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 154,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 171,
+    "expr": "a.signature.ECDSA.curve == AwsCryptographyPrimitivesTypes.ECDSASignatureAlgorithm_ECDSA__P384()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 169,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__512()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AlgorithmSuites.py",
+    "line": 171,
+    "expr": "a.kdf.HKDF.hmac == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__512()"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 162,
+    "expr": "d_2_suite_.signature.is_ECDSA == (default__.EC__PUBLIC__KEY__FIELD in input.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 115,
+    "expr": "d_3_suite_.signature.is_ECDSA == (input.signingKey.is_Some and input.verificationKey.is_Some)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 166,
+    "expr": "d_2_suite_.signature.is_None == (default__.EC__PUBLIC__KEY__FIELD not in input.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 315,
+    "expr": "(not d_0_suite_.signature.is_None) == (default__.EC__PUBLIC__KEY__FIELD in pat_let_tv4_.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 315,
+    "expr": "pat_let_tv5_.plaintextDataKey.is_Some == pat_let_tv6_.symmetricSigningKey.is_Some"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 119,
+    "expr": "d_3_suite_.signature.is_None == (input.signingKey.is_None and input.verificationKey.is_None)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 234,
+    "expr": "(not d_0_suite_.signature.is_None) == (default__.EC__PUBLIC__KEY__FIELD in pat_let_tv7_.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 278,
+    "expr": "symmetricSigningKeysToAdd.is_None == encryptionMaterials.algorithmSuite.symmetricSignature.is_None"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 315,
+    "expr": "d_0_suite_.signature.is_ECDSA == pat_let_tv3_.verificationKey.is_Some"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 334,
+    "expr": "symmetricSigningKey.is_Some == (not decryptionMaterials.algorithmSuite.symmetricSignature.is_None)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 203,
+    "expr": "newMat.signingKey == oldMat.signingKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 234,
+    "expr": "d_0_suite_.signature.is_ECDSA == pat_let_tv6_.signingKey.is_Some"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 315,
+    "expr": "(not d_0_suite_.signature.is_None) == (default__.EC__PUBLIC__KEY__FIELD in pat_let_tv2_.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 234,
+    "expr": "(not d_0_suite_.signature.is_None) == (default__.EC__PUBLIC__KEY__FIELD in pat_let_tv5_.encryptionContext)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 282,
+    "expr": "symmetricSigningKeysToAdd.is_Some == (not encryptionMaterials.algorithmSuite.symmetricSignature.is_None)"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 338,
+    "expr": "symmetricSigningKey.is_None == decryptionMaterials.algorithmSuite.symmetricSignature.is_None"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/Materials.py",
+    "line": 234,
+    "expr": "d_0_suite_.signature.is_None == pat_let_tv0_.signingKey.is_None"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/EdkWrapping.py",
+    "line": 237,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/EdkWrapping.py",
+    "line": 245,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/EdkWrapping.py",
+    "line": 264,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyKeyStoreTypes.py",
+    "line": 117,
+    "expr": "self.hmacKeys == __o.hmacKeys"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyKeyStoreTypes.py",
+    "line": 370,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/AwsCryptographyKeyStoreTypes.py",
+    "line": 420,
+    "expr": "self.grantTokens == __o.grantTokens"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/IntermediateKeyWrapping.py",
+    "line": 402,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/IntermediateKeyWrapping.py",
+    "line": 421,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/IntermediateKeyWrapping.py",
+    "line": 440,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   },
+   {
+    "file": "aws_cryptographic_material_providers/internaldafny/generated/IntermediateKeyWrapping.py",
+    "line": 478,
+    "expr": "self.symmetricSigningKey == __o.symmetricSigningKey"
+   }
+  ]
+ },
+ "aws-cryptography-internal-dynamodb": {
+  "files": 15,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 1119,
+    "expr": "self.Code == __o.Code"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 1422,
+    "expr": "self.Code == __o.Code"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 1899,
+    "expr": "self.ContributorInsightsStatus == __o.ContributorInsightsStatus"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 2483,
+    "expr": "self.ContributorInsightsRuleList == __o.ContributorInsightsRuleList"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 2483,
+    "expr": "self.ContributorInsightsStatus == __o.ContributorInsightsStatus"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 3284,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 3303,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 3322,
+    "expr": "self.ClientRequestToken == __o.ClientRequestToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 3390,
+    "expr": "self.ClientToken == __o.ClientToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 3505,
+    "expr": "self.ClientToken == __o.ClientToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4072,
+    "expr": "self.ClientToken == __o.ClientToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4091,
+    "expr": "self.ClientToken == __o.ClientToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4593,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4625,
+    "expr": "self.ContributorInsightsSummaries == __o.ContributorInsightsSummaries"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4625,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4644,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4676,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4733,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4765,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4835,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 4854,
+    "expr": "self.NextToken == __o.NextToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 7150,
+    "expr": "self.ClientRequestToken == __o.ClientRequestToken"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 7264,
+    "expr": "self.ContributorInsightsAction == __o.ContributorInsightsAction"
+   },
+   {
+    "file": "aws_cryptography_internal_dynamodb/internaldafny/generated/ComAmazonawsDynamodbTypes.py",
+    "line": 7283,
+    "expr": "self.ContributorInsightsStatus == __o.ContributorInsightsStatus"
+   }
+  ]
+ },
+ "aws-cryptography-internal-kms": {
+  "files": 13,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 758,
+    "expr": "self.KeyStorePassword == __o.KeyStorePassword"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 796,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 815,
+    "expr": "self.GrantToken == __o.GrantToken"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1232,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1349,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1368,
+    "expr": "self.SharedSecret == __o.SharedSecret"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1425,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1635,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1706,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1744,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1782,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1820,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1858,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 1877,
+    "expr": "self.Mac == __o.Mac"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 2029,
+    "expr": "self.ImportToken == __o.ImportToken"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 2048,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 2067,
+    "expr": "self.SigningAlgorithms == __o.SigningAlgorithms"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 2366,
+    "expr": "self.ImportToken == __o.ImportToken"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 2514,
+    "expr": "self.SigningAlgorithms == __o.SigningAlgorithms"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3437,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3524,
+    "expr": "self.GrantToken == __o.GrantToken"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3824,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3824,
+    "expr": "self.SigningAlgorithm == __o.SigningAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3843,
+    "expr": "self.Signature == __o.Signature"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 3843,
+    "expr": "self.SigningAlgorithm == __o.SigningAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4137,
+    "expr": "self.KeyStorePassword == __o.KeyStorePassword"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4216,
+    "expr": "self.Mac == __o.Mac"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4216,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4254,
+    "expr": "self.Signature == __o.Signature"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4254,
+    "expr": "self.SigningAlgorithm == __o.SigningAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4254,
+    "expr": "self.GrantTokens == __o.GrantTokens"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4273,
+    "expr": "self.SignatureValid == __o.SignatureValid"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4273,
+    "expr": "self.SigningAlgorithm == __o.SigningAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_internal_kms/internaldafny/generated/ComAmazonawsKmsTypes.py",
+    "line": 4388,
+    "expr": "self.RawSecretAccessKey == __o.RawSecretAccessKey"
+   }
+  ]
+ },
+ "aws-cryptography-internal-primitives": {
+  "files": 41,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/KdfCtr.py",
+    "line": 75,
+    "expr": "input.digestAlgorithm == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__256()"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/KdfCtr.py",
+    "line": 75,
+    "expr": "input.digestAlgorithm == AwsCryptographyPrimitivesTypes.DigestAlgorithm_SHA__384()"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 122,
+    "expr": "self.nonceLength == __o.nonceLength"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 217,
+    "expr": "self.nonce == __o.nonce"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 429,
+    "expr": "self.sharedSecret == __o.sharedSecret"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 492,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 637,
+    "expr": "self.signatureAlgorithm == __o.signatureAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 637,
+    "expr": "self.signingKey == __o.signingKey"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 656,
+    "expr": "self.signatureAlgorithm == __o.signatureAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 656,
+    "expr": "self.signature == __o.signature"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 713,
+    "expr": "self.signatureAlgorithm == __o.signatureAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 732,
+    "expr": "self.signatureAlgorithm == __o.signatureAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 732,
+    "expr": "self.signingKey == __o.signingKey"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 884,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 903,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 922,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 941,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 960,
+    "expr": "self.digestAlgorithm == __o.digestAlgorithm"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/AwsCryptographyPrimitivesTypes.py",
+    "line": 960,
+    "expr": "self.nonce == __o.nonce"
+   },
+   {
+    "file": "aws_cryptography_primitives/internaldafny/generated/Signature.py",
+    "line": 148,
+    "expr": "self.signingKey == __o.signingKey"
+   }
+  ]
+ },
+ "aws-cryptography-internal-standard-library": {
+  "files": 121,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "smithy_dafny_standard_library/internaldafny/generated/JSON_Grammar.py",
+    "line": 446,
+    "expr": "self.sign == __o.sign"
+   },
+   {
+    "file": "smithy_python/_private/__init__.py",
+    "line": 140,
+    "expr": "self.password == other.password"
+   }
+  ]
+ },
+ "aws-requests-auth": {
+  "files": 3,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "azure-mgmt-authorization": {
+  "files": 546,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "bcrypt": {
+  "files": 1,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "crypto": {
+  "files": 8,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "cryptography": {
+  "files": 78,
+  "ct_uses": 7,
+  "eq_hits": [
+   {
+    "file": "cryptography/hazmat/primitives/hashes.py",
+    "line": 251,
+    "expr": "self._digest_size == other._digest_size"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/hashes.py",
+    "line": 279,
+    "expr": "self._digest_size == other._digest_size"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/hashes.py",
+    "line": 318,
+    "expr": "self._digest_size == other._digest_size"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/hashes.py",
+    "line": 341,
+    "expr": "self._digest_size == other._digest_size"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/_modes.py",
+    "line": 92,
+    "expr": "len(nonce) * 8 != algorithm.block_size"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1160,
+    "expr": "self._sig_type == _SSH_MLDSA44_ED25519"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1279,
+    "expr": "sig_type == _SSH_DSA"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1195,
+    "expr": "self._inner_sig_type == _SSH_RSA"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1290,
+    "expr": "sig_type == _SSH_RSA"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1293,
+    "expr": "sig_type != _SSH_RSA"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1293,
+    "expr": "inner_sig_type != sig_type"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1197,
+    "expr": "self._inner_sig_type == _SSH_RSA_SHA256"
+   },
+   {
+    "file": "cryptography/hazmat/primitives/serialization/ssh.py",
+    "line": 1200,
+    "expr": "self._inner_sig_type == _SSH_RSA_SHA512"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 1990,
+    "expr": "self._signed_certificate_timestamps == other._signed_certificate_timestamps"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 2031,
+    "expr": "self._signed_certificate_timestamps == other._signed_certificate_timestamps"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 2052,
+    "expr": "self.nonce == other.nonce"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 1330,
+    "expr": "self.digital_signature == other.digital_signature"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 1335,
+    "expr": "self.key_cert_sign == other.key_cert_sign"
+   },
+   {
+    "file": "cryptography/x509/extensions.py",
+    "line": 1336,
+    "expr": "self.crl_sign == other.crl_sign"
+   }
+  ]
+ },
+ "curated-tokenizers": {
+  "files": 9,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "dj-rest-auth": {
+  "files": 41,
+  "ct_uses": 1,
+  "eq_hits": [
+   {
+    "file": "dj_rest_auth-7.2.0/dj_rest_auth/models.py",
+    "line": 19,
+    "expr": "token_model == DefaultTokenModel"
+   },
+   {
+    "file": "dj_rest_auth-7.2.0/dj_rest_auth/registration/serializers.py",
+    "line": 260,
+    "expr": "data['password1'] != data['password2']"
+   }
+  ]
+ },
+ "django-allauth": {
+  "files": 862,
+  "ct_uses": 10,
+  "eq_hits": [
+   {
+    "file": "allauth/socialaccount/models.py",
+    "line": 226,
+    "expr": "token.account == account"
+   },
+   {
+    "file": "allauth/socialaccount/providers/oauth/oauth1_auth.py",
+    "line": 105,
+    "expr": "self.client.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "allauth/socialaccount/providers/facebook/flows.py",
+    "line": 107,
+    "expr": "auth_nonce == info.get('auth_nonce')"
+   },
+   {
+    "file": "allauth/headless/mfa/views.py",
+    "line": 285,
+    "expr": "self.stage.key != PasskeySignupStage.key"
+   },
+   {
+    "file": "allauth/headless/tokens/views.py",
+    "line": 25,
+    "expr": "next_refresh_token == refresh_token"
+   },
+   {
+    "file": "allauth/headless/tokens/strategies/jwt/internal.py",
+    "line": 114,
+    "expr": "sub != token['sub']"
+   },
+   {
+    "file": "allauth/headless/tokens/strategies/jwt/internal.py",
+    "line": 203,
+    "expr": "payload.get('token_use') != use"
+   },
+   {
+    "file": "allauth/headless/internal/sessionkit.py",
+    "line": 41,
+    "expr": "hdr_token != new_token"
+   },
+   {
+    "file": "allauth/account/forms.py",
+    "line": 53,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "allauth/account/forms.py",
+    "line": 508,
+    "expr": "self.cleaned_data['password1'] != self.cleaned_data['password2']"
+   },
+   {
+    "file": "allauth/mfa/webauthn/internal/flows.py",
+    "line": 117,
+    "expr": "(record.get('method'), record.get('type'), record.get('passwordless')) == ('mfa', 'webauthn', True)"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/clientkit.py",
+    "line": 152,
+    "expr": "parsed_origin.password != parsed_allowed_origin.password"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+    "line": 40,
+    "expr": "authorized_device_code != (client_id, code)"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+    "line": 275,
+    "expr": "redirect_uri == code_token.get_redirect_uri()"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+    "line": 501,
+    "expr": "context.request.GET.get('access_token') == token"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+    "line": 356,
+    "expr": "refresh_token_hash == rt.hash"
+   },
+   {
+    "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+    "line": 366,
+    "expr": "refresh_token_hash != rt.hash"
+   }
+  ]
+ },
+ "django-oauth-toolkit": {
+  "files": 70,
+  "ct_uses": 2,
+  "eq_hits": [
+   {
+    "file": "oauth2_provider/oauth2_validators.py",
+    "line": 1237,
+    "expr": "_t != token_type"
+   },
+   {
+    "file": "oauth2_provider/oauth2_validators.py",
+    "line": 981,
+    "expr": "request.resource != refresh_token_instance.resource"
+   },
+   {
+    "file": "oauth2_provider/views/oidc.py",
+    "line": 415,
+    "expr": "token_user != self.request.user"
+   },
+   {
+    "file": "oauth2_provider/views/oidc.py",
+    "line": 340,
+    "expr": "id_token.application.client_id != client_id"
+   }
+  ]
+ },
+ "django-otp": {
+  "files": 53,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "django_otp/oath.py",
+    "line": 195,
+    "expr": "self.token() == token"
+   },
+   {
+    "file": "django_otp/models.py",
+    "line": 313,
+    "expr": "token == self.token"
+   },
+   {
+    "file": "django_otp/plugins/otp_hotp/models.py",
+    "line": 89,
+    "expr": "hotp(key, counter, self.digits) == token"
+   }
+  ]
+ },
+ "django-two-factor-auth": {
+  "files": 82,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "two_factor/forms.py",
+    "line": 88,
+    "expr": "totp(key, self.step, t0, self.digits, self.drift + offset) == token"
+   },
+   {
+    "file": "two_factor/plugins/registry.py",
+    "line": 90,
+    "expr": "method.code == registered_method.code"
+   },
+   {
+    "file": "two_factor/plugins/registry.py",
+    "line": 96,
+    "expr": "m.code != code"
+   },
+   {
+    "file": "two_factor/plugins/registry.py",
+    "line": 100,
+    "expr": "meth.code == code"
+   },
+   {
+    "file": "two_factor/plugins/phonenumber/method.py",
+    "line": 15,
+    "expr": "device.method == self.code"
+   },
+   {
+    "file": "two_factor/plugins/phonenumber/models.py",
+    "line": 59,
+    "expr": "totp(self.bin_key, drift=drift, digits=totp_digits()) == token"
+   }
+  ]
+ },
+ "djangorestframework-api-key": {
+  "files": 12,
+  "ct_uses": 2,
+  "eq_hits": []
+ },
+ "djangorestframework-simplejwt": {
+  "files": 31,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "rest_framework_simplejwt/tokens.py",
+    "line": 141,
+    "expr": "self.token_type != token_type"
+   },
+   {
+    "file": "rest_framework_simplejwt/authentication.py",
+    "line": 142,
+    "expr": "validated_token.get(api_settings.REVOKE_TOKEN_CLAIM) != get_md5_hash_password(user.password)"
+   }
+  ]
+ },
+ "flask-bcrypt": {
+  "files": 1,
+  "ct_uses": 1,
+  "eq_hits": []
+ },
+ "flask-httpauth": {
+  "files": 1,
+  "ct_uses": 4,
+  "eq_hits": []
+ },
+ "flask-jwt-extended": {
+  "files": 10,
+  "ct_uses": 2,
+  "eq_hits": []
+ },
+ "gcloud-aio-auth": {
+  "files": 6,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "google-auth": {
+  "files": 78,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "google/auth/_default.py",
+    "line": 456,
+    "expr": "info.get('subject_token_type') == _AWS_SUBJECT_TOKEN_TYPE"
+   },
+   {
+    "file": "google/auth/external_account.py",
+    "line": 172,
+    "expr": "self._token_url == _DEFAULT_TOKEN_URL"
+   }
+  ]
+ },
+ "google-auth-httplib2": {
+  "files": 1,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "google-auth-oauthlib": {
+  "files": 6,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "google-auth-stubs": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "httpx-auth": {
+  "files": 16,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "httpx-oauth": {
+  "files": 20,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "intuit-oauth": {
+  "files": 7,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "intuitlib/utils.py",
+    "line": 156,
+    "expr": "id_token_payload['iss'] != intuit_issuer"
+   },
+   {
+    "file": "intuitlib/utils.py",
+    "line": 158,
+    "expr": "id_token_payload['aud'][0] != client_id"
+   }
+  ]
+ },
+ "itsdangerous": {
+  "files": 8,
+  "ct_uses": 1,
+  "eq_hits": []
+ },
+ "josepy": {
+  "files": 10,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "joserfc": {
+  "files": 55,
+  "ct_uses": 2,
+  "eq_hits": [
+   {
+    "file": "joserfc/_keys.py",
+    "line": 210,
+    "expr": "designed_use != _use"
+   },
+   {
+    "file": "joserfc/_keys.py",
+    "line": 214,
+    "expr": "designed_alg != _alg"
+   },
+   {
+    "file": "joserfc/_rfc7517/models.py",
+    "line": 221,
+    "expr": "designed_use != use"
+   },
+   {
+    "file": "joserfc/_rfc7517/models.py",
+    "line": 231,
+    "expr": "designed_alg != alg"
+   }
+  ]
+ },
+ "json-stream-rs-tokenizer": {
+  "files": 6,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "json_stream_rs_tokenizer/__init__.py",
+    "line": 48,
+    "expr": "x[0] == TokenType.Number"
+   }
+  ]
+ },
+ "jwcrypto": {
+  "files": 11,
+  "ct_uses": 2,
+  "eq_hits": [
+   {
+    "file": "jwcrypto/jwt.py",
+    "line": 781,
+    "expr": "self.token == other.token"
+   }
+  ]
+ },
+ "jwt": {
+  "files": 8,
+  "ct_uses": 2,
+  "eq_hits": []
+ },
+ "keyrings.google-artifactregistry-auth": {
+  "files": 3,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "keystoneauth1": {
+  "files": 154,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "keystoneauth1/loading/opts.py",
+    "line": 126,
+    "expr": "self.secret == other.secret"
+   }
+  ]
+ },
+ "microsoft-agents-authentication-msal": {
+  "files": 7,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "microsoft_agents/authentication/msal/msal_auth.py",
+    "line": 351,
+    "expr": "self._msal_configuration.auth_type == AuthTypes.client_secret"
+   }
+  ]
+ },
+ "microsoft-kiota-authentication-azure": {
+  "files": 5,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "msoffcrypto-tool": {
+  "files": 19,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "msoffcrypto/method/ecma376_agile.py",
+    "line": 466,
+    "expr": "acutal_hash == expected_hash"
+   },
+   {
+    "file": "msoffcrypto/method/ecma376_agile.py",
+    "line": 497,
+    "expr": "hmacValue == actualHmac"
+   },
+   {
+    "file": "msoffcrypto/method/ecma376_standard.py",
+    "line": 54,
+    "expr": "expected_hash == verifierHash"
+   },
+   {
+    "file": "msoffcrypto/method/xor_obfuscation.py",
+    "line": 213,
+    "expr": "verifier ^ 52811 == verificationBytes"
+   },
+   {
+    "file": "msoffcrypto/method/rc4.py",
+    "line": 70,
+    "expr": "hash == verfiferHash"
+   },
+   {
+    "file": "msoffcrypto/method/rc4_cryptoapi.py",
+    "line": 64,
+    "expr": "hash == verfiferHash"
+   }
+  ]
+ },
+ "ntlm-auth": {
+  "files": 12,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "ntlm_auth/messages.py",
+    "line": 245,
+    "expr": "self.signature == NTLM_SIGNATURE"
+   }
+  ]
+ },
+ "oauth2client": {
+  "files": 33,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "oauth2client/client.py",
+    "line": 756,
+    "expr": "new_cred.access_token != self.access_token"
+   }
+  ]
+ },
+ "oauthlib": {
+  "files": 75,
+  "ct_uses": 9,
+  "eq_hits": [
+   {
+    "file": "oauthlib/oauth1/rfc5849/__init__.py",
+    "line": 161,
+    "expr": "self.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/__init__.py",
+    "line": 247,
+    "expr": "self.signature_type == SIGNATURE_TYPE_AUTH_HEADER"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/__init__.py",
+    "line": 250,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/__init__.py",
+    "line": 256,
+    "expr": "self.signature_type == SIGNATURE_TYPE_QUERY"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/__init__.py",
+    "line": 333,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 189,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA1"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 224,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA1"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 191,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA256"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 227,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA256"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 193,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA512"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 230,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA512"
+   },
+   {
+    "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+    "line": 233,
+    "expr": "request.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+    "line": 437,
+    "expr": "token_placement == AUTH_HEADER"
+   },
+   {
+    "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+    "line": 537,
+    "expr": "token_placement != AUTH_HEADER"
+   },
+   {
+    "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+    "line": 440,
+    "expr": "token_placement == URI_QUERY"
+   },
+   {
+    "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+    "line": 443,
+    "expr": "token_placement == BODY"
+   }
+  ]
+ },
+ "onepassword-sdk": {
+  "files": 18,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "onepassword_sdk-0.5.0.data/purelib/onepassword/__init__.py",
+    "line": 46,
+    "expr": "inspect.getmodule(obj) == sys.modules['onepassword.errors']"
+   },
+   {
+    "file": "onepassword_sdk-0.5.0.data/purelib/onepassword/__init__.py",
+    "line": 35,
+    "expr": "inspect.getmodule(obj) == sys.modules['onepassword.types']"
+   }
+  ]
+ },
+ "oscrypto": {
+  "files": 73,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "oscrypto/_ecdsa.py",
+    "line": 465,
+    "expr": "r != hash_point.x % n"
+   },
+   {
+    "file": "oscrypto/_openssl/tls.py",
+    "line": 636,
+    "expr": "info == unknown_hash_algo_info"
+   }
+  ]
+ },
+ "passlib": {
+  "files": 61,
+  "ct_uses": 18,
+  "eq_hits": [
+   {
+    "file": "passlib/handlers/sun_md5_crypt.py",
+    "line": 287,
+    "expr": "chk_idx == len(hash) - 1"
+   },
+   {
+    "file": "passlib/handlers/scram.py",
+    "line": 292,
+    "expr": "alg != norm_hash_name(alg, 'iana')"
+   },
+   {
+    "file": "passlib/crypto/digest.py",
+    "line": 296,
+    "expr": "name != digest"
+   },
+   {
+    "file": "passlib/crypto/digest.py",
+    "line": 513,
+    "expr": "hash.name != self.name"
+   },
+   {
+    "file": "passlib/ext/django/utils.py",
+    "line": 900,
+    "expr": "salt != _GEN_SALT_SIGNAL"
+   },
+   {
+    "file": "passlib/ext/django/utils.py",
+    "line": 272,
+    "expr": "hasher.algorithm == django_name"
+   }
+  ]
+ },
+ "pwned-passwords-django": {
+  "files": 5,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "pycrypto": {
+  "files": 102,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "pycrypto-2.6.1/lib/Crypto/Cipher/PKCS1_OAEP.py",
+    "line": 220,
+    "expr": "lHash1 != lHash"
+   }
+  ]
+ },
+ "pycryptodome": {
+  "files": 248,
+  "ct_uses": 34,
+  "eq_hits": [
+   {
+    "file": "Crypto/Signature/pkcs1_15.py",
+    "line": 70,
+    "expr": "em_int != self._key._encrypt(bytes_to_long(signature))"
+   },
+   {
+    "file": "Crypto/Signature/mldsa.py",
+    "line": 160,
+    "expr": "msg_or_hash._pk != self._key.pk"
+   },
+   {
+    "file": "Crypto/Signature/DSS.py",
+    "line": 234,
+    "expr": "nonce != -1"
+   },
+   {
+    "file": "Crypto/Signature/pss.py",
+    "line": 116,
+    "expr": "em_int != self._key._encrypt(bytes_to_long(signature))"
+   },
+   {
+    "file": "Crypto/Protocol/KDF.py",
+    "line": 772,
+    "expr": "password.find(bytes([0])[0]) != -1"
+   },
+   {
+    "file": "Crypto/Util/_raw_api_ffi_build.py",
+    "line": 153,
+    "expr": "[getattr(t, 'id', None) for t in stmt.targets] == ['cdecl_digests']"
+   },
+   {
+    "file": "Crypto/Hash/KMAC128.py",
+    "line": 103,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Crypto/Hash/keccak.py",
+    "line": 212,
+    "expr": "(digest_bytes, digest_bits) == (None, None)"
+   },
+   {
+    "file": "Crypto/Hash/BLAKE2b.py",
+    "line": 142,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Crypto/Hash/BLAKE2s.py",
+    "line": 142,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Crypto/PublicKey/MLDSA.py",
+    "line": 541,
+    "expr": "sig_len != self._ps.sig_len"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 125,
+    "expr": "h.digest_size == digest_size"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 142,
+    "expr": "h1.digest() == h2.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 154,
+    "expr": "h1.digest() == h2.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 169,
+    "expr": "h1.digest() == h2.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 180,
+    "expr": "h1.digest() == h2.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 207,
+    "expr": "result == h.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 208,
+    "expr": "hexlify(result).decode('ascii') == h.hexdigest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 223,
+    "expr": "result == h.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 224,
+    "expr": "hexlify(result).decode('ascii') == h.hexdigest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 119,
+    "expr": "expected == binascii.b2a_hex(module.digest(data, **extra_params))"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 123,
+    "expr": "module.digest_size == digest_size"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 234,
+    "expr": "h3.digest() == result"
+   },
+   {
+    "file": "Crypto/SelfTest/Hash/common.py",
+    "line": 238,
+    "expr": "h.digest() == h2.digest()"
+   },
+   {
+    "file": "Crypto/SelfTest/Cipher/common.py",
+    "line": 142,
+    "expr": "vector.mac == mac"
+   },
+   {
+    "file": "Crypto/SelfTest/Cipher/common.py",
+    "line": 156,
+    "expr": "vector.mac == mac"
+   },
+   {
+    "file": "Crypto/Cipher/_mode_ctr.py",
+    "line": 449,
+    "expr": "(nonce, initial_value) != (None, None)"
+   }
+  ]
+ },
+ "pycryptodomex": {
+  "files": 206,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "Cryptodome/Signature/pkcs1_15.py",
+    "line": 83,
+    "expr": "em_int != pow(bytes_to_long(signature), self._key.e, self._key.n)"
+   },
+   {
+    "file": "Cryptodome/Signature/DSS.py",
+    "line": 224,
+    "expr": "nonce != -1"
+   },
+   {
+    "file": "Cryptodome/Signature/pss.py",
+    "line": 113,
+    "expr": "em_int != pow(bytes_to_long(signature), self._key.e, self._key.n)"
+   },
+   {
+    "file": "Cryptodome/Protocol/KDF.py",
+    "line": 527,
+    "expr": "password.find(bchr(0)[0]) != -1"
+   },
+   {
+    "file": "Cryptodome/Hash/KMAC128.py",
+    "line": 114,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/Poly1305.py",
+    "line": 156,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/CMAC.py",
+    "line": 241,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/keccak.py",
+    "line": 171,
+    "expr": "(None, None) == (digest_bytes, digest_bits)"
+   },
+   {
+    "file": "Cryptodome/Hash/BLAKE2b.py",
+    "line": 229,
+    "expr": "(None, None) == (digest_bytes, digest_bits)"
+   },
+   {
+    "file": "Cryptodome/Hash/BLAKE2b.py",
+    "line": 167,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/TupleHash128.py",
+    "line": 123,
+    "expr": "(None, None) == (digest_bytes, digest_bits)"
+   },
+   {
+    "file": "Cryptodome/Hash/BLAKE2s.py",
+    "line": 229,
+    "expr": "(None, None) == (digest_bytes, digest_bits)"
+   },
+   {
+    "file": "Cryptodome/Hash/BLAKE2s.py",
+    "line": 167,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/HMAC.py",
+    "line": 189,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Hash/TupleHash256.py",
+    "line": 57,
+    "expr": "(None, None) == (digest_bytes, digest_bits)"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_siv.py",
+    "line": 256,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_ocb.py",
+    "line": 447,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_ctr.py",
+    "line": 325,
+    "expr": "(nonce, initial_value) != (None, None)"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_ccm.py",
+    "line": 558,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_eax.py",
+    "line": 308,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Cipher/_mode_gcm.py",
+    "line": 508,
+    "expr": "mac1.digest() != mac2.digest()"
+   },
+   {
+    "file": "Cryptodome/Cipher/ChaCha20_Poly1305.py",
+    "line": 233,
+    "expr": "mac1.digest() != mac2.digest()"
+   }
+  ]
+ },
+ "pydata-google-auth": {
+  "files": 7,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "pyjwt": {
+  "files": 12,
+  "ct_uses": 1,
+  "eq_hits": [
+   {
+    "file": "jwt/api_jwt.py",
+    "line": 250,
+    "expr": "verify != verify_signature"
+   }
+  ]
+ },
+ "pyjwt-key-fetcher": {
+  "files": 12,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "pymongo-auth-aws": {
+  "files": 4,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "pynacl": {
+  "files": 30,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "nacl/bindings/crypto_pwhash.py",
+    "line": 403,
+    "expr": "alg == crypto_pwhash_ALG_ARGON2I13"
+   },
+   {
+    "file": "nacl/bindings/crypto_pwhash.py",
+    "line": 429,
+    "expr": "alg == crypto_pwhash_ALG_ARGON2ID13"
+   }
+  ]
+ },
+ "pyotp": {
+  "files": 9,
+  "ct_uses": 7,
+  "eq_hits": [
+   {
+    "file": "pyotp/__init__.py",
+    "line": 93,
+    "expr": "otp_data['issuer'] != value"
+   }
+  ]
+ },
+ "python-jose": {
+  "files": 15,
+  "ct_uses": 1,
+  "eq_hits": [
+   {
+    "file": "jose/jwt.py",
+    "line": 471,
+    "expr": "claims['at_hash'] != expected_hash"
+   }
+  ]
+ },
+ "pytokens": {
+  "files": 4,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "pytokens/cli.py",
+    "line": 234,
+    "expr": "builtin_token != our_token"
+   },
+   {
+    "file": "pytokens/cli.py",
+    "line": 230,
+    "expr": "token.type != pytokens.TokenType.whitespace"
+   },
+   {
+    "file": "pytokens/cli.py",
+    "line": 206,
+    "expr": "next_token.start[0] == current_token.end[0]"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 119,
+    "expr": "self.type == TokenType.endmarker"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 112,
+    "expr": "self.type == TokenType.dedent"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 259,
+    "expr": "tok_type == TokenType.fstring_start"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 297,
+    "expr": "tok_type == TokenType.newline"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 297,
+    "expr": "tok_type == TokenType.nl"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 816,
+    "expr": "self.prev_token.type == TokenType.endmarker"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 104,
+    "expr": "self.type == TokenType.newline"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 104,
+    "expr": "self.type == TokenType.nl"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 261,
+    "expr": "tok_type == TokenType.fstring_middle"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 299,
+    "expr": "tok_type == TokenType.whitespace"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 299,
+    "expr": "tok_type == TokenType.comment"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 263,
+    "expr": "tok_type == TokenType.fstring_end"
+   },
+   {
+    "file": "pytokens/__init__.py",
+    "line": 859,
+    "expr": "self.prev_token.type == TokenType.comment"
+   }
+  ]
+ },
+ "rauth": {
+  "files": 8,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "requests-auth-aws-sigv4": {
+  "files": 2,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "requests-aws4auth": {
+  "files": 4,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "requests-oauth": {
+  "files": 5,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "requests-oauth-0.4.1/oauth_hook/auth.py",
+    "line": 58,
+    "expr": "built == signature"
+   }
+  ]
+ },
+ "requests-oauth2client": {
+  "files": 22,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 277,
+    "expr": "token_type.title() != self.TOKEN_TYPE.title()"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 394,
+    "expr": "id_token_alg != client.id_token_signed_response_alg"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 431,
+    "expr": "id_token.issuer != azr.issuer"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 437,
+    "expr": "id_token.authorized_party != client.client_id"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 443,
+    "expr": "id_token.nonce != azr.nonce"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 454,
+    "expr": "expected_at_hash != at_hash"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 461,
+    "expr": "expected_c_hash != c_hash"
+   },
+   {
+    "file": "requests_oauth2client/tokens.py",
+    "line": 471,
+    "expr": "expected_s_hash != s_hash"
+   },
+   {
+    "file": "requests_oauth2client/dpop.py",
+    "line": 344,
+    "expr": "self.as_nonce == nonce"
+   },
+   {
+    "file": "requests_oauth2client/dpop.py",
+    "line": 358,
+    "expr": "self.rs_nonce == nonce"
+   },
+   {
+    "file": "requests_oauth2client/dpop.py",
+    "line": 440,
+    "expr": "proof_jwt.nonce != nonce"
+   },
+   {
+    "file": "requests_oauth2client/authorization_request.py",
+    "line": 132,
+    "expr": "cls.derive_challenge(verifier, method) == challenge"
+   }
+  ]
+ },
+ "requests-oauthlib": {
+  "files": 15,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "requests_oauthlib/oauth1_session.py",
+    "line": 198,
+    "expr": "self._client.client.signature_method == SIGNATURE_RSA"
+   },
+   {
+    "file": "requests_oauthlib/oauth1_auth.py",
+    "line": 78,
+    "expr": "self.client.signature_type == SIGNATURE_TYPE_BODY"
+   }
+  ]
+ },
+ "social-auth-app-django": {
+  "files": 42,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "social_django/strategy.py",
+    "line": 235,
+    "expr": "submitted_nonce == expected_nonce"
+   }
+  ]
+ },
+ "social-auth-core": {
+  "files": 192,
+  "ct_uses": 34,
+  "eq_hits": [
+   {
+    "file": "social_core/strategy.py",
+    "line": 176,
+    "expr": "current_token_in_session == token"
+   },
+   {
+    "file": "social_core/strategy.py",
+    "line": 179,
+    "expr": "pending_token_in_session == token"
+   },
+   {
+    "file": "social_core/strategy.py",
+    "line": 246,
+    "expr": "verification_code.code != code"
+   },
+   {
+    "file": "social_core/utils.py",
+    "line": 370,
+    "expr": "selected_token == pending_token"
+   },
+   {
+    "file": "social_core/utils.py",
+    "line": 377,
+    "expr": "request_token == session_token"
+   },
+   {
+    "file": "social_core/utils.py",
+    "line": 551,
+    "expr": "backend.strategy.session_get(PARTIAL_TOKEN_SESSION_NAME) == selection.token"
+   },
+   {
+    "file": "social_core/utils.py",
+    "line": 552,
+    "expr": "backend.strategy.session_get(PARTIAL_TOKEN_PENDING_SESSION_NAME) == selection.token"
+   },
+   {
+    "file": "social_core/backends/mediawiki.py",
+    "line": 217,
+    "expr": "identity['nonce'] != request_nonce"
+   },
+   {
+    "file": "social_core/backends/azuread_tenant.py",
+    "line": 138,
+    "expr": "configured_tenant_uuid != token_tenant_uuid"
+   },
+   {
+    "file": "social_core/backends/vk.py",
+    "line": 435,
+    "expr": "token_id != profile_id"
+   },
+   {
+    "file": "social_core/backends/telegram.py",
+    "line": 41,
+    "expr": "bot_token != bot_token.strip()"
+   },
+   {
+    "file": "social_core/backends/google.py",
+    "line": 221,
+    "expr": "key_secret == (None, None)"
+   },
+   {
+    "file": "social_core/backends/oauth.py",
+    "line": 278,
+    "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token"
+   },
+   {
+    "file": "social_core/backends/oauth.py",
+    "line": 308,
+    "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token"
+   },
+   {
+    "file": "social_core/backends/azuread_b2c.py",
+    "line": 279,
+    "expr": "self.get_id_token_policy(claims).lower() != self._get_policy(stage='token_validation').lower()"
+   },
+   {
+    "file": "social_core/backends/eveonline.py",
+    "line": 64,
+    "expr": "owner_hash != response.get('CharacterOwnerHash')"
+   },
+   {
+    "file": "social_core/backends/open_id_connect.py",
+    "line": 1007,
+    "expr": "userinfo['sub'] != id_token_sub"
+   },
+   {
+    "file": "social_core/backends/open_id_connect.py",
+    "line": 610,
+    "expr": "nonce_obj.assoc_type == state"
+   }
+  ]
+ },
+ "standardwebhooks": {
+  "files": 3,
+  "ct_uses": 3,
+  "eq_hits": []
+ },
+ "supabase-auth": {
+  "files": 23,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "supabase_auth/_async/gotrue_client.py",
+    "line": 1269,
+    "expr": "code_verifier == code_challenge"
+   },
+   {
+    "file": "supabase_auth/_sync/gotrue_client.py",
+    "line": 1263,
+    "expr": "code_verifier == code_challenge"
+   }
+  ]
+ },
+ "tiktoken": {
+  "files": 7,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "tiktoken/_educational.py",
+    "line": 221,
+    "expr": "enc.decode_tokens_bytes(tokens) == [b'hello', b' world']"
+   },
+   {
+    "file": "tiktoken/core.py",
+    "line": 51,
+    "expr": "len(mergeable_ranks) + len(special_tokens) == explicit_n_vocab"
+   },
+   {
+    "file": "tiktoken/core.py",
+    "line": 52,
+    "expr": "self.max_token_value == explicit_n_vocab - 1"
+   },
+   {
+    "file": "tiktoken/load.py",
+    "line": 32,
+    "expr": "actual_hash == expected_hash"
+   }
+  ]
+ },
+ "token-bucket": {
+  "files": 5,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "tokenize-rt": {
+  "files": 1,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "tokenizers": {
+  "files": 16,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "tokenspeed-mla": {
+  "files": 14,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "tokenspeed-triton": {
+  "files": 138,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "tokenspeed_triton/backends/nvidia/compiler.py",
+    "line": 635,
+    "expr": "e.returncode == 128 + signal.SIGSEGV"
+   },
+   {
+    "file": "tokenspeed_triton/language/core.py",
+    "line": 671,
+    "expr": "self.int_signedness == SIGNED"
+   },
+   {
+    "file": "tokenspeed_triton/language/semantic.py",
+    "line": 117,
+    "expr": "a_ty.int_signedness != b_ty.int_signedness"
+   },
+   {
+    "file": "tokenspeed_triton/language/semantic.py",
+    "line": 1690,
+    "expr": "val.dtype == unsigned_ty"
+   },
+   {
+    "file": "tokenspeed_triton/language/semantic.py",
+    "line": 389,
+    "expr": "scalar_ty.int_signedness != other_scalar_ty.int_signedness"
+   },
+   {
+    "file": "tokenspeed_triton/language/semantic.py",
+    "line": 916,
+    "expr": "src_sca_ty.int_signedness != dst_sca_ty.int_signedness"
+   }
+  ]
+ },
+ "types-authlib": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "types-cryptography": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "types-oauthlib": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "types-passlib": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "types-python-jose": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "webauthn": {
+  "files": 54,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "webauthn/registration/verify_registration_response.py",
+    "line": 173,
+    "expr": "auth_data.rp_id_hash != expected_rp_id_hash_bytes"
+   },
+   {
+    "file": "webauthn/registration/formats/android_key.py",
+    "line": 204,
+    "expr": "bytes(attestation_challenge) != client_data_hash_bytes"
+   },
+   {
+    "file": "webauthn/registration/formats/android_key.py",
+    "line": 236,
+    "expr": "purpose != [KeyPurpose.SIGN.value]"
+   },
+   {
+    "file": "webauthn/registration/formats/android_safetynet.py",
+    "line": 134,
+    "expr": "payload.nonce != nonce_data_str"
+   },
+   {
+    "file": "webauthn/registration/formats/tpm.py",
+    "line": 162,
+    "expr": "cert_info.extra_data != att_to_be_signed_hash"
+   },
+   {
+    "file": "webauthn/registration/formats/apple.py",
+    "line": 98,
+    "expr": "ext_value != nonce_bytes"
+   },
+   {
+    "file": "webauthn/authentication/verify_authentication_response.py",
+    "line": 147,
+    "expr": "auth_data.rp_id_hash != expected_rp_id_hash_bytes"
+   }
+  ]
+ }
+}

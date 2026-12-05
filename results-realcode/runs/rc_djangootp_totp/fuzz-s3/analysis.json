@@ -1,0 +1,31 @@
+{
+ "target": "rc_djangootp_totp",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 46,
+ "curve": [
+  [
+   0.0,
+   15
+  ],
+  [
+   0.0,
+   42
+  ],
+  [
+   0.24991917610168457,
+   46
+  ],
+  [
+   0.2500162124633789,
+   46
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

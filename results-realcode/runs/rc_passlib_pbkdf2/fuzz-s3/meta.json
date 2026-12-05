@@ -1,0 +1,11 @@
+{
+ "target": "rc_passlib_pbkdf2",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796473267.74123,
+ "t_end": 1796473329.2763052,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

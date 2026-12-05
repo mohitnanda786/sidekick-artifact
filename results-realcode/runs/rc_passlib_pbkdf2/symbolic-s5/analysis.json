@@ -1,0 +1,42 @@
+{
+ "target": "rc_passlib_pbkdf2",
+ "mode": "symbolic",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 100,
+ "curve": [
+  [
+   0.0,
+   99
+  ],
+  [
+   0.0,
+   100
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 2.1457672119140625e-06,
+   "dur": 17.019870042800903,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 17.019928693771362,
+   "dur": 29.03138494491577,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 46.05131793022156,
+   "dur": 16.972232580184937,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

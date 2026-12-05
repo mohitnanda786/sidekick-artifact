@@ -1,0 +1,18 @@
+{
+ "target": "rc_oauthlib_hmac_sha1",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796473011.9693398,
+ "t_end": 1796473028.4504364,
+ "symbolic_rounds": [
+  {
+   "t": 5.5060508251190186,
+   "dur": 10.474722146987915,
+   "examples": 58,
+   "added": 57
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,11 @@
+{
+ "target": "rc_gh_rswift_authoriser",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796471046.3183353,
+ "t_end": 1796471107.85449,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

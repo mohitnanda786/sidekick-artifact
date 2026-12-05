@@ -1,0 +1,16 @@
+Authlib==1.9.11
+cryptography==50.0.1
+Django==6.1.4
+django-otp==1.7.6
+ecdsa==0.19.2
+itsdangerous==2.2.0
+joserfc==1.8.0
+jwcrypto==1.6.3
+oauthlib==4.0.1
+passlib==1.9.6
+pyasn1==0.6.5
+PyJWT==2.15.1
+PyOTP==2.12.4
+python-jose==3.5.0
+rsa==4.9.1
+standardwebhooks==1.4.2

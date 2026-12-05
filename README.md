@@ -18,10 +18,15 @@ wall-clock timing confirms the difference in two independent batches.
 |---|---|
 | `bench/` | 12 seeded vulnerable handlers (`v01`–`v12`) and 4 constant-time controls (`s01`–`s04`). Each declares `FIELDS`, `SECRET_ENV`, `handler(event, context)` and a typed `entry(...)` used by the fuzzer and CrossHair. |
 | `sidekick/harness.py` | Atheris harness. |
-| `sidekick/orchestrator.py` | One campaign. `fuzz` = Atheris only; `sidekick` = Atheris + stagnation detector + CrossHair (Atheris is paused with SIGSTOP while CrossHair runs, so both get the same CPU and wall-clock budget). |
+| `sidekick/orchestrator.py` | One campaign. `fuzz` = Atheris only; `sidekick` = Atheris + stagnation detector + CrossHair (Atheris is paused with SIGSTOP while CrossHair runs, so both get the same CPU and wall-clock budget); `symbolic` = CrossHair only, with doubling time limits. |
 | `sidekick/oracle.py` | Replays the corpus under the real and two alternative secrets, selects candidates, confirms them with Welch t-tests (two batches, Bonferroni). |
 | `sidekick/symbolic.py` | Wrapper around `crosshair cover`. |
-| `experiments/` | `run_all.py` (160 campaigns), `analyze_all.py` (oracle, aggregation, ablation, calibration), `plot.py` (figure). |
+| `experiments/` | `run_all.py` (campaigns; `SK_MODES`, `SK_SEEDS`, `SK_BUDGET`, `SK_SUITE=real`), `analyze_all.py` (oracle, aggregation, ablation, calibration), `direct_timing.py` (attacker-view test of built-in `==`), `plot.py` (figure). |
+| `realtargets/` | Harnesses for 14 real verification paths (11 PyPI libraries, 3 public Lambda authorizers; `fetch_gh.sh` fetches the analysed commits). |
+| `realcode_study/` | PyPI corpus (88 packages), static screen and per-package classification. |
+| `results-realcode/` | Real-code campaigns (210) and direct timing results. |
+| `results-azure/` | Real Azure Functions deployment: raw timings and summary. |
+| `pc/` | Resumable long-run kit for WSL2 (`long_runs.sh`), Azure deploy/measure scripts, and an AWS Lambda variant. |
 | `results/` | Raw results used in the paper: every campaign's corpus, `meta.json` and `analysis*.json`, plus `summary.json`, `summary_noexp.json`, `calibration.json` and the coverage figure. |
 | `paper/` | LaTeX source (`sidekick.tex`, `refs.bib`), figure and compiled PDF. |
 
@@ -36,7 +41,7 @@ pip install -r requirements.txt
 ## Reproduce
 
 ```
-python3 experiments/run_all.py                      # 160 campaigns of 60 s, ~80 min on 2 cores
+SK_MODES=fuzz,sidekick,symbolic python3 experiments/run_all.py   # 240 campaigns of 60 s, ~2 h on 2 cores
 python3 experiments/analyze_all.py --redo           # timing oracle; run on an otherwise idle machine
 python3 experiments/analyze_all.py --redo --noexp   # ablation: no near-miss step
 python3 experiments/analyze_all.py --calibration    # A/A tests and direct V12 test
@@ -61,8 +66,9 @@ using the Lambda handler signature (no AWS deployment or LocalStack).
 
 ## Limitations
 
-The benchmark handlers and their secrets were written for this study; SideKick has not yet
-been evaluated on real PyPI packages or deployed functions. See Section VIII of the paper.
+The seeded handlers were written for this study. The real-code study found no instance of the leak
+class SideKick targets; the cloud measurement covers one Azure region pair. See the paper's
+Limitations section.
 
 ## Citation
 

@@ -1,0 +1,18 @@
+{
+ "target": "rc_gh_medwig_authorizer",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796470826.0928543,
+ "t_end": 1796470842.4993722,
+ "symbolic_rounds": [
+  {
+   "t": 5.504369020462036,
+   "dur": 10.4016592502594,
+   "examples": 173,
+   "added": 173
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

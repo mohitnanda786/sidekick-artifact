@@ -1,0 +1,18 @@
+{
+ "target": "rc_djangootp_totp",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796470462.1758533,
+ "t_end": 1796470478.834073,
+ "symbolic_rounds": [
+  {
+   "t": 5.5047607421875,
+   "dur": 10.652962446212769,
+   "examples": 197,
+   "added": 182
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

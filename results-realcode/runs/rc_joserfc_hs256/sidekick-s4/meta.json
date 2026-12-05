@@ -1,0 +1,18 @@
+{
+ "target": "rc_joserfc_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796472331.060607,
+ "t_end": 1796472350.662811,
+ "symbolic_rounds": [
+  {
+   "t": 8.509867906570435,
+   "dur": 10.58985686302185,
+   "examples": 197,
+   "added": 190
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,15 @@
+{
+ "base": "sidekick-fn-470806",
+ "samples": 2000,
+ "client": "Linux-6.1.158.2-microsoft-standard-x86_64-with-glibc2.38",
+ "start": "2026-12-05T11:52:29+0000",
+ "errors": {
+  "v01_apikey_loop": 0,
+  "v05_action_gate": 0,
+  "s03_user_dummy_hash": 0,
+  "v10_zip_all": 0,
+  "v03_user_enum": 0,
+  "s01_apikey_ct": 0
+ },
+ "end": "2026-12-05T12:03:22+0000"
+}

@@ -1,0 +1,18 @@
+{
+ "target": "rc_standardwebhooks",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796474894.5351799,
+ "t_end": 1796474910.4361572,
+ "symbolic_rounds": [
+  {
+   "t": 5.505570411682129,
+   "dur": 10.395369291305542,
+   "examples": 128,
+   "added": 121
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

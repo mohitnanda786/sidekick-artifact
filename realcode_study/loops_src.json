@@ -1,0 +1,47 @@
+{
+ "django-otp": [
+  {
+   "file": "django_otp/plugins/otp_hotp/models.py",
+   "line": 89,
+   "expr": "hotp(key, counter, self.digits) == token"
+  }
+ ],
+ "django-two-factor-auth": [
+  {
+   "file": "two_factor/plugins/registry.py",
+   "line": 90,
+   "expr": "method.code == registered_method.code"
+  },
+  {
+   "file": "two_factor/plugins/phonenumber/models.py",
+   "line": 59,
+   "expr": "totp(self.bin_key, drift=drift, digits=totp_digits()) == token"
+  }
+ ],
+ "passlib": [
+  {
+   "file": "passlib/ext/django/utils.py",
+   "line": 272,
+   "expr": "hasher.algorithm == django_name"
+  }
+ ],
+ "pycryptodome": [
+  {
+   "file": "Crypto/Util/_raw_api_ffi_build.py",
+   "line": 153,
+   "expr": "[getattr(t, 'id', None) for t in stmt.targets] == ['cdecl_digests']"
+  }
+ ],
+ "social-auth-core": [
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 278,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token"
+  },
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 308,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "target": "rc_pythonjose_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796474548.801247,
+ "t_end": 1796474565.2462184,
+ "symbolic_rounds": [
+  {
+   "t": 5.506178855895996,
+   "dur": 10.438323497772217,
+   "examples": 203,
+   "added": 196
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

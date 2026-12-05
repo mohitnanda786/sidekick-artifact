@@ -14,8 +14,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from sidekick.oracle import aa_test, analyse, instance, measure, safe_call, secret_defaults, alt_secret, welch, RESOLUTIONS_NS  # noqa
 
-RUNS = os.path.join(ROOT, "results", "runs")
-OUT = os.path.join(ROOT, "results")
+RUNS = os.environ.get("SK_RUNS_DIR", os.path.join(ROOT, "results", "runs"))
+OUT = os.environ.get("SK_OUT_DIR", os.path.join(ROOT, "results"))
 
 
 def a12(x, y):
@@ -84,9 +84,10 @@ def main(redo=False, expand=True, tag=""):
     summary["_resolution"] = res
 
     # coverage curves summed over vulnerable targets, per seed
-    grid = list(range(0, 61))
+    budget = max((r["budget"] for m in results.values() for rs in m.values() for r in rs), default=60)
+    grid = list(range(0, budget + 1))
     curves = {}
-    for mode in ("fuzz", "sidekick"):
+    for mode in ("fuzz", "sidekick", "symbolic"):
         per_seed = {}
         for target, modes in results.items():
             if not target.startswith("v"):
