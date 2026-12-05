@@ -1,0 +1,31 @@
+{
+ "target": "rc_standardwebhooks",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 38,
+ "curve": [
+  [
+   0.0,
+   17
+  ],
+  [
+   0.0,
+   36
+  ],
+  [
+   0.12081766128540039,
+   38
+  ],
+  [
+   0.12344694137573242,
+   38
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

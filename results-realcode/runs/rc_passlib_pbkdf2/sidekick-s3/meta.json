@@ -1,0 +1,18 @@
+{
+ "target": "rc_passlib_pbkdf2",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796473396.339267,
+ "t_end": 1796473419.3660297,
+ "symbolic_rounds": [
+  {
+   "t": 5.505927562713623,
+   "dur": 17.02057981491089,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

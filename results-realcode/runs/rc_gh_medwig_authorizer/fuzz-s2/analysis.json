@@ -1,0 +1,27 @@
+{
+ "target": "rc_gh_medwig_authorizer",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 17,
+ "curve": [
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   17
+  ],
+  [
+   0.06818461418151855,
+   17
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

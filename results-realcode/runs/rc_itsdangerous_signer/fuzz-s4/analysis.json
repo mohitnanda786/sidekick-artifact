@@ -1,0 +1,35 @@
+{
+ "target": "rc_itsdangerous_signer",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 55,
+ "curve": [
+  [
+   0.0,
+   15
+  ],
+  [
+   0.0,
+   45
+  ],
+  [
+   0.22159075736999512,
+   49
+  ],
+  [
+   0.2217411994934082,
+   55
+  ],
+  [
+   0.22208070755004883,
+   55
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

@@ -28,7 +28,7 @@ mnnanda@student.unimelb.edu.au}
 \maketitle
 
 \begin{abstract}
-Python is one of the two most popular runtimes on AWS Lambda, and Lambda handlers routinely check API keys, tokens and one-time codes in application code. When such checks exit early, response time can reveal the secret. Detecting these leaks automatically is hard for two reasons: the leaking comparison often sits behind input-validation gates that fuzzers rarely pass, and a timing difference only matters if it depends on the secret rather than on the attacker's own input. We present \textbf{SideKick}, a prototype that combines coverage-guided fuzzing (Atheris), symbolic execution triggered by fuzzing stagnation (CrossHair) and a secret-differential timing oracle that replays inputs under the real and alternative secrets and confirms differences with Welch's $t$-test. On a benchmark of 12 seeded vulnerable handlers and 4 constant-time controls (160 campaigns of 60\,s, 5 seeds each), SideKick confirmed leaks in 10 of 12 handlers (43 of 60 runs) versus 7 of 12 (34 of 60 runs) for Atheris alone, confirmed three leaks that Atheris never confirmed (a dictionary-gated user enumeration, a dictionary-gated OTP check and a generator-based comparison), and raised no alarm on the controls. SideKick covered 16\% more branch arcs in total, but its pause-and-solve strategy lowered coverage and detection on a checksum-gated handler. Neither configuration passed a JSON-shaped gate or detected a leak in Python's built-in string equality. A timer-resolution analysis shows that the character-loop leaks (70--950\,ns in-process) are no longer detectable from 2\,000 samples at 100\,$\mu$s resolution, whereas user enumeration (about 0.2\,ms) remains detectable at 1\,ms.
+Python is one of the two most popular runtimes on AWS Lambda, and serverless handlers routinely check API keys, tokens and one-time codes in application code, where an early-exit comparison can leak the secret through response time. We present \textbf{SideKick}, a prototype that combines coverage-guided fuzzing (Atheris), symbolic execution triggered by fuzzing stagnation (CrossHair) and a secret-differential timing oracle that replays inputs under the real and alternative secrets and confirms differences with Welch's $t$-test. On 12 seeded vulnerable handlers and 4 constant-time controls (240 campaigns of 60\,s), SideKick confirmed leaks in 10 of 12 handlers (43 of 60 runs), against 7 (34 runs) for Atheris alone and 8 (40 runs) for CrossHair alone, with no alarm on the controls; its advantage over CrossHair alone comes from two gates that only the fuzzer passed. We then studied real code: 88 authentication-related packages among the 5{,}000 most-downloaded on PyPI and 8 public Python Lambda authorizers. We found no early-exit comparison loops on secrets; the remaining non-constant-time comparisons use built-in \texttt{==}, whose few-nanosecond effect SideKick's oracle does not target and a direct attacker-view test did not reproducibly detect. SideKick raised no alarm in 210 campaigns on 14 real targets. Finally, we deployed six handlers to Azure Functions and measured them from another Azure region: only the user-enumeration leak (about 0.3\,ms) was detectable with 2{,}000 requests per class, while character-loop leaks of 0.3--1\,$\mu$s were not, matching a timer-resolution simulation.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -45,8 +45,11 @@ This paper makes the following contributions:
 \begin{itemize}
 \item \textbf{SideKick}, a prototype that couples Atheris~\cite{atheris}, CrossHair~\cite{crosshair} and a secret-differential timing oracle for Python Lambda-style handlers (Section~\ref{sec:design}).
 \item A benchmark of 12 seeded vulnerable handlers and 4 constant-time controls covering common authentication patterns and gate types (Section~\ref{sec:setup}).
-\item An evaluation over 160 campaigns with 5 seeds per configuration, statistical comparison of coverage, a false-positive study, an ablation, and a timer-resolution analysis (Section~\ref{sec:eval}). The results include negative findings: cases where the hybrid strategy hurts, and leak classes SideKick misses.
+\item An evaluation over 240 campaigns comparing SideKick with Atheris alone and CrossHair alone (5 seeds each), with a false-positive study, an ablation and a timer-resolution analysis (Section~\ref{sec:eval}).
+\item A study of real code: a systematic screen of 88 authentication-related PyPI packages and 8 public Lambda authorizers, 210 SideKick campaigns on 14 real verification paths, and a direct timing test of the built-in comparisons we found (Section~\ref{sec:real}).
+\item A measurement on a real serverless platform, Azure Functions, from a client in another Azure region (Section~\ref{sec:azure}).
 \end{itemize}
+The results include negative findings: cases where the hybrid strategy hurts, a symbolic-only baseline that comes close, and no exploitable leak in the real code we examined.
 
 \section{Background and Threat Model}
 \label{sec:threat}
@@ -112,74 +115,75 @@ Figure~\ref{fig:arch} shows the three stages.
 The deterministic cost filter means that wall-clock tests are run only where control flow is known to depend on the secret; Section~\ref{sec:rq3} shows why this matters.
 
 \section{Implementation}
-SideKick is about 460 lines of Python 3.13. It uses Atheris~3.1.0, CrossHair~0.0.116 and SciPy~1.18.1. Handlers are invoked in-process using the Lambda handler signature; we did not deploy them to AWS or an emulator such as LocalStack.
+SideKick is about 530 lines of Python 3.13. It uses Atheris~3.1.0, CrossHair~0.0.116 and SciPy~1.18.1. During analysis, handlers are invoked in-process using the Lambda handler signature; Section~\ref{sec:azure} deploys them to Azure Functions. For third-party code, the line tracer and Atheris's instrumentation also cover the library packages a harness declares, and harnesses may supply valid seed inputs, as a developer testing their own code would.
 
 \section{Experimental Setup}
 \label{sec:setup}
 \textbf{Benchmark.} Table~\ref{tab:results} lists the 12 vulnerable handlers. They cover character loops with and without a length pre-check (V01, V02), user enumeration where a PBKDF2 hash is computed only for known users (V03), an HMAC-signed token (V04), a digit-by-digit OTP check (V08), a short-circuiting \texttt{all(\ldots zip\ldots)} idiom (V10) and Python's built-in \texttt{==} on a 64-character string (V12). Eight handlers place the leak behind a gate: a literal (V04, V05, V09), a dictionary lookup (V03, V08), arithmetic (V06), a checksum (V07) or a JSON body schema (V11). Controls S01--S04 mirror V01, V05, V03 and V11 but use \texttt{hmac.compare\_digest} or a dummy hash and are not expected to leak. All handlers and secrets were written by the author, so the benchmark measures whether the technique works on known patterns, not how often these patterns occur in the wild.
 
-\textbf{Configurations and budget.} \emph{Atheris only} runs Atheris alone; \emph{SideKick} adds the stagnation detector and CrossHair. Each of the 16 handlers was fuzzed for 60\,s per configuration with seeds 1--5 (160 campaigns), starting from a single empty input, with libFuzzer's input reduction disabled so that every corpus entry keeps its discovery time. The same oracle analysed the final corpus of every campaign. Campaigns ran two at a time on a 2-vCPU Linux VM with 7\,GB of RAM; timing confirmation ran afterwards, one campaign at a time, on an otherwise idle machine.
+\textbf{Configurations and budget.} \emph{Atheris only} runs Atheris alone; \emph{SideKick} adds the stagnation detector and CrossHair; \emph{CrossHair only} runs \texttt{crosshair cover} repeatedly with time limits of 12, 24, 48\,s and so on until the budget is spent. Each of the 16 handlers was analysed for 60\,s per configuration with seeds 1--5 (240 campaigns), starting from a single empty input, with libFuzzer's input reduction disabled so that every corpus entry keeps its discovery time. The same oracle analysed the final corpus of every campaign. Campaigns ran two at a time on a 2-vCPU Linux VM with 7\,GB of RAM; timing confirmation ran afterwards, one campaign at a time, on an otherwise idle machine.
 
 \textbf{Metrics.} We report branch arcs covered by the corpus (measured by replay, independently of the fuzzer), the number of runs in which a leak was confirmed, and the time at which the first confirmed candidate entered the corpus. Following Klees et al.~\cite{klees}, we compare coverage per handler with a two-sided Mann--Whitney $U$ test and the Vargha--Delaney $\hat{A}_{12}$ effect size.
 
 \section{Evaluation}
 \label{sec:eval}
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering
-\caption{Benchmark and results over 5 runs of 60\,s per configuration. ``Det.'' = runs with a confirmed leak; arcs = median branch arcs covered.}
+\caption{Benchmark and results over 5 runs of 60\,s per configuration (Ath.\ = Atheris only, XH = CrossHair only, SK = SideKick). ``Det.'' = runs with a confirmed leak; arcs = median branch arcs covered.}
 \label{tab:results}
-\setlength{\tabcolsep}{3pt}
 \footnotesize
-\begin{tabular}{@{}llccccc@{}}
+\begin{tabular}{@{}lllcccccc@{}}
 \toprule
- & & & \multicolumn{2}{c}{Det. (of 5)} & \multicolumn{2}{c}{Arcs} \\
-\cmidrule(lr){4-5}\cmidrule(lr){6-7}
-ID & Leak pattern & Gate & Ath. & SK & Ath. & SK \\
+ & & & \multicolumn{3}{c}{Det. (of 5)} & \multicolumn{3}{c}{Arcs} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+ID & Leak pattern & Gate & Ath. & XH & SK & Ath. & XH & SK \\
 \midrule
-V01 & char loop & -- & 5 & 5 & 7 & \textbf{10} \\
-V02 & length + loop & -- & 5 & 5 & 12 & \textbf{16} \\
-V03 & user enumeration & dict & 0 & \textbf{5} & 7 & \textbf{10} \\
-V04 & HMAC sig.\ loop & literal & \textbf{4} & 2 & 19 & 19 \\
-V05 & admin token loop & literal & 5 & 5 & 13 & \textbf{15} \\
-V06 & token loop & arithmetic & 5 & 5 & 17 & \textbf{19} \\
-V07 & PIN loop & checksum & \textbf{5} & 2 & \textbf{20} & 19 \\
-V08 & OTP digit loop & dict & 0 & \textbf{5} & 7 & \textbf{14} \\
-V09 & reset token loop & literal & \textbf{5} & 4 & 14 & 14 \\
-V10 & \texttt{all(zip)} & -- & 0 & \textbf{5} & 6 & \textbf{8} \\
-V11 & 2FA loop & JSON & 0 & 0 & 8 & 8 \\
-V12 & built-in \texttt{==} & -- & 0 & 0 & 5 & 5 \\
+V01 & character loop & -- & 5 & 5 & 5 & 7 & 10 & 10 \\
+V02 & length check + loop & -- & 5 & 5 & 5 & 12 & 16 & 16 \\
+V03 & user enumeration (PBKDF2 only for known users) & dictionary & 0 & 5 & 5 & 7 & 10 & 10 \\
+V04 & HMAC signature loop & literal header & 4 & 0 & 2 & 19 & 8 & 19 \\
+V05 & admin token loop & literal action & 5 & 5 & 5 & 13 & 15 & 15 \\
+V06 & token loop & arithmetic & 5 & 5 & 5 & 17 & 19 & 19 \\
+V07 & PIN loop & checksum & 5 & 0 & 2 & 20 & 12 & 19 \\
+V08 & OTP digit loop & dictionary & 0 & 5 & 5 & 7 & 14 & 14 \\
+V09 & reset token loop & e-mail domain & 5 & 5 & 4 & 14 & 16 & 14 \\
+V10 & \texttt{all(\ldots zip\ldots)} & -- & 0 & 5 & 5 & 6 & 8 & 8 \\
+V11 & 2FA loop & JSON body & 0 & 0 & 0 & 8 & 8 & 8 \\
+V12 & built-in \texttt{==} (64 chars) & -- & 0 & 0 & 0 & 5 & 5 & 5 \\
 \midrule
-S01--S04 & constant time & various & 0 & 0 & -- & -- \\
+S01--S04 & constant-time controls & various & 0 & 0 & 0 & -- & -- & -- \\
 \midrule
-\multicolumn{3}{@{}l}{Total (V01--V12)} & 34/60 & \textbf{43/60} & 135 & \textbf{157} \\
+\multicolumn{3}{@{}l}{Runs with a confirmed leak (V01--V12)} & 34/60 & 40/60 & \textbf{43/60} & & & \\
+\multicolumn{3}{@{}l}{Handlers detected at least once / in all 5 runs} & 7 / 6 & 8 / 8 & \textbf{10} / 7 & & & \\
+\multicolumn{3}{@{}l}{Branch arcs, sum of medians} & & & & 135 & 141 & \textbf{157} \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{coverage_plot.pdf}
-\caption{Branch arcs covered over time, summed over V01--V12. Lines show the median over 5 seeds; shaded bands show the minimum--maximum range.}
+\caption{Branch arcs covered over time, summed over V01--V12. Lines show the median over 5 seeds; shaded bands show the minimum--maximum range for Atheris only and SideKick.}
 \label{fig:coverage}
 \end{figure}
 
-\subsection{RQ1: Does the symbolic stage increase coverage?}
-Summed over V01--V12, the median corpus covered 157 branch arcs with SideKick and 135 with Atheris alone (+16\%, Fig.~\ref{fig:coverage}). Both configurations cover nearly the same arcs until 5\,s, when the first symbolic round begins; the gap opens between 5 and 15\,s and changes little afterwards. Per handler, SideKick covered significantly more arcs on 7 of 12 handlers (V01, V02, V03, V05, V06, V08, V10; $p=0.004$, $\hat{A}_{12}=1.0$ each), covered fewer on V07 ($p=0.044$, $\hat{A}_{12}=0.12$), and showed no difference on V04, V09, V11 and V12. On V07, CrossHair spent about 10\,s per round without producing a valid licence key, and that time was taken from Atheris, which reaches the checksum gate on its own. Across the 80 SideKick campaigns the first symbolic round injected a median of 92 inputs; 73 of the 86 later rounds injected nothing new, so a per-handler round limit or a backoff would recover most of the lost fuzzing time.
+\subsection{RQ1: Does the combination increase coverage?}
+Summed over V01--V12, the median corpus covered 157 branch arcs with SideKick, 141 with CrossHair alone and 135 with Atheris alone (Fig.~\ref{fig:coverage}). SideKick and Atheris cover nearly the same arcs until 5\,s, when the first symbolic round begins; the gap opens between 5 and 15\,s and changes little afterwards. CrossHair alone climbs in steps as each longer run finishes. Against Atheris alone, SideKick covered significantly more arcs on 7 of 12 handlers (V01, V02, V03, V05, V06, V08, V10; $p=0.004$, $\hat{A}_{12}=1.0$ each) and fewer on V07 ($p=0.044$, $\hat{A}_{12}=0.12$). Against CrossHair alone, SideKick covered more on V04 ($p=0.006$) and V07 ($p=0.025$), where the fuzzer passes gates that CrossHair does not, and fewer on V09 ($p=0.004$); the other nine handlers were identical. On V07, CrossHair spent about 10\,s per round without producing a valid licence key, and that time was taken from Atheris. Across the 80 SideKick campaigns the first symbolic round injected a median of 92 inputs; 73 of the 86 later rounds injected nothing new, so a per-handler round limit or a backoff would recover most of the lost fuzzing time.
 
 \subsection{RQ2: Does SideKick detect more leaks?}
-SideKick confirmed a leak in 43 of 60 runs on the vulnerable handlers and in at least one run for 10 of 12 handlers; Atheris alone did so in 34 of 60 runs and for 7 of 12 handlers (Table~\ref{tab:results}). The three handlers only SideKick detected share a pattern that Atheris's comparison feedback does not see:
+SideKick confirmed a leak in 43 of 60 runs on the vulnerable handlers and in at least one run for 10 of 12 handlers. CrossHair alone did so in 40 runs and for 8 handlers, and Atheris alone in 34 runs and for 7 handlers (Table~\ref{tab:results}). The comparison with each component is different:
 \begin{itemize}
-\item \textbf{V03 and V08} are gated by dictionary lookups, which CrossHair solved and Atheris did not.
-\item \textbf{V10} hides the comparison inside a generator. Here CrossHair produced the exact secret, and the near-miss step turned it into a confirmable input.
+\item \textbf{Against Atheris alone}, SideKick adds V03 and V08, which are gated by dictionary lookups that CrossHair solves and Atheris's comparison feedback does not see, and V10, where CrossHair produced the exact secret and the near-miss step turned it into a confirmable input.
+\item \textbf{Against CrossHair alone}, SideKick adds V04 and V07, whose header and checksum gates only the fuzzer passed. CrossHair alone confirmed more handlers in all five runs (8 vs.\ 7), was better on V09 (5 vs.\ 4 runs), and found its first leak sooner (median 1.7\,s vs.\ 2.8\,s).
 \end{itemize}
-Conversely, Atheris alone was better on V07 (5 vs.\ 2 runs) and slightly better on V04 and V09. In V04 and V09 the in-process difference is under about 110\,ns (Table~\ref{tab:resolution}), and confirmation of such small effects varied between re-measurements: re-running the oracle on the unchanged V04 corpora changed Atheris's count from 4 to 5 of 5. Atheris alone confirmed its first leak earlier (median 0.9\,s vs.\ 2.8\,s over detected runs), because its comparison feedback often learns the first character of a secret within a second, whereas SideKick's stronger candidates arrive only after the first symbolic round. Neither configuration passed V11's JSON gate, and neither flagged V12 (Section~\ref{sec:rq3}).
+Atheris alone was better than SideKick on V07 (5 vs.\ 2 runs) and slightly better on V04 and V09, and it confirmed its first leak earliest (median 0.9\,s), because its comparison feedback often learns the first character of a secret within a second. In V04 and V09 the in-process difference is under about 110\,ns (Table~\ref{tab:resolution}), and confirmation of such small effects varied between re-measurements: re-running the oracle on the unchanged V04 corpora changed Atheris's count from 4 to 5 of 5. No configuration passed V11's JSON gate, and none flagged V12 (Section~\ref{sec:rq3}). On this benchmark, therefore, most of SideKick's advantage over a fuzzer comes from its symbolic component, and its advantage over that component alone is limited to the gates the fuzzer passes.
 
-\textbf{Ablation.} The near-miss step was added after a first analysis showed that CrossHair often returned the exact secret but no near-miss for V10. Without it, SideKick confirmed leaks in 40 of 60 runs and in 9 of 12 handlers (V10 drops to 0); Atheris alone was unaffected (35 of 60, 7 of 12). We report both numbers because the step was not part of the original design.
+\textbf{Ablation.} The near-miss step was added after a first analysis showed that CrossHair often returned the exact secret but no near-miss for V10. Without it, SideKick confirmed leaks in 40 of 60 runs and in 9 of 12 handlers, CrossHair alone in 35 runs and 7 handlers (V10 drops to 0 for both), and Atheris alone in 35 runs and 7 handlers. We report both numbers because the step was not part of the original design.
 
 \subsection{RQ3: False positives and calibration}
 \label{sec:rq3}
-No leak was reported in any of the 40 campaigns on the constant-time controls S01--S04; in fact no control produced a single candidate, because their executed-line cost does not depend on the secret. To test the wall-clock stage on its own, we ran A/A experiments, loading two instances of the same handler with the \emph{same} secret. The full two-batch rule rejected in 1 of 20 trials for V01 and 0 of 10 for V03, so the timing test alone has a non-negligible false-positive rate at nanosecond scale, likely from differences between the two loaded instances. We also tested V12 directly, bypassing the cost filter, with a 63-of-64-character near-miss and 20\,000 calls per class: 4 of 5 repetitions gave $p<0.01$, but the mean difference changed sign between repetitions (from $-4.6$ to $+16.6$\,ns). We therefore do not count V12 as detected. Its effect, a C-level \texttt{memcmp} difference of a few nanoseconds, is below what this in-process set-up can separate from instance effects, and the line-cost filter cannot see it by design.
+No leak was reported in any of the 40 campaigns on the constant-time controls S01--S04; in fact no control produced a single candidate, because their executed-line cost does not depend on the secret. To test the wall-clock stage on its own, we ran A/A experiments, loading two instances of the same handler with the \emph{same} secret. The full two-batch rule rejected in 1 of 20 trials for V01 and 0 of 10 for V03, so the timing test alone has a non-negligible false-positive rate at nanosecond scale, likely from differences between the two loaded instances. For comparisons the line-cost filter cannot see, we added a direct, attacker-view test: one handler instance with the real secret, a near-miss input (only the last character wrong) against a far-miss input of the same length, 20\,000 calls per class in random order, five independent replicates; a leak counts only if all five give $p<0.01$ with the same sign. The positive control V01 met this in all replicates (+525 to +576\,ns) and the negative control S01 in none ($|\Delta|\le 0.6$\,ns). For V12 (built-in \texttt{==} on 64 characters), 4 of 5 replicates were significant with $\Delta$ between +2.9 and +3.8\,ns, and the fifth was not ($p=0.70$). We therefore do not count V12 as detected: its effect, a C-level \texttt{memcmp} difference of a few nanoseconds, is at the edge of what this set-up resolves, and the line-cost filter cannot see it by design.
 
 \subsection{RQ4: How does timer resolution affect detection?}
 \label{sec:rq4}
@@ -210,6 +214,69 @@ V10 & 489 & \checkmark & \checkmark & -- & -- \\
 \end{table}
 Spectre mitigations and network jitter both reduce the resolution an attacker can obtain~\cite{crosby,timeless}. We did not measure timer granularity on cloud platforms. Instead, we simulated a coarser clock by quantising the start and end timestamps of each recorded sample to resolution $r$ and re-running the test (Table~\ref{tab:resolution}). All ten confirmed leaks remain detectable at 1\,$\mu$s. At 10\,$\mu$s only the four largest character-loop effects (V01, V02, V05, V10; about 300--950\,ns) remain significant with 2\,000 samples. At 100\,$\mu$s and 1\,ms only V03 remains detectable, because skipping PBKDF2 for unknown users saves about 0.2\,ms per request. In practice this means that a tool which only measures timing through a coarse clock would miss most of the character-loop leaks, even though the leaks are still present and can be found from the code paths with an accurate in-process clock. More samples per class would raise the thresholds, as Crosby et al.\ show for remote measurement~\cite{crosby}.
 
+\subsection{RQ5: Are the leaks detectable on a real serverless platform?}
+\label{sec:azure}
+\begin{table}[t]
+\centering
+\caption{Azure Functions measurement: 2\,000 requests per class from Australia Southeast to a Function App in Australia East. $\Delta$ = difference of cropped means (near $-$ far).}
+\label{tab:azure}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+Handler & $\Delta$ ($\mu$s) & $p$ Welch & $p$ M--W & Detected \\
+\midrule
+V01 char loop & $-67.7$ & 0.30 & 0.66 & no \\
+V03 user enumeration & $+285.6$ & $1.7\times10^{-4}$ & $4.8\times10^{-6}$ & \textbf{yes} \\
+V05 admin token loop & $-38.4$ & 0.53 & 0.94 & no \\
+V10 \texttt{all(zip)} & $-35.6$ & 0.72 & 0.73 & no \\
+S01 control & $+41.1$ & 0.53 & 0.73 & no \\
+S03 control & $-102.7$ & 0.12 & 0.059 & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+We deployed V01, V03, V05, V10, S01 and S03 unchanged as one Azure Functions app (Flex Consumption plan, Python 3.12, 2\,048\,MB instances) in the Australia East region, each reachable on a public HTTPS route. A client in Azure Cloud Shell in Australia Southeast, i.e.\ an attacker in a different cloud region, sent 200 warm-up pairs and then 2\,000 requests per input class per handler in random interleaved order over one keep-alive connection. The classes were the near-miss and far-miss inputs of Section~\ref{sec:rq3} (for V03 and S03: an existing and a non-existing user), which receive identical responses. All 24\,000 timed requests succeeded; the median round trip was 22.9--23.9\,ms. The resources were deleted afterwards.
+
+Table~\ref{tab:azure} shows the result. Only the user-enumeration leak V03 was detectable: requests for the existing user were about 0.29\,ms slower ($p=1.7\times10^{-4}$, Welch; $p=4.8\times10^{-6}$, Mann--Whitney), and with random subsamples of 1\,000 requests per class fewer than 80 of 100 draws reached $p<0.01$, so in this setting an attacker needs on the order of the full 2\,000 per class. The character-loop leaks, 0.3--1\,$\mu$s in-process, were not distinguishable from network and platform noise, whose cropped-mean differences between identical-cost classes reached about 0.1\,ms. Both controls were negative. This matches the resolution analysis of RQ4, where only V03 survived a 100\,$\mu$s clock. We measured one region pair on one day with one client; an attacker using more samples or concurrency-based techniques~\cite{timeless} could do better, and we did not measure from a residential connection or on AWS.
+
+\section{Real-Code Study}
+\label{sec:real}
+\textbf{Corpus.} To see whether the patterns SideKick targets occur in practice, we took the 5{,}000 most-downloaded PyPI projects (\texttt{hugovk/top-pypi-packages}, data of 1~December 2026) and selected the 88 whose names match authentication-related keywords (\texttt{auth}, \texttt{jwt}, \texttt{otp}, \texttt{token}, \texttt{password}, \texttt{signature}, \texttt{webhook}, \texttt{hmac}, \texttt{crypto} and similar). We also collected 8 public Python Lambda authorizer repositories from GitHub topic pages (\texttt{api-gateway-custom-authorizer}, \texttt{lambda-authorizer}) and web searches.
+
+\textbf{Static screen.} An AST-based screen flagged (a) equality comparisons whose operands look secret-derived, (b) early-exit comparison loops of the V01 kind, and (c) uses of constant-time helpers; every flag in a server-side package was reviewed by hand. Of the 88 packages, 63 do no server-side verification of attacker input against a secret in Python (tokenizers, type stubs, cryptographic primitives implemented in native code, client-side authentication libraries). Of the remaining 25, 18 use constant-time helpers for every secret comparison we found, 2 verify only public-key signatures, 2 compare OTPs as integers (django-otp, django-two-factor-auth), and 3 compare a secret with built-in \texttt{==}: authlib (OAuth~1 verifier, PKCE plain challenge), social-auth-core (partial-pipeline token; an e-mail validation code that is first looked up in the database) and social-auth-app-django (a confirmation nonce). The loop detector found no early-exit loop over a secret: its hits were OTP drift windows and token lists, where the time difference arises only on a successful match that already changes the response. Among the GitHub repositories, two authorizers compare an API key with \texttt{==} (medwig, rswift) and one verifies JWTs with PyJWT (ServerlessDemo); the other five were excluded (no secret, Python~2 only, a vendored PyJWT~1.4.2 that does not import on Python~$\ge$3.10, or a missing dependency). One ServerlessDemo handler reveals whether an e-mail address is registered through its error message, a non-timing leak outside SideKick's scope.
+
+\begin{table}[t]
+\centering
+\caption{Real targets analysed with SideKick (5 seeds $\times$ 3 configurations $\times$ 60\,s each). ``Cand.'' = candidate inputs in any campaign; ``Direct'' = attacker-view test of Section~\ref{sec:rq3} (replicates with $p<0.01$, of 5).}
+\label{tab:real}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Target & Comparison & Cand. & Direct \\
+\midrule
+PyJWT 2.15.1, HS256 & constant time & 0 & -- \\
+python-jose 3.5.0, HS256 & constant time & 0 & -- \\
+joserfc 1.8.0, HS256 & constant time & 0 & -- \\
+jwcrypto 1.6.3, HS256 & constant time & 0 & -- \\
+itsdangerous 2.2.0, Signer & constant time & 0 & -- \\
+pyotp 2.12.4, TOTP & constant time & 0 & -- \\
+passlib 1.9.6, pbkdf2\_sha256 & constant time & 0 & -- \\
+standardwebhooks 1.4.2 & constant time & 0 & -- \\
+oauthlib 4.0.1, HMAC-SHA1 & constant time & 0 & -- \\
+ServerlessDemo authorizer & constant time (PyJWT) & 0 & -- \\
+django-otp 1.7.6, TOTP & integer \texttt{==} & 0 & -- \\
+authlib 1.9.11, OAuth~1 verifier & built-in \texttt{==} & 0 & 2/5 \\
+medwig authorizer & built-in \texttt{==} & 0 & 0/5 \\
+rswift authoriser & built-in \texttt{==} & 0 & 1/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Dynamic analysis.} We wrote harnesses for the 14 server-side verification paths that run on a current Python without a database or web framework (Table~\ref{tab:real}). Each declares the secret, supplies one valid input (for example a correctly signed token), and calls the library or handler unchanged, except that hard-coded secrets in two authorizers were replaced by an environment variable and clocks were fixed for the TOTP and webhook-timestamp checks. In 210 campaigns (14 targets, 3 configurations, 5 seeds, 60\,s), SideKick produced no candidate and no alarm: in none of these paths does the executed Python code depend on the secret when the response is the same. The three built-in \texttt{==} sites passed the direct test: 0 to 2 of 5 replicates were significant, with differences of at most 4.1\,ns in either direction.
+
+\textbf{Interpretation.} On this corpus, the widely used libraries already compare secrets in constant time, and the residual risk is built-in \texttt{==} on short strings, whose few-nanosecond effect we could not detect reproducibly in-process, let alone over the network (Section~\ref{sec:azure}). We therefore do not report these sites as vulnerabilities; replacing them with \texttt{hmac.compare\_digest} is still good practice. The study does not show that SideKick finds leaks in real code; it shows that, on the code we examined, it raised no false alarm and that the leak class it targets was absent.
+
 \section{Related Work}
 \textbf{Side-channel detection.} DifFuzz~\cite{diffuzz} fuzzes Java programs to maximise resource differences between two secrets, HyDiff~\cite{hydiff} combines differential fuzzing with symbolic execution, and QFuzz~\cite{qfuzz} quantifies leakage in terms of min-entropy. Static verifiers such as Themis~\cite{themis} and Blazer~\cite{blazer} prove the absence of timing channels in Java. dudect~\cite{dudect} detects variable-time C code with Welch's $t$-test on two input classes. SideKick borrows the secret-differential definition from DifFuzz and the statistical test from dudect, and applies them to Python handlers with a Python-level symbolic executor.
 
@@ -217,19 +284,20 @@ Spectre mitigations and network jitter both reduce the resolution an attacker ca
 
 \section{Limitations and Threats to Validity}
 \begin{itemize}
-\item \textbf{Benchmark.} The 16 handlers are small and were written by the author, and their secrets are known. Results on real PyPI packages or deployed functions may differ; we have not evaluated any.
-\item \textbf{Deployment.} Handlers ran in-process, not on AWS Lambda or LocalStack, so cold starts, network jitter and co-tenant noise are not modelled. The resolution analysis is a simulation, not a measurement of a cloud timer.
+\item \textbf{Benchmark.} The 16 seeded handlers are small and were written by the author. The real-code study found no instance of the leak class SideKick targets, so its detection results rest on the seeded benchmark.
+\item \textbf{Real-code corpus.} Packages were selected by name keywords among the 5{,}000 most-downloaded on PyPI, so authentication code inside general frameworks (e.g.\ Django, Flask applications) is not covered; the static screen relies on name heuristics and may miss comparisons; and only 14 paths could be harnessed without a database or framework.
+\item \textbf{Deployment.} The cloud measurement covers one platform (Azure Functions), one region pair, one client inside Azure and one day; we did not measure AWS Lambda or a residential connection. In-process analysis does not model cold starts or co-tenant noise.
 \item \textbf{Oracle assumptions.} Secrets must be declared by the user. The line-cost filter cannot see leaks inside C code (V12) and relies on Python's tracing, which must be disabled during timing. Confirmation of effects below about 110\,ns was unstable between re-measurements.
 \item \textbf{Symbolic stage.} CrossHair did not solve the JSON gate (V11) or the checksum gate (V07) within 12\,s, and pausing Atheris while it ran cost coverage on V07.
-\item \textbf{Post-hoc changes.} We corrected one benchmark error after the first analysis (V08 declared the user ID instead of the OTP as its secret) and added the near-miss step. Neither change required new fuzzing campaigns, and the ablation reports results without the near-miss step.
-\item \textbf{Scale.} Each configuration was run 5 times for 60\,s on 2 vCPUs. Longer campaigns could change the comparison, particularly for V07 and V11.
+\item \textbf{Post-hoc changes.} After the first analysis we corrected one benchmark error (V08 declared the user ID instead of the OTP as its secret) and added the near-miss step. Neither change required new fuzzing campaigns, and the ablation reports results without the near-miss step.
+\item \textbf{Scale.} Each configuration was run 5 times for 60\,s on 2 vCPUs. Longer campaigns could change the comparison, particularly for V07, V09 and V11.
 \end{itemize}
 
 \section{Ethical Considerations}
-All experiments used handlers and secrets written for this study and ran on infrastructure controlled by the author. No third-party systems, real user data or production services were tested.
+The seeded handlers and their secrets were written for this study. Third-party packages and repositories were analysed as local copies of public code; no third-party system or production service was contacted. The cloud functions ran in the author's own Azure subscription with dummy secrets and were deleted after the measurement. None of the comparisons found in third-party code was shown to be exploitable, so we did not file vulnerability reports.
 
 \section{Conclusion}
-SideKick shows that a symbolic stage can carry coverage-guided fuzzing past gates that comparison feedback does not solve, notably dictionary lookups, and that a secret-differential oracle can turn the resulting inputs into confirmed timing leaks without flagging constant-time code. On our benchmark this raised detection from 7 to 10 of 12 handlers and coverage by 16\%, at the cost of slower first detection and worse results on one checksum-gated handler. Leaks inside C-level operations, gates that require structured input such as JSON, and validation on deployed functions remain open. The prototype, benchmark and raw results are available at \url{https://github.com/mohitnanda786/sidekick-artifact}.
+SideKick shows that a symbolic stage can carry coverage-guided fuzzing past gates that comparison feedback does not solve, notably dictionary lookups, and that a secret-differential oracle can turn the resulting inputs into confirmed timing leaks without flagging constant-time code. On our benchmark this raised detection from 7 (Atheris alone) and 8 (CrossHair alone) to 10 of 12 handlers, although CrossHair alone came close and was faster. On real code, the leak class SideKick targets was absent from the widely used authentication libraries we examined, and SideKick raised no false alarm. On a real serverless platform only a coarse leak, user enumeration, was observable remotely. Leaks inside C-level operations, gates that require structured input such as JSON, longer campaigns, and measurements on further platforms and networks remain open. The prototype, benchmark, real-code harnesses and raw results are available at \url{https://github.com/mohitnanda786/sidekick-artifact}.
 
 
 \bibliographystyle{IEEEtran}

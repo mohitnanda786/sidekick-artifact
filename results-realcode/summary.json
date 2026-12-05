@@ -1,0 +1,1305 @@
+{
+ "rc_authlib_oauth1_verifier": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "arcs_median": 4,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "arcs_median": 4,
+   "sym_rounds": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "arcs_median": 4,
+   "sym_rounds": [
+    182,
+    179,
+    180,
+    180,
+    177
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 1.0,
+  "a12": 0.5
+ },
+ "rc_djangootp_totp": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    46,
+    46,
+    46,
+    46,
+    46
+   ],
+   "arcs_median": 46,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    46,
+    46,
+    46,
+    48,
+    46
+   ],
+   "arcs_median": 46,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    46,
+    46,
+    46,
+    46,
+    46
+   ],
+   "arcs_median": 46,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.4237107971667934,
+  "a12": 0.6
+ },
+ "rc_gh_medwig_authorizer": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "arcs_median": 17,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "arcs_median": 18,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "arcs_median": 18,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.003976751709788651,
+  "a12": 1.0
+ },
+ "rc_gh_rswift_authoriser": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "arcs_median": 17,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "arcs_median": 17,
+   "sym_rounds": [
+    1,
+    1,
+    3,
+    1,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ],
+   "arcs_median": 17,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 1.0,
+  "a12": 0.5
+ },
+ "rc_gh_serverlessdemo_authorizer": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    308,
+    307,
+    306,
+    306,
+    306
+   ],
+   "arcs_median": 306,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    307,
+    305,
+    307,
+    307,
+    307
+   ],
+   "arcs_median": 307,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    284,
+    284,
+    284,
+    284,
+    284
+   ],
+   "arcs_median": 284,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.8212223631874724,
+  "a12": 0.56
+ },
+ "rc_itsdangerous_signer": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    55,
+    55,
+    55,
+    55,
+    55
+   ],
+   "arcs_median": 55,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    55,
+    55,
+    56,
+    56,
+    55
+   ],
+   "arcs_median": 55,
+   "sym_rounds": [
+    3,
+    1,
+    1,
+    1,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    45,
+    45,
+    45,
+    47,
+    45
+   ],
+   "arcs_median": 45,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.17701598287480413,
+  "a12": 0.7
+ },
+ "rc_joserfc_hs256": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    197,
+    190,
+    190,
+    191,
+    190
+   ],
+   "arcs_median": 190,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    190,
+    190,
+    190,
+    189,
+    190
+   ],
+   "arcs_median": 190,
+   "sym_rounds": [
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    163,
+    163,
+    164,
+    164,
+    163
+   ],
+   "arcs_median": 163,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.12305644499605098,
+  "a12": 0.24
+ },
+ "rc_jwcrypto_hs256": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    253,
+    248,
+    250,
+    249,
+    248
+   ],
+   "arcs_median": 249,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    243,
+    251,
+    253,
+    252,
+    252
+   ],
+   "arcs_median": 252,
+   "sym_rounds": [
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    211,
+    211,
+    211,
+    211,
+    211
+   ],
+   "arcs_median": 211,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.4605966187047713,
+  "a12": 0.66
+ },
+ "rc_oauthlib_hmac_sha1": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    185,
+    182,
+    183,
+    183,
+    183
+   ],
+   "arcs_median": 183,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    183,
+    183,
+    184,
+    184,
+    184
+   ],
+   "arcs_median": 184,
+   "sym_rounds": [
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    184,
+    184,
+    184,
+    184,
+    184
+   ],
+   "arcs_median": 184,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.3660525164449514,
+  "a12": 0.68
+ },
+ "rc_passlib_pbkdf2": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    101,
+    100,
+    100,
+    100,
+    100
+   ],
+   "arcs_median": 100,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    100,
+    100,
+    100,
+    100,
+    102
+   ],
+   "arcs_median": 100,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ],
+   "arcs_median": 100,
+   "sym_rounds": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 1.0,
+  "a12": 0.52
+ },
+ "rc_pyjwt_hs256": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    220,
+    219,
+    220,
+    220,
+    220
+   ],
+   "arcs_median": 220,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    220,
+    219,
+    220,
+    220,
+    220
+   ],
+   "arcs_median": 220,
+   "sym_rounds": [
+    1,
+    3,
+    3,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    202,
+    202,
+    202,
+    202,
+    202
+   ],
+   "arcs_median": 202,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 1.0,
+  "a12": 0.5
+ },
+ "rc_pyotp_totp": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    44,
+    44,
+    44,
+    45,
+    44
+   ],
+   "arcs_median": 44,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    44,
+    44,
+    44,
+    44,
+    44
+   ],
+   "arcs_median": 44,
+   "sym_rounds": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    44,
+    44,
+    44,
+    44,
+    44
+   ],
+   "arcs_median": 44,
+   "sym_rounds": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.4237107971667934,
+  "a12": 0.4
+ },
+ "rc_pythonjose_hs256": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    207,
+    205,
+    205,
+    205,
+    205
+   ],
+   "arcs_median": 205,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    204,
+    204,
+    204,
+    204,
+    204
+   ],
+   "arcs_median": 204,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    187,
+    187,
+    187,
+    187,
+    187
+   ],
+   "arcs_median": 187,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.005583616806378765,
+  "a12": 0.0
+ },
+ "rc_standardwebhooks": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    38,
+    38,
+    38,
+    38,
+    38
+   ],
+   "arcs_median": 38,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    39,
+    39,
+    38,
+    38,
+    39
+   ],
+   "arcs_median": 39,
+   "sym_rounds": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    39,
+    39,
+    39,
+    38,
+    38
+   ],
+   "arcs_median": 39,
+   "sym_rounds": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 0.06679806847513828,
+  "a12": 0.8
+ },
+ "_resolution": {},
+ "_curves": {
+  "grid": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ],
+  "curves": {
+   "fuzz": {},
+   "sidekick": {},
+   "symbolic": {}
+  }
+ }
+}

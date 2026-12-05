@@ -21,7 +21,7 @@ for t in sorted({r["target"] for r in rows}):
     p_u = float(stats.mannwhitneyu(near, far).pvalue)
     need = None
     for k in (50, 100, 200, 500, 1000, 2000, 5000):
-        if k > min(len(near), len(far)):
+        if k >= min(len(near), len(far)):  # subsamples of the full size would just repeat the data
             break
         hits = 0
         for _ in range(100):

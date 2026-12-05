@@ -1,0 +1,34 @@
+{
+ "target": "rc_pyotp_totp",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 44,
+ "curve": [
+  [
+   0.0,
+   43
+  ],
+  [
+   0.0,
+   44
+  ],
+  [
+   0.13870787620544434,
+   44
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.505428791046143,
+   "dur": 17.019067525863647,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

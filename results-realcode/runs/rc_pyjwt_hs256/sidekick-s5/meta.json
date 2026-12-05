@@ -1,0 +1,18 @@
+{
+ "target": "rc_pyjwt_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796473832.2783897,
+ "t_end": 1796473852.2763152,
+ "symbolic_rounds": [
+  {
+   "t": 9.00667428970337,
+   "dur": 10.490814447402954,
+   "examples": 205,
+   "added": 198
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

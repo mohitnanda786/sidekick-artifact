@@ -6,5 +6,7 @@
   (cross-region attacker), 200 warm-up pairs, then 2,000 requests per class per handler in random
   interleaved order over one keep-alive HTTPS session. 11:52-12:03 UTC.
 - `raw.csv`: every timed request; `summary.json`: Welch's t-test (cropped at the pooled 95th percentile),
-  Mann-Whitney U, and the smallest subsample size (from 50 to 2,000) at which >= 80 of 100 subsamples gave p < 0.01.
+  Mann-Whitney U, and `samples_per_class_for_80pct_power`. Note: this field was computed by a version of
+  analyze.py that also tried subsamples of the full size (2,000), which simply repeat the data; the value
+  2000 for V03 therefore only means that 1,000 per class was not enough (the script is fixed).
 - All resources in `sidekick-rg` were deleted after the measurement.

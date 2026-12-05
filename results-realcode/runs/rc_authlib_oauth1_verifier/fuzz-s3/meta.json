@@ -1,0 +1,11 @@
+{
+ "target": "rc_authlib_oauth1_verifier",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796469916.5697439,
+ "t_end": 1796469978.1074464,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

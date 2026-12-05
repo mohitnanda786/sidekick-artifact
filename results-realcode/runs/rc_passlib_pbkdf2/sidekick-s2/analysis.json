@@ -1,0 +1,34 @@
+{
+ "target": "rc_passlib_pbkdf2",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 100,
+ "curve": [
+  [
+   0.0,
+   99
+  ],
+  [
+   0.0,
+   100
+  ],
+  [
+   0.5436291694641113,
+   100
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 6.006180763244629,
+   "dur": 17.021462202072144,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

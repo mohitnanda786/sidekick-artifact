@@ -1,0 +1,18 @@
+{
+ "target": "rc_gh_serverlessdemo_authorizer",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796471567.468751,
+ "t_end": 1796471593.9466648,
+ "symbolic_rounds": [
+  {
+   "t": 15.529506206512451,
+   "dur": 10.44802737236023,
+   "examples": 188,
+   "added": 185
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

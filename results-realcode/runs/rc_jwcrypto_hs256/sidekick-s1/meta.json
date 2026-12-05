@@ -1,0 +1,18 @@
+{
+ "target": "rc_jwcrypto_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796472649.0987809,
+ "t_end": 1796472665.9902961,
+ "symbolic_rounds": [
+  {
+   "t": 6.006210565567017,
+   "dur": 10.384955406188965,
+   "examples": 112,
+   "added": 112
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,18 @@
+{
+ "target": "rc_pyotp_totp",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796474194.8416867,
+ "t_end": 1796474217.8714383,
+ "symbolic_rounds": [
+  {
+   "t": 5.503255128860474,
+   "dur": 17.02622127532959,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}
