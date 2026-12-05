@@ -1,0 +1,18 @@
+{
+ "target": "s02_action_ct",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796459943.7925029,
+ "t_end": 1796459960.2317111,
+ "symbolic_rounds": [
+  {
+   "t": 5.502139568328857,
+   "dur": 10.43668007850647,
+   "examples": 125,
+   "added": 124
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

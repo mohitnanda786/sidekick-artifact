@@ -1,0 +1,11 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796461271.494126,
+ "t_end": 1796461333.0295084,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

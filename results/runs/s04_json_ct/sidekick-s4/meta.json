@@ -1,0 +1,18 @@
+{
+ "target": "s04_json_ct",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796460392.115396,
+ "t_end": 1796460408.0362892,
+ "symbolic_rounds": [
+  {
+   "t": 5.505842924118042,
+   "dur": 10.415010452270508,
+   "examples": 193,
+   "added": 192
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

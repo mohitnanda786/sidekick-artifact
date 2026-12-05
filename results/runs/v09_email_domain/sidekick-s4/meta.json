@@ -1,0 +1,18 @@
+{
+ "target": "v09_email_domain",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796462775.5948508,
+ "t_end": 1796462793.1237247,
+ "symbolic_rounds": [
+  {
+   "t": 6.006163120269775,
+   "dur": 11.022432565689087,
+   "examples": 32,
+   "added": 32
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

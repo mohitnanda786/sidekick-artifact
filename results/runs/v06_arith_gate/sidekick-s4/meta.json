@@ -1,0 +1,18 @@
+{
+ "target": "v06_arith_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796462009.4873426,
+ "t_end": 1796462026.9972646,
+ "symbolic_rounds": [
+  {
+   "t": 6.5058629512786865,
+   "dur": 10.503712892532349,
+   "examples": 181,
+   "added": 181
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

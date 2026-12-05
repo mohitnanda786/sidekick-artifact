@@ -1,0 +1,11 @@
+{
+ "target": "v03_user_enum",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796461099.6410797,
+ "t_end": 1796461161.1757324,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

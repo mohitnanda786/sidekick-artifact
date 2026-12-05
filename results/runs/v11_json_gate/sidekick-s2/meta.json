@@ -1,0 +1,18 @@
+{
+ "target": "v11_json_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796463263.284925,
+ "t_end": 1796463283.217574,
+ "symbolic_rounds": [
+  {
+   "t": 9.00771164894104,
+   "dur": 10.424493789672852,
+   "examples": 215,
+   "added": 212
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

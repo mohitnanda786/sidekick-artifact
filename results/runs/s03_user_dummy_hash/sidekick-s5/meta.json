@@ -1,0 +1,18 @@
+{
+ "target": "s03_user_dummy_hash",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796460175.0148544,
+ "t_end": 1796460191.0193028,
+ "symbolic_rounds": [
+  {
+   "t": 5.509279251098633,
+   "dur": 10.495096206665039,
+   "examples": 152,
+   "added": 151
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

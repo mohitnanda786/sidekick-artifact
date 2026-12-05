@@ -1,0 +1,18 @@
+{
+ "target": "s01_apikey_ct",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796459739.7059746,
+ "t_end": 1796459756.2485943,
+ "symbolic_rounds": [
+  {
+   "t": 5.504245281219482,
+   "dur": 10.538054466247559,
+   "examples": 215,
+   "added": 208
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,11 @@
+{
+ "target": "v02_length_then_loop",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796460776.6825442,
+ "t_end": 1796460838.2206483,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,11 @@
+{
+ "target": "v05_action_gate",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796461517.5253701,
+ "t_end": 1796461579.0641766,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}
