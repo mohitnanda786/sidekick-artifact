@@ -5,3 +5,4 @@ __pycache__/
 *.blg
 *.bbl
 *.out
+paper/pg-*.png
