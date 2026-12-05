@@ -1,0 +1,27 @@
+{
+ "target": "s04_json_ct",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.07645010948181152,
+   8
+  ],
+  [
+   38.24705457687378,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

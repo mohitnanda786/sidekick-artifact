@@ -1,0 +1,11 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796463361.1248949,
+ "t_end": 1796463422.6590126,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

@@ -1,0 +1,160 @@
+{
+ "target": "v05_action_gate",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 13,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.09234261512756348,
+   9
+  ],
+  [
+   0.1252884864807129,
+   12
+  ],
+  [
+   0.5170440673828125,
+   13
+  ],
+  [
+   6.172376871109009,
+   13
+  ],
+  [
+   6.442629337310791,
+   13
+  ],
+  [
+   6.478626489639282,
+   13
+  ]
+ ],
+ "n_candidates": 4,
+ "tested": [
+  {
+   "t": 0.5170440673828125,
+   "input": "42e909bd8f7dd9edc695bd5d7141242d017051da",
+   "args": [
+    "rotate-keys",
+    "a\ufffdrtote-keys"
+   ],
+   "alt": 0,
+   "cost": 12,
+   "cost_alt": 10,
+   "output": "{\"body\": \"forbidden\", \"statusCode\": 403}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -78.75369699026191,
+    -81.54532507369913
+   ],
+   "p_by_resolution": {
+    "1": 0.0,
+    "1000": 1.0456984345114497e-12,
+    "10000": 0.8062786404205915,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 6.172376871109009,
+   "input": "9ccaf9a2cafe9e25bf369dac4ccf44eb26f3b741",
+   "args": [
+    "rotate-keys",
+    "adrtote-keys"
+   ],
+   "alt": 0,
+   "cost": 14,
+   "cost_alt": 10,
+   "output": "{\"body\": \"forbidden\", \"statusCode\": 403}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -73.58335994039999,
+    -69.45253772936803
+   ],
+   "p_by_resolution": {
+    "1": 0.0,
+    "1000": 1.1387143422053389e-11,
+    "10000": 0.0006171909941247734,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 6.442629337310791,
+   "input": "c9c12542e3b61c141e89ff8c428deee487273bc1",
+   "args": [
+    "rotate-keys",
+    "admtote-keys"
+   ],
+   "alt": 0,
+   "cost": 16,
+   "cost_alt": 10,
+   "output": "{\"body\": \"forbidden\", \"statusCode\": 403}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -110.96266151811096,
+    -109.44168169722843
+   ],
+   "p_by_resolution": {
+    "1": 0.0,
+    "1000": 6.217295059456801e-31,
+    "10000": 0.1320090995475698,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 6.478626489639282,
+   "input": "1a40a78e3f9364d8f2751b30b42012b7d2e0e1d9",
+   "args": [
+    "rotate-keys",
+    "adm-kte-keys"
+   ],
+   "alt": 0,
+   "cost": 18,
+   "cost_alt": 10,
+   "output": "{\"body\": \"forbidden\", \"statusCode\": 403}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -139.92889042573802,
+    -141.28042019339682
+   ],
+   "p_by_resolution": {
+    "1": 0.0,
+    "1000": 7.466955299263155e-36,
+    "10000": 0.05646419808789242,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.5170440673828125,
+ "symbolic_rounds": []
+}

@@ -1,0 +1,18 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796461423.9423556,
+ "t_end": 1796461453.3277016,
+ "symbolic_rounds": [
+  {
+   "t": 18.510512351989746,
+   "dur": 10.374491453170776,
+   "examples": 210,
+   "added": 210
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

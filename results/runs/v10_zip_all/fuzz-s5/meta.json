@@ -1,0 +1,11 @@
+{
+ "target": "v10_zip_all",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796462932.6444404,
+ "t_end": 1796462994.1816084,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

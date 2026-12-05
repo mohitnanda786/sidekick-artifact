@@ -1,0 +1,18 @@
+{
+ "target": "v03_user_enum",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796461255.1069982,
+ "t_end": 1796461271.4917283,
+ "symbolic_rounds": [
+  {
+   "t": 5.505684852600098,
+   "dur": 10.378639936447144,
+   "examples": 122,
+   "added": 118
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}
