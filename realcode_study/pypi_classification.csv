@@ -1,0 +1,89 @@
+rank,package,downloads,category,reason,evidence,eq_hits_flagged,constant_time_helper_uses
+9,cryptography,1361212430,Not applicable,cryptographic primitives / offline encryption,,19,7
+35,pyjwt,752328611,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,1,1
+81,google-auth,438178965,Not applicable,client-side authentication,,2,0
+131,requests-oauthlib,266299456,Not applicable,client-side authentication,,2,0
+132,oauthlib,263276049,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,16,9
+152,tiktoken,230045351,Not applicable,tokenizer or parser,,4,0
+156,tokenizers,226031914,Not applicable,tokenizer or parser,,0,0
+163,itsdangerous,220995926,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,1
+199,bcrypt,170939471,Not applicable,cryptographic primitives / offline encryption,,0,0
+201,pynacl,167453764,Not applicable,cryptographic primitives / offline encryption,,2,0
+218,authlib,154510346,"Server-side, built-in == on a secret",OAuth 1 verifier and PKCE plain challenge compared with ==; JWS/JWT paths use compare_digest,authlib/oauth1/rfc5849/models.py:106; authlib/oauth2/rfc7636/challenge.py:25,12,7
+234,joserfc,146456163,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,4,2
+247,asn1crypto,138828313,Not applicable,cryptographic primitives / offline encryption,,0,0
+265,google-auth-httplib2,124455461,Not applicable,client-side authentication,,0,0
+277,google-auth-oauthlib,117902492,Not applicable,client-side authentication,,0,0
+283,asttokens,114777429,Not applicable,tokenizer or parser,,3,0
+335,pycryptodome,85710441,Not applicable,cryptographic primitives / offline encryption,,27,34
+358,pytokens,79740600,Not applicable,tokenizer or parser,,16,0
+445,pycryptodomex,55728932,Not applicable,cryptographic primitives / offline encryption,,22,0
+449,requests-aws4auth,54611755,Not applicable,client-side authentication,,0,0
+522,pyotp,44009770,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,1,7
+623,passlib,33689924,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,6,18
+644,supabase-auth,32016965,Not applicable,client-side authentication,,2,0
+663,python-jose,30166918,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,1,1
+717,oauth2client,27250649,Not applicable,client-side authentication,,1,0
+853,msoffcrypto-tool,20013619,Not applicable,cryptographic primitives / offline encryption,,6,0
+881,aws-requests-auth,18865621,Not applicable,client-side authentication,,0,0
+892,jwcrypto,18394312,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,1,2
+899,oscrypto,18159524,Not applicable,cryptographic primitives / offline encryption,,2,0
+1023,pydata-google-auth,14854541,Not applicable,client-side authentication,,0,0
+1076,keyrings-google-artifactregistry-auth,13668043,Not applicable,client-side authentication,,0,0
+1107,webauthn,13053875,"Server-side, no shared-secret comparison","verification uses public-key signatures; compared values (challenges, key IDs) are not secret from the client",,7,0
+1276,gcloud-aio-auth,10239819,Not applicable,client-side authentication,,0,0
+1284,microsoft-kiota-authentication-azure,10068160,Not applicable,client-side authentication,,0,0
+1313,pycrypto,9664526,Not applicable,cryptographic primitives / offline encryption,,1,0
+1415,auth0-python,8311186,Not applicable,client-side authentication,,1,0
+1416,standardwebhooks,8303595,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,3
+1430,djangorestframework-simplejwt,8114927,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,2,0
+1548,django-allauth,7081177,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,17,10
+1558,tokenize-rt,6988138,Not applicable,tokenizer or parser,,0,0
+1593,django-oauth-toolkit,6709991,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,4,2
+1606,azure-mgmt-authorization,6622388,Not applicable,client-side authentication,,0,0
+1765,django-otp,5532632,"Server-side, integer comparison",OTP compared as an integer with ==; no character-wise early exit,,3,0
+1784,social-auth-core,5424105,"Server-side, built-in == on a secret",partial-pipeline token and e-mail validation code compared with == (the code is first looked up in the database),"social_core/strategy.py:176,179,246",18,34
+1834,social-auth-app-django,5226833,"Server-side, built-in == on a secret",partial-pipeline confirmation nonce compared with ==,social_django/strategy.py:235,1,0
+1901,flask-jwt-extended,4928914,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,2
+1988,onepassword-sdk,4573082,Not applicable,client-side authentication,,2,0
+2103,pymongo-auth-aws,4170737,Not applicable,client-side authentication,,0,0
+2244,aws-bedrock-token-generator,3653777,Not applicable,client-side authentication,,0,0
+2388,django-two-factor-auth,3228262,"Server-side, integer comparison",OTP compared as an integer with ==; no character-wise early exit,,6,0
+2492,jwt,3009201,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,2
+2559,josepy,2882060,Not applicable,client-side authentication,,0,0
+2974,djangorestframework-api-key,2271741,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,2
+2992,rauth,2250915,Not applicable,client-side authentication,,0,0
+2993,tokenspeed-triton,2248843,Not applicable,tokenizer or parser,,6,0
+3006,types-authlib,2222931,Not applicable,type stubs,,0,0
+3068,tokenspeed-mla,2129960,Not applicable,tokenizer or parser,,0,0
+3211,types-passlib,1913851,Not applicable,type stubs,,0,0
+3512,keystoneauth1,1580073,Not applicable,client-side authentication,,1,0
+3518,microsoft-agents-authentication-msal,1577716,Not applicable,client-side authentication,,1,0
+3526,intuit-oauth,1572294,Not applicable,client-side authentication,,2,0
+3552,types-oauthlib,1547047,Not applicable,type stubs,,0,0
+3625,requests-oauth2client,1488337,Not applicable,client-side authentication,,12,0
+3740,curated-tokenizers,1392844,Not applicable,tokenizer or parser,,0,0
+3779,types-python-jose,1371178,Not applicable,type stubs,,0,0
+3832,flask-httpauth,1331155,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,4
+3864,json-stream-rs-tokenizer,1306400,Not applicable,tokenizer or parser,,1,0
+3926,requests-oauth,1273296,Not applicable,client-side authentication,,1,0
+3930,authzed,1270536,Not applicable,client-side authentication,,0,0
+3934,authres,1265008,Not applicable,tokenizer or parser,,6,0
+4118,types-cryptography,1146462,Not applicable,type stubs,,0,0
+4166,flask-bcrypt,1125059,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,0,1
+4289,token-bucket,1066000,Not applicable,tokenizer or parser,,0,0
+4329,requests-auth-aws-sigv4,1048462,Not applicable,client-side authentication,,0,0
+4448,pwned-passwords-django,999019,Not applicable,client-side authentication,,0,0
+4466,dj-rest-auth,989677,"Server-side, constant-time",all secret comparisons found use a constant-time helper (directly or via PyJWT/passlib/bcrypt),,2,1
+4498,ntlm-auth,974043,Not applicable,client-side authentication,,1,0
+4515,httpx-auth,962572,Not applicable,client-side authentication,,0,0
+4530,google-auth-stubs,955788,Not applicable,type stubs,,0,0
+4610,atlassian-jwt-auth,908917,"Server-side, no shared-secret comparison","verification uses public-key signatures; compared values (challenges, key IDs) are not secret from the client",,1,0
+4725,aws-cryptographic-material-providers,871489,Not applicable,cryptographic primitives / offline encryption,,63,0
+4731,aws-cryptography-internal-dynamodb,870236,Not applicable,cryptographic primitives / offline encryption,,24,0
+4734,aws-cryptography-internal-kms,869627,Not applicable,cryptographic primitives / offline encryption,,34,0
+4735,aws-cryptography-internal-standard-library,869244,Not applicable,cryptographic primitives / offline encryption,,2,0
+4736,aws-cryptography-internal-primitives,869156,Not applicable,cryptographic primitives / offline encryption,,20,0
+4854,crypto,815292,Not applicable,cryptographic primitives / offline encryption,,0,0
+4900,pyjwt-key-fetcher,796456,Not applicable,client-side authentication,,0,0
+4940,httpx-oauth,777845,Not applicable,client-side authentication,,0,0

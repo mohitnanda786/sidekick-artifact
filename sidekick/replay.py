@@ -10,13 +10,11 @@ import json
 import os
 import sys
 
-import bench
-
-BENCH_DIR = os.path.dirname(bench.__file__)
+from sidekick.targets import module_name, trace_dirs
 
 
 def load(target):
-    return importlib.import_module("bench." + target)
+    return importlib.import_module(module_name(target))
 
 
 def observe(mod, args):
@@ -27,8 +25,10 @@ def observe(mod, args):
     return json.dumps(out, sort_keys=True)
 
 
-def trace(mod, args):
+def trace(mod, args, dirs=None):
     """Return (output, frozenset of arcs, cost, path signature)."""
+    if dirs is None:
+        dirs = (trace_dirs(mod.__name__.split(".")[-1].split("__inst")[0]))
     arcs = set()
     hits = {}
     cost = 0
@@ -48,7 +48,7 @@ def trace(mod, args):
         return local
 
     def glob(frame, event, arg):
-        if frame.f_code.co_filename.startswith(BENCH_DIR):
+        if frame.f_code.co_filename.startswith(dirs):
             return local
         return None
 

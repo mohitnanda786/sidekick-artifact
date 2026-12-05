@@ -49,8 +49,11 @@ def run_symbolic_only(target, budget, outdir, corpus, t0, first_timeout=12.0):
 def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_rounds=3):
     corpus = os.path.join(outdir, "corpus")
     os.makedirs(corpus, exist_ok=True)
-    n = len(load(target).FIELDS)
+    mod = load(target)
+    n = len(mod.FIELDS)
     write_input(corpus, encode([""] * n), "seed-")
+    for s in getattr(mod, "SEEDS", []):  # valid inputs a developer would supply (real-code targets)
+        write_input(corpus, encode(s), "seed-")
     if mode == "symbolic":
         t0 = time.time()
         events = run_symbolic_only(target, budget, outdir, corpus, t0)

@@ -9,8 +9,11 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from sidekick.orchestrator import run  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "bench"))
-               if f[0] in "vs" and f[1].isdigit())
+if os.environ.get("SK_SUITE") == "real":
+    BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "realtargets")) if f.startswith("rc_"))
+else:
+    BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "bench"))
+                   if f[0] in "vs" and f[1].isdigit())
 if os.environ.get("SK_TARGETS"):
     BENCH = [b for b in BENCH if b in os.environ["SK_TARGETS"].split(",")]
 MODES = os.environ.get("SK_MODES", "fuzz,sidekick").split(",")

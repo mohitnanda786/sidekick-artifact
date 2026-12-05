@@ -20,11 +20,9 @@ import time
 import numpy as np
 from scipy import stats
 
-import bench
 from sidekick.encoding import decode
 from sidekick.replay import trace
-
-BENCH_DIR = os.path.dirname(bench.__file__)
+from sidekick.targets import module_name, module_path
 ALPHA = 0.01
 N_PER_CLASS = 2000
 MAX_CANDIDATES = 6
@@ -32,7 +30,7 @@ RESOLUTIONS_NS = [1, 1_000, 10_000, 100_000, 1_000_000]
 
 
 def secret_defaults(target):
-    src = open(os.path.join(BENCH_DIR, target + ".py")).read()
+    src = open(module_path(target)).read()
     out = {}
     for var, expr in re.findall(r'os\.environ\.get\("(\w+)",\s*(.+?)\)', src):
         out[var] = eval(expr, {})  # trusted benchmark source
@@ -61,7 +59,7 @@ def instance(target, env):
     try:
         _counter[0] += 1
         spec = importlib.util.spec_from_file_location(
-            f"bench.{target}__inst{_counter[0]}", os.path.join(BENCH_DIR, target + ".py"))
+            f"{module_name(target)}__inst{_counter[0]}", module_path(target))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
     finally:

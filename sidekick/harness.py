@@ -5,11 +5,12 @@ import sys
 import atheris
 
 from sidekick.encoding import decode
+from sidekick.targets import module_name, trace_packages
 
 TARGET = sys.argv.pop(1)
 
-with atheris.instrument_imports(include=["bench"]):
-    mod = importlib.import_module("bench." + TARGET)
+with atheris.instrument_imports(include=["bench", "realtargets"] + trace_packages(TARGET)):
+    mod = importlib.import_module(module_name(TARGET))
 
 N = len(mod.FIELDS)
 

@@ -1,0 +1,48 @@
+{
+ "SungardAS_aws-services-authorizer": {
+  "files": 2,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "approov_aws-api-gateway_approov-proxy-authorizer": {
+  "files": 13,
+  "ct_uses": 5,
+  "eq_hits": []
+ },
+ "awslabs_aws-apigateway-lambda-authorizer-blueprints": {
+  "files": 1,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "medwig_serverless-python-custom-authorizer-example": {
+  "files": 2,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "auth.py",
+    "line": 29,
+    "expr": "token == ACCESS_TOKEN"
+   }
+  ]
+ },
+ "michaelruocco_api-gateway-jwt-lambda-authorizer": {
+  "files": 18,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "mukulmantosh_ServerlessDemo": {
+  "files": 34,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "nprapps_anno-lambda-authorizer": {
+  "files": 0,
+  "ct_uses": 0,
+  "eq_hits": []
+ },
+ "rswift_sturdy-dollop": {
+  "files": 2,
+  "ct_uses": 0,
+  "eq_hits": []
+ }
+}
