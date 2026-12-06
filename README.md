@@ -26,6 +26,7 @@ wall-clock timing confirms the difference in two independent batches.
 | `realcode_study/` | PyPI corpus (88 packages), static screen and per-package classification. |
 | `results-realcode/` | Real-code campaigns (210) and direct timing results. |
 | `results-azure/` | Real Azure Functions deployment: raw timings and summary. |
+| `results-long/` | 480 campaigns of 10 minutes (10 seeds, three configurations) run with `pc/long_runs.sh`. |
 | `pc/` | Resumable long-run kit for WSL2 (`long_runs.sh`), Azure deploy/measure scripts, and an AWS Lambda variant. |
 | `results/` | Raw results used in the paper: every campaign's corpus, `meta.json` and `analysis*.json`, plus `summary.json`, `summary_noexp.json`, `calibration.json` and the coverage figure. |
 | `paper/` | LaTeX source (`sidekick.tex`, `refs.bib`), figure and compiled PDF. |
