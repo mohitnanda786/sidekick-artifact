@@ -392,7 +392,7 @@ Third-party packages and repositories were analyzed as local copies of public co
 \section{Conclusion}
 On our benchmark SideKick detected 10 of 12 handlers, exactly the union of its two components and the same as a fuzz-then-solve portfolio; interleaving showed no detection benefit and no handler-level comparison is significant. A cheap static screen flags as many handlers; dynamic analysis adds the control-flow leak and the hidden comparison it misses, witness inputs and effect sizes. Specificity comes from the deterministic cost filter; the in-process timing test is not calibrated; its sign agreement with the cost difference is weak evidence. On five real advisories, the binary verdict separated none from its fix; effect sizes separated the Django pairs. Under cross-region jitter only the PBKDF2 leak was detectable. Calibrated confirmation, a genuine hybrid and seed-free searches remain open.
 
-\textbf{Data availability.} Code, harnesses and raw results: \url{https://github.com/mohitnanda786/sidekick-artifact} (tag \texttt{paper-draft-v5}).
+\textbf{Data availability.} Code, harnesses and raw results: \url{https://github.com/mohitnanda786/sidekick-artifact} (branch \texttt{long-runs-and-aws}, commit \texttt{912bd20}).
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}
