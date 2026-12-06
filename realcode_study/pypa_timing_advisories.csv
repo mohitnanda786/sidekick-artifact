@@ -1,42 +1,42 @@
 id,package,cve,timing,kind,lang,selection,note
 PYSEC-2026-2430,crawlee,CVE-2026-46497,no,none,python,excluded: not a timing vulnerability,SSRF via sitemap-derived URLs; not a timing bug
 PYSEC-2021-62,cryptography,CVE-2020-25659,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),Bleichenbacher timing in RSA decryption API (OpenSSL-backed)
-PYSEC-2018-7,django-anymail,CVE-2018-6596,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",webhooks/base.py comparison of WEBHOOK_AUTHORIZATION secret
-PYSEC-2020-37,django-basic-auth-ip-whitelist,CVE-2020-4071,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",character-by-character basic-auth credential comparison
-PYSEC-2016-16,django,CVE-2016-2513,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",password hasher enables user enumeration via login timing
-PYSEC-2024-57,django,CVE-2024-39329,yes,user-enum,python,selected: harnessed (vulnerable/fixed pair),"ModelBackend.authenticate, users with unusable password"
-PYSEC-2026-42,django,CVE-2025-13473,yes,user-enum,python,selected: harnessed (vulnerable/fixed pair),modwsgi.check_password user enumeration
-PYSEC-2026-1325,ecdsa,CVE-2024-23342,yes,crypto-math,python,"not selected: in scope, not harnessed (convenience selection; future work)",Minerva nonce leak in ECDSA signing on P-256
-PYSEC-2026-1331,ethyca-fides,CVE-2024-45052,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",Fides webserver login response time reveals valid usernames
-PYSEC-2026-1358,fastapi-api-key,CVE-2026-23996,yes,other,python,"not selected: in scope, not harnessed (convenience selection; future work)",verify_key random delay applied only on failures
-PYSEC-2024-199,gradio,CVE-2024-47869,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",analytics_dashboard hash comparison not constant time
-PYSEC-2026-1416,gradio,CVE-2024-1729,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",app password comparison terminates early
+PYSEC-2018-7,django-anymail,CVE-2018-6596,yes,string-compare,python,selected: harnessed (v2 seed-free study),webhooks/base.py comparison of WEBHOOK_AUTHORIZATION secret
+PYSEC-2020-37,django-basic-auth-ip-whitelist,CVE-2020-4071,yes,string-compare,python,selected: harnessed (v2 seed-free study),character-by-character basic-auth credential comparison
+PYSEC-2016-16,django,CVE-2016-2513,yes,user-enum,python,not harnessed: Django 1.9 does not run on Python 3.13,password hasher enables user enumeration via login timing
+PYSEC-2024-57,django,CVE-2024-39329,yes,user-enum,python,selected: harnessed (CVE study + v2 seed-free study),"ModelBackend.authenticate, users with unusable password"
+PYSEC-2026-42,django,CVE-2025-13473,yes,user-enum,python,selected: harnessed (CVE study + v2 seed-free study),modwsgi.check_password user enumeration
+PYSEC-2026-1325,ecdsa,CVE-2024-23342,yes,crypto-math,python,not harnessed: no fixed version (project considers side channels out of scope),Minerva nonce leak in ECDSA signing on P-256
+PYSEC-2026-1331,ethyca-fides,CVE-2024-45052,yes,user-enum,python,not harnessed: deferred (framework stubs: FastAPI/SQLAlchemy login flow),Fides webserver login response time reveals valid usernames
+PYSEC-2026-1358,fastapi-api-key,CVE-2026-23996,yes,other,python,"not harnessed: deferred (leak is a failure-only random delay, not a comparison)",verify_key random delay applied only on failures
+PYSEC-2024-199,gradio,CVE-2024-47869,yes,string-compare,python,not harnessed: the advisory's listed last vulnerable version already contains hmac.compare_digest (advisory version-range error),analytics_dashboard hash comparison not constant time
+PYSEC-2026-1416,gradio,CVE-2024-1729,yes,string-compare,python,not harnessed: the advisory's listed last vulnerable version already contains hmac.compare_digest (advisory version-range error),app password comparison terminates early
 PYSEC-2026-2554,kolibri,CVE-2026-48053,no,none,python,excluded: not a timing vulnerability,unauthenticated SSRF in RemoteFacilityUserViewset
-PYSEC-2026-4061,lightrag-hku,CVE-2026-85725,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",verify_password plaintext == comparison
-PYSEC-2026-1590,lollms,CVE-2025-6386,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",authenticate_user password == comparison
+PYSEC-2026-4061,lightrag-hku,CVE-2026-85725,yes,string-compare,python,selected: harnessed (v2 seed-free study),verify_password plaintext == comparison
+PYSEC-2026-1590,lollms,CVE-2025-6386,yes,string-compare,python,not harnessed: no fixed release on PyPI (fixed by commit only),authenticate_user password == comparison
 PYSEC-2026-1595,m2crypto,CVE-2023-50781,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),"Bleichenbacher in m2crypto (OpenSSL wrapper), incomplete fix"
-PYSEC-2023-22,mailman,CVE-2021-34337,yes,string-compare,unclear,"not selected: in scope, not harnessed (convenience selection; future work)",REST API password recoverable via timing
-PYSEC-2026-4114,oauthlib,CVE-2026-49265,yes,string-compare,python,selected: harnessed (vulnerable/fixed pair),PKCE code_challenge_method_plain and s256 use ==
-PYSEC-2026-1716,octoprint,CVE-2026-23892,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",API key validation short-circuits on first mismatch
-PYSEC-2026-3594,open-webui,CVE-2026-59218,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",signin runs bcrypt only for existing emails
-PYSEC-2024-290,openslides,CVE-2024-22893,yes,string-compare,unclear,"not selected: in scope, not harnessed (convenience selection; future work)",password hash comparison with content-dependent runtime
-PYSEC-2014-49,plone,CVE-2012-5507,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",Zope AuthEncoding.py password validation timing
+PYSEC-2023-22,mailman,CVE-2021-34337,yes,string-compare,unclear,selected: harnessed (v2 seed-free study),REST API password recoverable via timing
+PYSEC-2026-4114,oauthlib,CVE-2026-49265,yes,string-compare,python,selected: harnessed (CVE study + v2 seed-free study),PKCE code_challenge_method_plain and s256 use ==
+PYSEC-2026-1716,octoprint,CVE-2026-23892,yes,string-compare,python,selected: harnessed (v2 seed-free study),API key validation short-circuits on first mismatch
+PYSEC-2026-3594,open-webui,CVE-2026-59218,yes,user-enum,python,selected: harnessed (v2 seed-free study),signin runs bcrypt only for existing emails
+PYSEC-2024-290,openslides,CVE-2024-22893,yes,string-compare,unclear,not harnessed: affected 4.x not on PyPI,password hash comparison with content-dependent runtime
+PYSEC-2014-49,plone,CVE-2012-5507,yes,string-compare,python,"not harnessed: deferred (leak is in Zope AccessControl, separate package)",Zope AuthEncoding.py password validation timing
 PYSEC-2026-3510,praisonai,CVE-2026-56837,no,none,python,excluded: not a timing vulnerability,unsigned webhooks processed when secret missing; auth bypass
 PYSEC-2026-3885,praisonai,CVE-2026-55539,no,none,python,excluded: not a timing vulnerability,Jobs API has no authentication; auth bypass
 PYSEC-2026-3887,praisonai,CVE-2026-55534,no,none,python,excluded: not a timing vulnerability,serve agents --api-key ignored; auth bypass
 PYSEC-2026-3894,praisonai,CVE-2026-55538,no,none,python,excluded: not a timing vulnerability,same --api-key ignored issue as item 25; auth bypass
 PYSEC-2026-3899,praisonaiagents,CVE-2026-55528,no,none,python,excluded: not a timing vulnerability,AgentServer auth_token declared but never enforced
 PYSEC-2026-2995,pyload-ng,CVE-2026-48737,no,none,python,excluded: not a timing vulnerability,SSRF guard bypass via IPv6 transition addresses
-PYSEC-2026-3028,pyquorum,CVE-2026-44368,yes,crypto-math,python,"not selected: in scope, not harnessed (convenience selection; future work)",mul_mod loop time depends on operand Hamming weight
-PYSEC-2017-28,python-jose,CVE-2016-7036,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",HMAC comparison not constant time
-PYSEC-2026-3052,richie,CVE-2026-26717,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",sync_course_run_from_request HMAC signature == check
-PYSEC-2020-100,rsa,CVE-2020-25658,yes,crypto-math,python,selected: harnessed (vulnerable/fixed pair),Bleichenbacher timing in RSA decryption API
-PYSEC-2026-1922,signxml,CVE-2025-48995,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",XMLVerifier HMAC compared with user-supplied hash
-PYSEC-2014-116,swift,CVE-2014-0006,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",TempURL middleware signature timing side channel
-PYSEC-2026-2008,vantage6-server,CVE-2024-21671,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",login response time reveals usernames
-PYSEC-2026-2005,vantage6,CVE-2024-24770,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",/recover/lost and /2fa/lost reveal usernames by timing
-PYSEC-2026-2026,vllm,CVE-2025-59425,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",bearer API key validation string comparison
-PYSEC-2020-153,wagtail,CVE-2020-11037,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",Privacy shared-password character-by-character comparison
-PYSEC-2021-95,websockets,CVE-2021-33880,yes,string-compare,python,selected: harnessed (vulnerable/fixed pair),basic_auth_protocol_factory credentials comparison
+PYSEC-2026-3028,pyquorum,CVE-2026-44368,yes,crypto-math,python,not harnessed: leaking mul_mod is implemented in Rust,mul_mod loop time depends on operand Hamming weight
+PYSEC-2017-28,python-jose,CVE-2016-7036,yes,string-compare,python,selected: harnessed (v2 seed-free study),HMAC comparison not constant time
+PYSEC-2026-3052,richie,CVE-2026-26717,yes,string-compare,python,selected: harnessed (v2 seed-free study),sync_course_run_from_request HMAC signature == check
+PYSEC-2020-100,rsa,CVE-2020-25658,yes,crypto-math,python,selected: harnessed (CVE study + v2 seed-free study),Bleichenbacher timing in RSA decryption API
+PYSEC-2026-1922,signxml,CVE-2025-48995,yes,string-compare,python,not harnessed: deferred (HMAC compare inside cryptography-backed verifier),XMLVerifier HMAC compared with user-supplied hash
+PYSEC-2014-116,swift,CVE-2014-0006,yes,string-compare,python,not harnessed: affected versions not on PyPI,TempURL middleware signature timing side channel
+PYSEC-2026-2008,vantage6-server,CVE-2024-21671,yes,user-enum,python,not harnessed: deferred (framework stubs),login response time reveals usernames
+PYSEC-2026-2005,vantage6,CVE-2024-24770,yes,user-enum,python,not harnessed: deferred (framework stubs),/recover/lost and /2fa/lost reveal usernames by timing
+PYSEC-2026-2026,vllm,CVE-2025-59425,yes,string-compare,python,selected: harnessed (v2 seed-free study),bearer API key validation string comparison
+PYSEC-2020-153,wagtail,CVE-2020-11037,yes,string-compare,python,selected: harnessed (v2 seed-free study),Privacy shared-password character-by-character comparison
+PYSEC-2021-95,websockets,CVE-2021-33880,yes,string-compare,python,selected: harnessed (CVE study + v2 seed-free study),basic_auth_protocol_factory credentials comparison
 PYSEC-2026-1066,wolfcrypt,CVE-2019-13628,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),wolfCrypt ECDSA scalar multiplication in ecc.c
 PYSEC-2014-75,zope2,CVE-2012-5507,yes,string-compare,python,excluded: duplicate CVE (same advisory listed under another package),same CVE-2012-5507 as item 22 (Zope AuthEncoding.py)
