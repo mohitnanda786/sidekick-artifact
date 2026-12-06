@@ -18,15 +18,17 @@ wall-clock timing confirms the difference in two independent batches.
 |---|---|
 | `bench/` | 12 seeded vulnerable handlers (`v01`–`v12`) and 4 constant-time controls (`s01`–`s04`). Each declares `FIELDS`, `SECRET_ENV`, `handler(event, context)` and a typed `entry(...)` used by the fuzzer and CrossHair. |
 | `sidekick/harness.py` | Atheris harness. |
-| `sidekick/orchestrator.py` | One campaign. `fuzz` = Atheris only; `sidekick` = Atheris + stagnation detector + CrossHair (Atheris is paused with SIGSTOP while CrossHair runs, so both get the same CPU and wall-clock budget); `symbolic` = CrossHair only, with doubling time limits. |
+| `sidekick/orchestrator.py` | One campaign. Configurations `fuzz`, `dict`, `symbolic`, `portfolio`, `sidekick` (see the module docstring). |
 | `sidekick/oracle.py` | Replays the corpus under the real and two alternative secrets, selects candidates, confirms them with Welch t-tests (two batches, Bonferroni). |
 | `sidekick/symbolic.py` | Wrapper around `crosshair cover`. |
 | `experiments/` | `run_all.py` (campaigns; `SK_MODES`, `SK_SEEDS`, `SK_BUDGET`, `SK_SUITE=real`), `analyze_all.py` (oracle, aggregation, ablation, calibration), `direct_timing.py` (attacker-view test of built-in `==`), `plot.py` (figure). |
 | `realtargets/` | Harnesses for 14 real verification paths (11 PyPI libraries, 3 public Lambda authorizers; `fetch_gh.sh` fetches the analysed commits). |
-| `realcode_study/` | PyPI corpus (88 packages), static screen and per-package classification. |
-| `results-realcode/` | Real-code campaigns (210) and direct timing results. |
+| `realcode_study/` | PyPI corpus (88 packages), static screen and per-package classification; `screen_bench.py` (screen as a benchmark baseline); `pypa_timing_advisories.csv` (the 41 keyword-matched PyPA advisories, classified, with the selection reason for each). |
+| `realtargets/rc_cve_*` | Harnesses for the 5 CVE vulnerable/fixed pairs; `experiments/run_cve.sh`, `experiments/cve_direct.py`. Package versions: `results-v2/cve/venv_versions.txt`. |
+| `results-v2/` | **Results used by the current paper** (after the budget-enforcement fix): 60 s benchmark in 5 configurations, real-code SideKick re-run, CVE ground-truth study, A/A calibration, jitter power, static-screen baseline. See `results-v2/README.md`. |
+| `results-realcode/` | Real-code campaigns and direct timing results. Atheris/CrossHair runs valid; SideKick runs **superseded** by `results-v2/`. |
 | `results-azure/` | Real Azure Functions deployment: raw timings and summary. |
-| `results-long/` | 480 campaigns of 10 minutes (10 seeds, three configurations) run with `pc/long_runs.sh`. |
+| `results-long/` | 10-minute campaigns (10 seeds) run with `pc/long_runs.sh`. Atheris/CrossHair runs valid; SideKick runs **superseded** (pre-fix). |
 | `pc/` | Resumable long-run kit for WSL2 (`long_runs.sh`), Azure deploy/measure scripts, and an AWS Lambda variant. |
 | `results/` | Raw results used in the paper: every campaign's corpus, `meta.json` and `analysis*.json`, plus `summary.json`, `summary_noexp.json`, `calibration.json` and the coverage figure. |
 | `paper/` | LaTeX source (`sidekick.tex`, `refs.bib`), figure and compiled PDF. |

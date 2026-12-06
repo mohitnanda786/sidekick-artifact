@@ -1,8 +1,15 @@
-"""Run one fuzzing campaign: Atheris alone ("fuzz") or SideKick ("sidekick").
+"""Run one campaign in one of five configurations.
 
-SideKick = Atheris + stagnation detector + CrossHair stage. While CrossHair
-runs, Atheris is paused (SIGSTOP) so both configurations get the same CPU
-budget; wall-clock budget is identical.
+fuzz      Atheris (libFuzzer) alone for the whole budget.
+dict      Atheris with an auto-dictionary of literals from the target (secret defaults excluded).
+symbolic  CrossHair `cover` alone, with doubling time limits.
+portfolio Atheris for the first half of the budget, then CrossHair for the second half.
+sidekick  Atheris plus a stagnation detector: when coverage stalls, Atheris is paused
+          with SIGSTOP and a CrossHair round runs; its inputs are added to the corpus.
+
+Atheris runs with -timeout set above the longest SIGSTOP pause and is restarted if it
+exits early. meta.json records `atheris_early_exits` and `full_budget`. CrossHair-based
+configurations stop starting new rounds when less than 3 s remain.
 """
 import argparse
 import hashlib

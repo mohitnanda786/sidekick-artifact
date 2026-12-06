@@ -1,42 +1,42 @@
-pypa_id,package,cve,published,summary
-PYSEC-2026-2430,crawlee,CVE-2026-46497,2026-07-13,Crawlee for Python: SSRF via sitemap-derived URLs
-PYSEC-2021-62,cryptography,CVE-2020-25659,2021-01-11,"python-cryptography 3.2 is vulnerable to Bleichenbacher timing attacks in the RSA decryption API, via timed processing o"
-PYSEC-2018-7,django-anymail,CVE-2018-6596,2018-02-03,webhooks/base.py in Anymail (aka django-anymail) before 1.2.1 is prone to a timing attack vulnerability on the WEBHOOK_A
-PYSEC-2020-37,django-basic-auth-ip-whitelist,CVE-2020-4071,2020-06-24,"In django-basic-auth-ip-whitelist before 0.3.4, a potential timing attack exists on websites where the basic authenticat"
-PYSEC-2016-16,django,CVE-2016-2513,2016-04-08,The password hasher in contrib/auth/hashers.py in Django before 1.8.10 and 1.9.x before 1.9.3 allows remote attackers to
-PYSEC-2024-57,django,CVE-2024-39329,2024-07-10,An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. The django.contrib.auth.backends.ModelBackend.
-PYSEC-2026-42,django,CVE-2025-13473,2026-02-03,"An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28. The `django.contrib.auth.handlers"
-PYSEC-2026-1325,ecdsa,CVE-2024-23342,2026-07-07,Minerva timing attack on P-256 in python-ecdsa
-PYSEC-2026-1331,ethyca-fides,CVE-2024-45052,2026-07-07,Timing-Based Username Enumeration Vulnerability in Fides Webserver Authentication
-PYSEC-2026-1358,fastapi-api-key,CVE-2026-23996,2026-07-07,FastAPI Api Key has a timing side-channel in verify_key that allows statistical key validity detection
-PYSEC-2024-199,gradio,CVE-2024-47869,2024-10-10,Gradio is an open-source Python package designed for quick prototyping. This vulnerability involves a **timing attack** 
-PYSEC-2026-1416,gradio,CVE-2024-1729,2026-07-07,Gradio apps vulnerable to timing attacks to guess password
-PYSEC-2026-2554,kolibri,CVE-2026-48053,2026-07-13,Kolibri has Unauthenticated Server-Side Request Forgery (SSRF) in RemoteFacilityUserViewset
-PYSEC-2026-4061,lightrag-hku,CVE-2026-85725,2026-10-01,lightrag-hku: Plaintext Passwords Compared Without Constant-Time Function
-PYSEC-2026-1590,lollms,CVE-2025-6386,2026-07-07,Lord of Large Language Models vulnerable to Observable Discrepancy attack via authenticate_user function
-PYSEC-2026-1595,m2crypto,CVE-2023-50781,2026-07-07,m2crypto Bleichenbacher timing attack - incomplete fix for CVE-2020-25657
-PYSEC-2023-22,mailman,CVE-2021-34337,2023-04-15,An issue was discovered in Mailman Core before 3.3.5. An attacker with access to the REST API could use timing attacks t
-PYSEC-2026-4114,oauthlib,CVE-2026-49265,2026-10-01,Oauthlib: Timing Attack Vulnerability in PKCE code_verifier Comparison (CWE-208)
-PYSEC-2026-1716,octoprint,CVE-2026-23892,2026-07-07,OctoPrint has Timing Side-Channel Vulnerability in API Key Authentication
-PYSEC-2026-3594,open-webui,CVE-2026-59218,2026-08-04,Open WebUI: Account enumeration via observable login timing discrepancy
-PYSEC-2024-290,openslides,CVE-2024-22893,2024-09-25,OpenSlides 4.0.15 verifies passwords by comparing password hashes using a function with content-dependent runtime. This 
-PYSEC-2014-49,plone,CVE-2012-5507,2014-09-30,"AccessControl/AuthEncoding.py in Zope before 2.13.19, as used in Plone before 4.2.3 and 4.3 before beta 1, allows remote"
-PYSEC-2026-3510,praisonai,CVE-2026-56837,2026-07-23,PraisonAI LinearBot processes unsigned webhooks when LINEAR_WEBHOOK_SECRET is missing
-PYSEC-2026-3885,praisonai,CVE-2026-55539,2026-09-10,PraisonAI: [Auth Bypass] PraisonAI async Jobs API (`/api/v1/runs`) has no authentication — unauthenticated job execution
-PYSEC-2026-3887,praisonai,CVE-2026-55534,2026-09-10,"PraisonAI serve agents --api-key is ignored, allowing unauthenticated remote agent execution"
-PYSEC-2026-3894,praisonai,CVE-2026-55538,2026-09-10,PraisonAI: [Auth Bypass] `praisonai serve agents --api-key` is silently ignored — agent-invocation routes (`POST /agents
-PYSEC-2026-3899,praisonaiagents,CVE-2026-55528,2026-09-10,praisonaiagents: AgentServer declares auth_token but never enforces it on any route
-PYSEC-2026-2995,pyload-ng,CVE-2026-48737,2026-07-13,pyLoad: SSRF guard bypass via IPv6 6to4/NAT64 transition wrappers of internal IPs
-PYSEC-2026-3028,pyquorum,CVE-2026-44368,2026-07-13,pyquorum: Timing side‑channel in mul_mod
-PYSEC-2017-28,python-jose,CVE-2016-7036,2017-01-23,python-jose before 1.3.2 allows attackers to have unspecified impact by leveraging failure to use a constant time compar
-PYSEC-2026-3052,richie,CVE-2026-26717,2026-07-13,OpenFUN Richie Observable Timing Discrepancy in its sync_course_run_from_request function
-PYSEC-2020-100,rsa,CVE-2020-25658,2020-11-12,It was found that python-rsa is vulnerable to Bleichenbacher timing attacks. An attacker can use this flaw via the RSA d
-PYSEC-2026-1922,signxml,CVE-2025-48995,2026-07-07,SignXML's signature verification with HMAC is vulnerable to a timing attack
-PYSEC-2014-116,swift,CVE-2014-0006,2014-01-23,"The TempURL middleware in OpenStack Object Storage (Swift) 1.4.6 through 1.8.0, 1.9.0 through 1.10.0, and 1.11.0 allows "
-PYSEC-2026-2008,vantage6-server,CVE-2024-21671,2026-07-07,vantage6 vulnerable to username timing attack
-PYSEC-2026-2005,vantage6,CVE-2024-24770,2026-07-07,vantage6 vulnerable to a username timing attack on recover password/MFA token
-PYSEC-2026-2026,vllm,CVE-2025-59425,2026-07-07,vLLM is vulnerable to timing attack at bearer auth
-PYSEC-2020-153,wagtail,CVE-2020-11037,2020-04-30,"In Wagtail before versions 2.7.2 and 2.8.2, a potential timing attack exists on pages or documents that have been protec"
-PYSEC-2021-95,websockets,CVE-2021-33880,2021-06-06,The aaugustin websockets library before 9.1 for Python has an Observable Timing Discrepancy on servers when HTTP Basic A
-PYSEC-2026-1066,wolfcrypt,CVE-2019-13628,2026-07-06,wolfCrypt leaks cryptographic information via timing side channel
-PYSEC-2014-75,zope2,CVE-2012-5507,2014-09-30,"AccessControl/AuthEncoding.py in Zope before 2.13.19, as used in Plone before 4.2.3 and 4.3 before beta 1, allows remote"
+id,package,cve,timing,kind,lang,selection,note
+PYSEC-2026-2430,crawlee,CVE-2026-46497,no,none,python,excluded: not a timing vulnerability,SSRF via sitemap-derived URLs; not a timing bug
+PYSEC-2021-62,cryptography,CVE-2020-25659,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),Bleichenbacher timing in RSA decryption API (OpenSSL-backed)
+PYSEC-2018-7,django-anymail,CVE-2018-6596,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",webhooks/base.py comparison of WEBHOOK_AUTHORIZATION secret
+PYSEC-2020-37,django-basic-auth-ip-whitelist,CVE-2020-4071,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",character-by-character basic-auth credential comparison
+PYSEC-2016-16,django,CVE-2016-2513,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",password hasher enables user enumeration via login timing
+PYSEC-2024-57,django,CVE-2024-39329,yes,user-enum,python,selected: harnessed (vulnerable/fixed pair),"ModelBackend.authenticate, users with unusable password"
+PYSEC-2026-42,django,CVE-2025-13473,yes,user-enum,python,selected: harnessed (vulnerable/fixed pair),modwsgi.check_password user enumeration
+PYSEC-2026-1325,ecdsa,CVE-2024-23342,yes,crypto-math,python,"not selected: in scope, not harnessed (convenience selection; future work)",Minerva nonce leak in ECDSA signing on P-256
+PYSEC-2026-1331,ethyca-fides,CVE-2024-45052,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",Fides webserver login response time reveals valid usernames
+PYSEC-2026-1358,fastapi-api-key,CVE-2026-23996,yes,other,python,"not selected: in scope, not harnessed (convenience selection; future work)",verify_key random delay applied only on failures
+PYSEC-2024-199,gradio,CVE-2024-47869,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",analytics_dashboard hash comparison not constant time
+PYSEC-2026-1416,gradio,CVE-2024-1729,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",app password comparison terminates early
+PYSEC-2026-2554,kolibri,CVE-2026-48053,no,none,python,excluded: not a timing vulnerability,unauthenticated SSRF in RemoteFacilityUserViewset
+PYSEC-2026-4061,lightrag-hku,CVE-2026-85725,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",verify_password plaintext == comparison
+PYSEC-2026-1590,lollms,CVE-2025-6386,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",authenticate_user password == comparison
+PYSEC-2026-1595,m2crypto,CVE-2023-50781,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),"Bleichenbacher in m2crypto (OpenSSL wrapper), incomplete fix"
+PYSEC-2023-22,mailman,CVE-2021-34337,yes,string-compare,unclear,"not selected: in scope, not harnessed (convenience selection; future work)",REST API password recoverable via timing
+PYSEC-2026-4114,oauthlib,CVE-2026-49265,yes,string-compare,python,selected: harnessed (vulnerable/fixed pair),PKCE code_challenge_method_plain and s256 use ==
+PYSEC-2026-1716,octoprint,CVE-2026-23892,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",API key validation short-circuits on first mismatch
+PYSEC-2026-3594,open-webui,CVE-2026-59218,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",signin runs bcrypt only for existing emails
+PYSEC-2024-290,openslides,CVE-2024-22893,yes,string-compare,unclear,"not selected: in scope, not harnessed (convenience selection; future work)",password hash comparison with content-dependent runtime
+PYSEC-2014-49,plone,CVE-2012-5507,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",Zope AuthEncoding.py password validation timing
+PYSEC-2026-3510,praisonai,CVE-2026-56837,no,none,python,excluded: not a timing vulnerability,unsigned webhooks processed when secret missing; auth bypass
+PYSEC-2026-3885,praisonai,CVE-2026-55539,no,none,python,excluded: not a timing vulnerability,Jobs API has no authentication; auth bypass
+PYSEC-2026-3887,praisonai,CVE-2026-55534,no,none,python,excluded: not a timing vulnerability,serve agents --api-key ignored; auth bypass
+PYSEC-2026-3894,praisonai,CVE-2026-55538,no,none,python,excluded: not a timing vulnerability,same --api-key ignored issue as item 25; auth bypass
+PYSEC-2026-3899,praisonaiagents,CVE-2026-55528,no,none,python,excluded: not a timing vulnerability,AgentServer auth_token declared but never enforced
+PYSEC-2026-2995,pyload-ng,CVE-2026-48737,no,none,python,excluded: not a timing vulnerability,SSRF guard bypass via IPv6 transition addresses
+PYSEC-2026-3028,pyquorum,CVE-2026-44368,yes,crypto-math,python,"not selected: in scope, not harnessed (convenience selection; future work)",mul_mod loop time depends on operand Hamming weight
+PYSEC-2017-28,python-jose,CVE-2016-7036,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",HMAC comparison not constant time
+PYSEC-2026-3052,richie,CVE-2026-26717,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",sync_course_run_from_request HMAC signature == check
+PYSEC-2020-100,rsa,CVE-2020-25658,yes,crypto-math,python,selected: harnessed (vulnerable/fixed pair),Bleichenbacher timing in RSA decryption API
+PYSEC-2026-1922,signxml,CVE-2025-48995,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",XMLVerifier HMAC compared with user-supplied hash
+PYSEC-2014-116,swift,CVE-2014-0006,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",TempURL middleware signature timing side channel
+PYSEC-2026-2008,vantage6-server,CVE-2024-21671,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",login response time reveals usernames
+PYSEC-2026-2005,vantage6,CVE-2024-24770,yes,user-enum,python,"not selected: in scope, not harnessed (convenience selection; future work)",/recover/lost and /2fa/lost reveal usernames by timing
+PYSEC-2026-2026,vllm,CVE-2025-59425,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",bearer API key validation string comparison
+PYSEC-2020-153,wagtail,CVE-2020-11037,yes,string-compare,python,"not selected: in scope, not harnessed (convenience selection; future work)",Privacy shared-password character-by-character comparison
+PYSEC-2021-95,websockets,CVE-2021-33880,yes,string-compare,python,selected: harnessed (vulnerable/fixed pair),basic_auth_protocol_factory credentials comparison
+PYSEC-2026-1066,wolfcrypt,CVE-2019-13628,yes,crypto-math,native,excluded: leak in native code (outside SideKick's Python-level cost model),wolfCrypt ECDSA scalar multiplication in ecc.c
+PYSEC-2014-75,zope2,CVE-2012-5507,yes,string-compare,python,excluded: duplicate CVE (same advisory listed under another package),same CVE-2012-5507 as item 22 (Zope AuthEncoding.py)
