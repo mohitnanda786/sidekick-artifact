@@ -1,0 +1,39 @@
+{
+ "target": "s02_action_ct",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.1118466854095459,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.529079437255859,
+   "dur": 17.030632734298706,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.56134343147278,
+   "dur": 17.03062105178833,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0005457401275634766,
+ "oracle_total_s": 0.0005483627319335938,
+ "full_budget": true
+}

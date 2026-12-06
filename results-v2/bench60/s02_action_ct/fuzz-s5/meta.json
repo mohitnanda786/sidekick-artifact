@@ -1,0 +1,11 @@
+{
+ "target": "s02_action_ct",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796459879.3278832,
+ "t_end": 1796459940.8639536,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

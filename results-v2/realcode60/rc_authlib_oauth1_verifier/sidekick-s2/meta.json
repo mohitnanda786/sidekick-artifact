@@ -1,0 +1,32 @@
+{
+ "target": "rc_authlib_oauth1_verifier",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796542509.1786108,
+ "t_end": 1796542570.5848057,
+ "symbolic_rounds": [
+  {
+   "t": 5.502610206604004,
+   "dur": 0.32549285888671875,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.330166339874268,
+   "dur": 0.2762143611907959,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.608192920684814,
+   "dur": 0.2738213539123535,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,32 @@
+{
+ "target": "s02_action_ct",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796538222.817318,
+ "t_end": 1796538280.39564,
+ "symbolic_rounds": [
+  {
+   "t": 31.516746759414673,
+   "dur": 10.143991708755493,
+   "examples": 177,
+   "added": 176
+  },
+  {
+   "t": 41.660744428634644,
+   "dur": 14.736322164535522,
+   "examples": 255,
+   "added": 74
+  },
+  {
+   "t": 56.39707040786743,
+   "dur": 1.1812458038330078,
+   "examples": 27,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

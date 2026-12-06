@@ -1,0 +1,32 @@
+{
+ "target": "v11_json_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796536275.9582741,
+ "t_end": 1796536337.4574933,
+ "symbolic_rounds": [
+  {
+   "t": 5.506472587585449,
+   "dur": 10.254783868789673,
+   "examples": 273,
+   "added": 271
+  },
+  {
+   "t": 21.26829195022583,
+   "dur": 10.34520673751831,
+   "examples": 269,
+   "added": 0
+  },
+  {
+   "t": 36.61610555648804,
+   "dur": 10.367810249328613,
+   "examples": 270,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,43 @@
+{
+ "target": "rc_pyotp_totp",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 44,
+ "curve": [
+  [
+   0.0,
+   43
+  ],
+  [
+   0.0,
+   44
+  ],
+  [
+   0.12261247634887695,
+   44
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506950378417969,
+   "dur": 17.017016649246216,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.525403261184692,
+   "dur": 17.028417110443115,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0018165111541748047,
+ "oracle_total_s": 0.0018193721771240234,
+ "full_budget": true
+}

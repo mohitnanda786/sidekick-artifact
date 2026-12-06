@@ -1,0 +1,26 @@
+{
+ "target": "v09_email_domain",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796535907.9020433,
+ "t_end": 1796535969.4371195,
+ "symbolic_rounds": [
+  {
+   "t": 13.508169889450073,
+   "dur": 11.661579608917236,
+   "examples": 41,
+   "added": 41
+  },
+  {
+   "t": 30.675429105758667,
+   "dur": 11.844487428665161,
+   "examples": 41,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

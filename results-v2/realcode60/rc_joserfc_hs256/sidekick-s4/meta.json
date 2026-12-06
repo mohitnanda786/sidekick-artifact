@@ -1,0 +1,32 @@
+{
+ "target": "rc_joserfc_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796549069.2231896,
+ "t_end": 1796549130.9485881,
+ "symbolic_rounds": [
+  {
+   "t": 7.007463693618774,
+   "dur": 10.13811731338501,
+   "examples": 277,
+   "added": 270
+  },
+  {
+   "t": 22.648236751556396,
+   "dur": 10.351621389389038,
+   "examples": 280,
+   "added": 3
+  },
+  {
+   "t": 38.50630283355713,
+   "dur": 10.20799994468689,
+   "examples": 256,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

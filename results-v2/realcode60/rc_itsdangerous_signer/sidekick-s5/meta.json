@@ -1,0 +1,32 @@
+{
+ "target": "rc_itsdangerous_signer",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796548945.8991618,
+ "t_end": 1796549007.4925315,
+ "symbolic_rounds": [
+  {
+   "t": 5.506333112716675,
+   "dur": 10.399579763412476,
+   "examples": 260,
+   "added": 253
+  },
+  {
+   "t": 21.408917903900146,
+   "dur": 10.32215929031372,
+   "examples": 238,
+   "added": 0
+  },
+  {
+   "t": 36.733649015426636,
+   "dur": 10.349082946777344,
+   "examples": 271,
+   "added": 11
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,11 @@
+{
+ "target": "rc_jwcrypto_hs256",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796472529.7843814,
+ "t_end": 1796472591.8249528,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

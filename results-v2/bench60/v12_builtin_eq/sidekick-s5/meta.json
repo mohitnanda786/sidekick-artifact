@@ -1,0 +1,32 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796537662.3102722,
+ "t_end": 1796537723.7721913,
+ "symbolic_rounds": [
+  {
+   "t": 5.501674175262451,
+   "dur": 0.31710314750671387,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.32362961769104,
+   "dur": 0.30948805809020996,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.63424062728882,
+   "dur": 0.30852580070495605,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

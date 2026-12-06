@@ -1,0 +1,43 @@
+{
+ "target": "rc_passlib_pbkdf2",
+ "mode": "sidekick",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 101,
+ "curve": [
+  [
+   0.0,
+   99
+  ],
+  [
+   0.0,
+   101
+  ],
+  [
+   0.31598472595214844,
+   101
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.502844572067261,
+   "dur": 17.02196192741394,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.526479721069336,
+   "dur": 17.022910594940186,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.010581731796264648,
+ "oracle_total_s": 0.010586738586425781,
+ "full_budget": true
+}

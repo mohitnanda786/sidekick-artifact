@@ -1,0 +1,32 @@
+{
+ "target": "s03_user_dummy_hash",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796534496.443033,
+ "t_end": 1796534557.9627566,
+ "symbolic_rounds": [
+  {
+   "t": 5.507117986679077,
+   "dur": 10.699924945831299,
+   "examples": 161,
+   "added": 159
+  },
+  {
+   "t": 21.713635683059692,
+   "dur": 10.313092470169067,
+   "examples": 182,
+   "added": 21
+  },
+  {
+   "t": 37.529231548309326,
+   "dur": 10.479825019836426,
+   "examples": 180,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,32 @@
+{
+ "target": "s04_json_ct",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796538760.8952696,
+ "t_end": 1796538818.536328,
+ "symbolic_rounds": [
+  {
+   "t": 31.51625108718872,
+   "dur": 10.385160446166992,
+   "examples": 288,
+   "added": 284
+  },
+  {
+   "t": 41.901416540145874,
+   "dur": 14.49289846420288,
+   "examples": 373,
+   "added": 84
+  },
+  {
+   "t": 56.394320011138916,
+   "dur": 1.2467341423034668,
+   "examples": 35,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

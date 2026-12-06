@@ -1,0 +1,23 @@
+{
+ "target": "v10_zip_all",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 6,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.08888077735900879,
+   6
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

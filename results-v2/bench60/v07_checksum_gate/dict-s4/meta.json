@@ -1,0 +1,13 @@
+{
+ "target": "v07_checksum_gate",
+ "mode": "dict",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796540785.5154483,
+ "t_end": 1796540847.0541453,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

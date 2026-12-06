@@ -1,0 +1,131 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "dict",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 19,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0748436450958252,
+   8
+  ],
+  [
+   0.08603525161743164,
+   15
+  ],
+  [
+   0.10768461227416992,
+   18
+  ],
+  [
+   0.2091846466064453,
+   19
+  ],
+  [
+   14.527472019195557,
+   19
+  ],
+  [
+   29.620681285858154,
+   19
+  ]
+ ],
+ "n_candidates": 3,
+ "tested": [
+  {
+   "t": 0.2091846466064453,
+   "input": "b1b419394238c052b28d42a3622be7be096cb5df",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd.ey\nJhbGciOiJIUzI"
+   ],
+   "alt": 0,
+   "cost": 19,
+   "cost_alt": 17,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0006242891246161701,
+    3.0280044100457737e-05
+   ],
+   "delta_ns": [
+    -16.566467509448557,
+    -20.46570645857537
+   ],
+   "p_by_resolution": {
+    "1": 0.0006242891246161701,
+    "1000": 0.41034907796957826,
+    "10000": 0.5957534417222865,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 14.527472019195557,
+   "input": "116522f870e235955839ad9ba7e80af675b3b88d",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd.e8\nJhbGciOiJIUzI"
+   ],
+   "alt": 0,
+   "cost": 21,
+   "cost_alt": 17,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    2.021852075725852e-14,
+    2.0738103450607962e-10
+   ],
+   "delta_ns": [
+    -40.07471002459124,
+    -39.64713589710345
+   ],
+   "p_by_resolution": {
+    "1": 2.021852075725852e-14,
+    "1000": 6.801702613403586e-06,
+    "10000": 0.22469948382422442,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 29.620681285858154,
+   "input": "90dc1aa812911eda925117f9295b5b476225ce8f",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd.e8authorizationI"
+   ],
+   "alt": 0,
+   "cost": 23,
+   "cost_alt": 17,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    1.907125887488321e-10,
+    6.419998699131722e-17
+   ],
+   "delta_ns": [
+    -40.24428244711271,
+    -40.49983044385999
+   ],
+   "p_by_resolution": {
+    "1": 1.907125887488321e-10,
+    "1000": 0.003516254740157652,
+    "10000": 0.8621520341871403,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.2091846466064453,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0015904903411865234,
+ "oracle_total_s": 0.19311141967773438,
+ "full_budget": true
+}

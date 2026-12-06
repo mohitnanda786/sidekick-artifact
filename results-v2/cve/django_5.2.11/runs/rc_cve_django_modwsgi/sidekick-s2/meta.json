@@ -1,0 +1,32 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796544179.366876,
+ "t_end": 1796544246.4765387,
+ "symbolic_rounds": [
+  {
+   "t": 5.505786180496216,
+   "dur": 0.33461713790893555,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 10.842287063598633,
+   "dur": 0.3809666633605957,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 16.227943420410156,
+   "dur": 0.35327696800231934,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

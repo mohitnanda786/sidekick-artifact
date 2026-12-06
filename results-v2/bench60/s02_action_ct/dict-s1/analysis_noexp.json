@@ -1,0 +1,26 @@
+{
+ "target": "s02_action_ct",
+ "mode": "dict",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.054628610610961914,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0009362697601318359,
+ "oracle_total_s": 0.0009396076202392578,
+ "full_budget": true
+}

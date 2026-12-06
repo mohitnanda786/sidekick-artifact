@@ -1,0 +1,11 @@
+{
+ "target": "rc_oauthlib_hmac_sha1",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796472888.8988986,
+ "t_end": 1796472950.433254,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

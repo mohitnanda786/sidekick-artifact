@@ -1,0 +1,27 @@
+{
+ "target": "rc_pyotp_totp",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 44,
+ "curve": [
+  [
+   0.0,
+   43
+  ],
+  [
+   0.0,
+   44
+  ],
+  [
+   0.12560319900512695,
+   44
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

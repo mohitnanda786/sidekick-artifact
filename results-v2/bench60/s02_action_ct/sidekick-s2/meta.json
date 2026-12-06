@@ -1,0 +1,26 @@
+{
+ "target": "s02_action_ct",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796534251.361858,
+ "t_end": 1796534312.4435675,
+ "symbolic_rounds": [
+  {
+   "t": 5.511031627655029,
+   "dur": 17.02606701850891,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.5513653755188,
+   "dur": 17.025689840316772,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

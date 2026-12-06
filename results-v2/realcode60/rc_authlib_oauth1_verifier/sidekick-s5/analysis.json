@@ -1,0 +1,57 @@
+{
+ "target": "rc_authlib_oauth1_verifier",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 4,
+ "curve": [
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.13945484161376953,
+   4
+  ],
+  [
+   5.7526233196258545,
+   4
+  ],
+  [
+   5.756533622741699,
+   4
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.505378246307373,
+   "dur": 0.25118207931518555,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.261761665344238,
+   "dur": 0.2411201000213623,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.50441002845764,
+   "dur": 0.2390589714050293,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0011239051818847656,
+ "oracle_total_s": 0.0011262893676757812,
+ "full_budget": true
+}

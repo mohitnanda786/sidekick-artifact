@@ -1,0 +1,32 @@
+{
+ "target": "rc_standardwebhooks",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796550053.7419984,
+ "t_end": 1796550115.1817093,
+ "symbolic_rounds": [
+  {
+   "t": 5.502133846282959,
+   "dur": 10.324951410293579,
+   "examples": 188,
+   "added": 180
+  },
+  {
+   "t": 21.329317092895508,
+   "dur": 10.262276649475098,
+   "examples": 211,
+   "added": 23
+  },
+  {
+   "t": 37.094300746917725,
+   "dur": 10.333017587661743,
+   "examples": 192,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

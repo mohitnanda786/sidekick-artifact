@@ -1,0 +1,13 @@
+{
+ "target": "v11_json_gate",
+ "mode": "dict",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796541914.246469,
+ "t_end": 1796541975.7827415,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

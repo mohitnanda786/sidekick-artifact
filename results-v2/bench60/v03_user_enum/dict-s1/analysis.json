@@ -1,0 +1,22 @@
+{
+ "target": "v03_user_enum",
+ "mode": "dict",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 1,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0012733936309814453,
+ "oracle_total_s": 0.0012767314910888672,
+ "full_budget": true
+}

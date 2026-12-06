@@ -1,0 +1,11 @@
+{
+ "target": "v09_email_domain",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796462714.0576358,
+ "t_end": 1796462775.5940351,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

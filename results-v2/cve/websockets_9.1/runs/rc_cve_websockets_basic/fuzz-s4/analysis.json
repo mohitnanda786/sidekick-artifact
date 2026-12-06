@@ -1,0 +1,30 @@
+{
+ "target": "rc_cve_websockets_basic",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 12,
+ "curve": [
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.35086512565612793,
+   12
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0016291141510009766,
+ "oracle_total_s": 0.0016317367553710938,
+ "full_budget": true
+}

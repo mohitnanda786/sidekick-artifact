@@ -1,0 +1,56 @@
+{
+ "noise_source": "Azure S01, Australia Southeast -> Australia East",
+ "noise_iqr_us": 2742.6525,
+ "handlers": {
+  "v01_apikey_loop": {
+   "delta_median_ns": 469.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v02_length_then_loop": {
+   "delta_median_ns": 199.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v03_user_enum": {
+   "delta_median_ns": 163779.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": 3000
+  },
+  "v04_jwt_sig": {
+   "delta_median_ns": 143.5,
+   "n80_in_process": 100,
+   "n80_with_azure_noise": null
+  },
+  "v05_action_gate": {
+   "delta_median_ns": 200.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v06_arith_gate": {
+   "delta_median_ns": 173.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v07_checksum_gate": {
+   "delta_median_ns": 121.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v08_otp_digits": {
+   "delta_median_ns": 95.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v09_email_domain": {
+   "delta_median_ns": 230.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  },
+  "v10_zip_all": {
+   "delta_median_ns": 253.0,
+   "n80_in_process": 30,
+   "n80_with_azure_noise": null
+  }
+ }
+}

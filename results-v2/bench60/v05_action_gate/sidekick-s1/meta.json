@@ -1,0 +1,32 @@
+{
+ "target": "v05_action_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796535293.0657103,
+ "t_end": 1796535354.1694894,
+ "symbolic_rounds": [
+  {
+   "t": 5.502637147903442,
+   "dur": 1.017287254333496,
+   "examples": 15,
+   "added": 15
+  },
+  {
+   "t": 12.021819829940796,
+   "dur": 0.7896065711975098,
+   "examples": 15,
+   "added": 0
+  },
+  {
+   "t": 17.81566286087036,
+   "dur": 0.7661504745483398,
+   "examples": 15,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

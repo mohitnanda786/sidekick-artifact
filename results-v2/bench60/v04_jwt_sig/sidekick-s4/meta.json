@@ -1,0 +1,32 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796535231.5015059,
+ "t_end": 1796535293.0643718,
+ "symbolic_rounds": [
+  {
+   "t": 6.015470266342163,
+   "dur": 10.338079929351807,
+   "examples": 309,
+   "added": 309
+  },
+  {
+   "t": 22.858519077301025,
+   "dur": 10.396029233932495,
+   "examples": 288,
+   "added": 0
+  },
+  {
+   "t": 38.257129192352295,
+   "dur": 10.29534649848938,
+   "examples": 299,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

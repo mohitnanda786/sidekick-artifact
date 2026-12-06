@@ -1,0 +1,26 @@
+{
+ "target": "v07_checksum_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796535598.9215245,
+ "t_end": 1796535660.213202,
+ "symbolic_rounds": [
+  {
+   "t": 14.011808156967163,
+   "dur": 10.44291067123413,
+   "examples": 112,
+   "added": 108
+  },
+  {
+   "t": 29.960810661315918,
+   "dur": 10.31705117225647,
+   "examples": 111,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

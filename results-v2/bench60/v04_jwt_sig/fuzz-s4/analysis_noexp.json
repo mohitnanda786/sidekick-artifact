@@ -1,0 +1,96 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 19,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.09043359756469727,
+   8
+  ],
+  [
+   0.5416309833526611,
+   15
+  ],
+  [
+   0.7798781394958496,
+   18
+  ],
+  [
+   0.8001532554626465,
+   19
+  ],
+  [
+   10.415804624557495,
+   19
+  ]
+ ],
+ "n_candidates": 3,
+ "tested": [
+  {
+   "t": 0.7798781394958496,
+   "input": "d79740384584598bd6fd2e84f101d1ad7ec35cd1",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9..eyJhbGciOiJIUzI1"
+   ],
+   "alt": 1,
+   "cost": 17,
+   "cost_alt": 19,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "confirmed": false,
+   "p": [
+    0.023280311360386906,
+    0.16463350715481354
+   ],
+   "delta_ns": [
+    8.368054701445544,
+    5.391006056011065
+   ],
+   "p_by_resolution": {
+    "1": 0.023280311360386906,
+    "1000": 0.4829375166743031,
+    "10000": 0.5909984852204114,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 10.415804624557495,
+   "input": "9c5d836c6d42741e5fe9f06f1c57f454cde15ec4",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.e9JhbGciOiJIUzI1"
+   ],
+   "alt": 0,
+   "cost": 21,
+   "cost_alt": 17,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    1.0265914291249595e-24,
+    1.7347638978123148e-32
+   ],
+   "delta_ns": [
+    -41.534758829731345,
+    -46.95966591156139
+   ],
+   "p_by_resolution": {
+    "1": 1.0265914291249595e-24,
+    "1000": 0.08849002715228738,
+    "10000": 0.457330289637703,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 10.415804624557495,
+ "symbolic_rounds": []
+}

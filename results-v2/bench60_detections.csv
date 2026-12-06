@@ -1,0 +1,17 @@
+handler,fuzz,symbolic,sidekick,dict,portfolio
+s01_apikey_ct,0,0,0,0,0
+s02_action_ct,0,0,0,0,0
+s03_user_dummy_hash,0,0,0,0,0
+s04_json_ct,0,0,0,0,0
+v01_apikey_loop,5,5,5,5,5
+v02_length_then_loop,5,5,5,5,5
+v03_user_enum,0,5,5,0,5
+v04_jwt_sig,4,0,5,5,5
+v05_action_gate,5,5,5,5,5
+v06_arith_gate,5,5,5,5,5
+v07_checksum_gate,5,0,5,5,5
+v08_otp_digits,0,5,5,5,5
+v09_email_domain,5,5,5,5,5
+v10_zip_all,0,5,5,0,5
+v11_json_gate,0,0,0,0,0
+v12_builtin_eq,0,0,0,0,0

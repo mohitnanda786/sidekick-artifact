@@ -1,0 +1,32 @@
+{
+ "target": "v02_length_then_loop",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796534803.1765087,
+ "t_end": 1796534864.555727,
+ "symbolic_rounds": [
+  {
+   "t": 8.00651502609253,
+   "dur": 1.1770401000976562,
+   "examples": 29,
+   "added": 29
+  },
+  {
+   "t": 14.685378789901733,
+   "dur": 1.3371226787567139,
+   "examples": 29,
+   "added": 0
+  },
+  {
+   "t": 21.0282564163208,
+   "dur": 1.315326452255249,
+   "examples": 29,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

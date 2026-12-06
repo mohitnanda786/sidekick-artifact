@@ -1,0 +1,32 @@
+{
+ "target": "rc_pythonjose_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796550052.8074703,
+ "t_end": 1796550113.9873111,
+ "symbolic_rounds": [
+  {
+   "t": 5.505967617034912,
+   "dur": 10.455654382705688,
+   "examples": 271,
+   "added": 264
+  },
+  {
+   "t": 21.46974802017212,
+   "dur": 10.354886054992676,
+   "examples": 265,
+   "added": 0
+  },
+  {
+   "t": 36.83047294616699,
+   "dur": 10.340896606445312,
+   "examples": 265,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

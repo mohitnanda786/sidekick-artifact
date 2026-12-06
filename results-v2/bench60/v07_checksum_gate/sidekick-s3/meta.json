@@ -1,0 +1,32 @@
+{
+ "target": "v07_checksum_gate",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796535660.214055,
+ "t_end": 1796535721.285458,
+ "symbolic_rounds": [
+  {
+   "t": 11.509610414505005,
+   "dur": 10.335136890411377,
+   "examples": 110,
+   "added": 106
+  },
+  {
+   "t": 27.347217082977295,
+   "dur": 10.376166343688965,
+   "examples": 117,
+   "added": 7
+  },
+  {
+   "t": 43.2270245552063,
+   "dur": 10.337255954742432,
+   "examples": 105,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

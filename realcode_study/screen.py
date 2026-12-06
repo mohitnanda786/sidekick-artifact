@@ -15,8 +15,6 @@ def trivial(node):
         fn = ast.unparse(node.func)
         if fn in ('len', 'type', 'id', 'bool', 'int', 'isinstance', 'getattr') or fn.endswith('.lower') and False:
             return True
-    if isinstance(node, ast.Attribute) and node.attr.isupper():  # constants / enums
-        return True
     return False
 
 def screen_pkg(root):

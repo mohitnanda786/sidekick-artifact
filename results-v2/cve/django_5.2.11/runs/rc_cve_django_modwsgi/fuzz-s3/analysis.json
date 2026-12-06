@@ -1,0 +1,56 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 83,
+ "curve": [
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   83
+  ]
+ ],
+ "n_candidates": 1,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-45957edd7a68fd645d2054fa07d1cd81e3a1abd0",
+   "args": [
+    "m.chen",
+    "wrong-password"
+   ],
+   "alt": 0,
+   "cost": 75,
+   "cost_alt": 38,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0006964802751952835,
+    0.00010601056065230308
+   ],
+   "delta_ns": [
+    10645.560315740295,
+    12674.326895935461
+   ],
+   "p_by_resolution": {
+    "1": 0.0006964802751952835,
+    "1000": 0.0010715095732773841,
+    "10000": 0.0008473867479950152,
+    "100000": 0.004666061956388588,
+    "1000000": 0.8002120177364751
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.03503131866455078,
+ "oracle_total_s": 25.67557144165039,
+ "full_budget": true
+}

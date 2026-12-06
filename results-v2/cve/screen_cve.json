@@ -1,0 +1,971 @@
+{
+ "django_5.0.6": {
+  "files": 879,
+  "ct_uses": 20,
+  "eq_hits": [
+   {
+    "file": "templatetags/i18n.py",
+    "line": 580,
+    "expr": "token.contents.strip() != end_tag_name"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 138,
+    "expr": "token.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 140,
+    "expr": "token.token_type == TokenType.VAR"
+   },
+   {
+    "file": "contrib/auth/hashers.py",
+    "line": 53,
+    "expr": "hasher.algorithm != preferred.algorithm"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 129,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 414,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 496,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/views.py",
+    "line": 275,
+    "expr": "token == self.reset_url_token"
+   },
+   {
+    "file": "contrib/auth/management/commands/createsuperuser.py",
+    "line": 175,
+    "expr": "password != password2"
+   },
+   {
+    "file": "contrib/staticfiles/storage.py",
+    "line": 393,
+    "expr": "old_hashed_name == hashed_name"
+   },
+   {
+    "file": "contrib/gis/gdal/error.py",
+    "line": 55,
+    "expr": "code == ERR_NONE"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 238,
+    "expr": "token.ttype == sqlparse.tokens.Name"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 239,
+    "expr": "self.connection.ops.quote_name(token.value) == token.value"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 204,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 225,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 242,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 218,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 63,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 249,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 370,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 600,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 641,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/exceptions.py",
+    "line": 224,
+    "expr": "hash(self) == hash(other)"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 67,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 86,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 180,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 145,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 230,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 150,
+    "expr": "t.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 162,
+    "expr": "t.token_type != TokenType.COMMENT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 240,
+    "expr": "t.token_type == TokenType.COMMENT"
+   },
+   {
+    "file": "forms/forms.py",
+    "line": 311,
+    "expr": "error.code == code"
+   },
+   {
+    "file": "template/base.py",
+    "line": 377,
+    "expr": "token_start == BLOCK_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 391,
+    "expr": "token_start == VARIABLE_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 394,
+    "expr": "token_start == COMMENT_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 521,
+    "expr": "token.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "template/base.py",
+    "line": 521,
+    "expr": "token.contents == endtag"
+   }
+  ]
+ },
+ "django_5.0.7": {
+  "files": 879,
+  "ct_uses": 20,
+  "eq_hits": [
+   {
+    "file": "templatetags/i18n.py",
+    "line": 580,
+    "expr": "token.contents.strip() != end_tag_name"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 138,
+    "expr": "token.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 140,
+    "expr": "token.token_type == TokenType.VAR"
+   },
+   {
+    "file": "contrib/auth/hashers.py",
+    "line": 59,
+    "expr": "hasher.algorithm != preferred.algorithm"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 129,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 414,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 496,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/views.py",
+    "line": 275,
+    "expr": "token == self.reset_url_token"
+   },
+   {
+    "file": "contrib/auth/management/commands/createsuperuser.py",
+    "line": 175,
+    "expr": "password != password2"
+   },
+   {
+    "file": "contrib/staticfiles/storage.py",
+    "line": 393,
+    "expr": "old_hashed_name == hashed_name"
+   },
+   {
+    "file": "contrib/gis/gdal/error.py",
+    "line": 55,
+    "expr": "code == ERR_NONE"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 238,
+    "expr": "token.ttype == sqlparse.tokens.Name"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 239,
+    "expr": "self.connection.ops.quote_name(token.value) == token.value"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 204,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 225,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 242,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 218,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 63,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 249,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 370,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 600,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 641,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/exceptions.py",
+    "line": 224,
+    "expr": "hash(self) == hash(other)"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 67,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 86,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 180,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 145,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 230,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 150,
+    "expr": "t.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 162,
+    "expr": "t.token_type != TokenType.COMMENT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 240,
+    "expr": "t.token_type == TokenType.COMMENT"
+   },
+   {
+    "file": "forms/forms.py",
+    "line": 311,
+    "expr": "error.code == code"
+   },
+   {
+    "file": "template/base.py",
+    "line": 377,
+    "expr": "token_start == BLOCK_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 391,
+    "expr": "token_start == VARIABLE_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 394,
+    "expr": "token_start == COMMENT_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 521,
+    "expr": "token.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "template/base.py",
+    "line": 521,
+    "expr": "token.contents == endtag"
+   }
+  ]
+ },
+ "django_5.2.10": {
+  "files": 883,
+  "ct_uses": 20,
+  "eq_hits": [
+   {
+    "file": "templatetags/i18n.py",
+    "line": 580,
+    "expr": "token.contents.strip() != end_tag_name"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 138,
+    "expr": "token.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 140,
+    "expr": "token.token_type == TokenType.VAR"
+   },
+   {
+    "file": "contrib/auth/hashers.py",
+    "line": 58,
+    "expr": "hasher.algorithm != preferred.algorithm"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 135,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/views.py",
+    "line": 279,
+    "expr": "token == self.reset_url_token"
+   },
+   {
+    "file": "contrib/auth/management/commands/createsuperuser.py",
+    "line": 176,
+    "expr": "password != password2"
+   },
+   {
+    "file": "contrib/staticfiles/storage.py",
+    "line": 395,
+    "expr": "old_hashed_name == hashed_name"
+   },
+   {
+    "file": "contrib/gis/gdal/error.py",
+    "line": 55,
+    "expr": "code == ERR_NONE"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 238,
+    "expr": "token.ttype == sqlparse.tokens.Name"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 239,
+    "expr": "self.connection.ops.quote_name(token.value) == token.value"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 213,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 234,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 251,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 227,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 63,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 279,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 404,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 635,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 676,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/exceptions.py",
+    "line": 224,
+    "expr": "hash(self) == hash(other)"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 67,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 86,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 180,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 145,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 230,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 150,
+    "expr": "t.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 162,
+    "expr": "t.token_type != TokenType.COMMENT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 240,
+    "expr": "t.token_type == TokenType.COMMENT"
+   },
+   {
+    "file": "forms/forms.py",
+    "line": 321,
+    "expr": "error.code == code"
+   },
+   {
+    "file": "template/base.py",
+    "line": 380,
+    "expr": "token_start == BLOCK_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 394,
+    "expr": "token_start == VARIABLE_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 397,
+    "expr": "token_start == COMMENT_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 530,
+    "expr": "token.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "template/base.py",
+    "line": 530,
+    "expr": "token.contents == endtag"
+   }
+  ]
+ },
+ "django_5.2.11": {
+  "files": 883,
+  "ct_uses": 20,
+  "eq_hits": [
+   {
+    "file": "templatetags/i18n.py",
+    "line": 580,
+    "expr": "token.contents.strip() != end_tag_name"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 138,
+    "expr": "token.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "templatetags/i18n.py",
+    "line": 140,
+    "expr": "token.token_type == TokenType.VAR"
+   },
+   {
+    "file": "contrib/auth/hashers.py",
+    "line": 58,
+    "expr": "hasher.algorithm != preferred.algorithm"
+   },
+   {
+    "file": "contrib/auth/forms.py",
+    "line": 135,
+    "expr": "password1 != password2"
+   },
+   {
+    "file": "contrib/auth/views.py",
+    "line": 279,
+    "expr": "token == self.reset_url_token"
+   },
+   {
+    "file": "contrib/auth/management/commands/createsuperuser.py",
+    "line": 176,
+    "expr": "password != password2"
+   },
+   {
+    "file": "contrib/staticfiles/storage.py",
+    "line": 395,
+    "expr": "old_hashed_name == hashed_name"
+   },
+   {
+    "file": "contrib/gis/gdal/error.py",
+    "line": 55,
+    "expr": "code == ERR_NONE"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 238,
+    "expr": "token.ttype == sqlparse.tokens.Name"
+   },
+   {
+    "file": "db/backends/mysql/introspection.py",
+    "line": 239,
+    "expr": "self.connection.ops.quote_name(token.value) == token.value"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 213,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 234,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 251,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "db/backends/sqlite3/introspection.py",
+    "line": 227,
+    "expr": "token.ttype == sqlparse.tokens.Literal.String.Symbol"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 63,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 279,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 404,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 635,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/validators.py",
+    "line": 676,
+    "expr": "self.code == other.code"
+   },
+   {
+    "file": "core/exceptions.py",
+    "line": 224,
+    "expr": "hash(self) == hash(other)"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 67,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 86,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 180,
+    "expr": "t.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 145,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 230,
+    "expr": "t.token_type == TokenType.VAR"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 150,
+    "expr": "t.token_type == TokenType.TEXT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 162,
+    "expr": "t.token_type != TokenType.COMMENT"
+   },
+   {
+    "file": "utils/translation/template.py",
+    "line": 240,
+    "expr": "t.token_type == TokenType.COMMENT"
+   },
+   {
+    "file": "forms/forms.py",
+    "line": 321,
+    "expr": "error.code == code"
+   },
+   {
+    "file": "template/base.py",
+    "line": 380,
+    "expr": "token_start == BLOCK_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 394,
+    "expr": "token_start == VARIABLE_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 397,
+    "expr": "token_start == COMMENT_TAG_START"
+   },
+   {
+    "file": "template/base.py",
+    "line": 530,
+    "expr": "token.token_type == TokenType.BLOCK"
+   },
+   {
+    "file": "template/base.py",
+    "line": 530,
+    "expr": "token.contents == endtag"
+   }
+  ]
+ },
+ "oauthlib_3.3.1": {
+  "files": 75,
+  "ct_uses": 7,
+  "eq_hits": [
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 161,
+    "expr": "self.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 247,
+    "expr": "self.signature_type == SIGNATURE_TYPE_AUTH_HEADER"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 250,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 256,
+    "expr": "self.signature_type == SIGNATURE_TYPE_QUERY"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 333,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 189,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA1"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 224,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA1"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 191,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA256"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 227,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA256"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 193,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA512"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 230,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA512"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 233,
+    "expr": "request.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauth2/rfc6749/grant_types/authorization_code.py",
+    "line": 47,
+    "expr": "base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).decode().rstrip('=') == challenge"
+   },
+   {
+    "file": "oauth2/rfc6749/grant_types/authorization_code.py",
+    "line": 61,
+    "expr": "verifier == challenge"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 454,
+    "expr": "token_placement == AUTH_HEADER"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 554,
+    "expr": "token_placement != AUTH_HEADER"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 457,
+    "expr": "token_placement == URI_QUERY"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 460,
+    "expr": "token_placement == BODY"
+   }
+  ]
+ },
+ "oauthlib_4.0.0": {
+  "files": 75,
+  "ct_uses": 9,
+  "eq_hits": [
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 161,
+    "expr": "self.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 247,
+    "expr": "self.signature_type == SIGNATURE_TYPE_AUTH_HEADER"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 250,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 256,
+    "expr": "self.signature_type == SIGNATURE_TYPE_QUERY"
+   },
+   {
+    "file": "oauth1/rfc5849/__init__.py",
+    "line": 333,
+    "expr": "self.signature_type == SIGNATURE_TYPE_BODY"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 189,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA1"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 224,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA1"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 191,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA256"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 227,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA256"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 193,
+    "expr": "request.signature_method == SIGNATURE_RSA_SHA512"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 230,
+    "expr": "request.signature_method == SIGNATURE_HMAC_SHA512"
+   },
+   {
+    "file": "oauth1/rfc5849/endpoints/base.py",
+    "line": 233,
+    "expr": "request.signature_method == SIGNATURE_PLAINTEXT"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 437,
+    "expr": "token_placement == AUTH_HEADER"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 537,
+    "expr": "token_placement != AUTH_HEADER"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 440,
+    "expr": "token_placement == URI_QUERY"
+   },
+   {
+    "file": "oauth2/rfc6749/clients/base.py",
+    "line": 443,
+    "expr": "token_placement == BODY"
+   }
+  ]
+ },
+ "rsa_4.6": {
+  "files": 19,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "pkcs1.py",
+    "line": 357,
+    "expr": "expected != clearsig"
+   }
+  ]
+ },
+ "rsa_4.7": {
+  "files": 15,
+  "ct_uses": 2,
+  "eq_hits": [
+   {
+    "file": "pkcs1.py",
+    "line": 366,
+    "expr": "expected != clearsig"
+   }
+  ]
+ },
+ "websockets_9.0.2": {
+  "files": 29,
+  "ct_uses": 0,
+  "eq_hits": [
+   {
+    "file": "legacy/auth.py",
+    "line": 137,
+    "expr": "(username, password) == credentials"
+   },
+   {
+    "file": "legacy/auth.py",
+    "line": 145,
+    "expr": "credentials_dict.get(username) == password"
+   }
+  ]
+ },
+ "websockets_9.1": {
+  "files": 29,
+  "ct_uses": 1,
+  "eq_hits": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "target": "rc_gh_serverlessdemo_authorizer",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796548761.8692229,
+ "t_end": 1796548823.2015111,
+ "symbolic_rounds": [
+  {
+   "t": 12.007599592208862,
+   "dur": 10.452255010604858,
+   "examples": 226,
+   "added": 223
+  },
+  {
+   "t": 27.962846040725708,
+   "dur": 10.449727058410645,
+   "examples": 224,
+   "added": 0
+  },
+  {
+   "t": 43.415268659591675,
+   "dur": 10.409163236618042,
+   "examples": 230,
+   "added": 4
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

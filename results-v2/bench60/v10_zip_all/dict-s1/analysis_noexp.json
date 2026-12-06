@@ -1,0 +1,26 @@
+{
+ "target": "v10_zip_all",
+ "mode": "dict",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 6,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.05024576187133789,
+   6
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0008802413940429688,
+ "oracle_total_s": 0.0008831024169921875,
+ "full_budget": true
+}

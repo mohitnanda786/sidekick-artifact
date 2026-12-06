@@ -1,0 +1,75 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 83,
+ "curve": [
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   83
+  ]
+ ],
+ "n_candidates": 1,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-45957edd7a68fd645d2054fa07d1cd81e3a1abd0",
+   "args": [
+    "m.chen",
+    "wrong-password"
+   ],
+   "alt": 0,
+   "cost": 75,
+   "cost_alt": 38,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    0.0015826092501550783,
+    7.51541770882631e-11
+   ],
+   "delta_ns": [
+    9133.062591691036,
+    7559.652490573935
+   ],
+   "p_by_resolution": {
+    "1": 0.0015826092501550783,
+    "1000": 0.0015787109628325978,
+    "10000": 0.0009713196464825438,
+    "100000": 0.023461247659757864,
+    "1000000": 0.6840779861136929
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "symbolic_rounds": [
+  {
+   "t": 5.506011486053467,
+   "dur": 0.4472992420196533,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 10.958327293395996,
+   "dur": 0.44316554069519043,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 16.403205156326294,
+   "dur": 0.322920560836792,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.027933835983276367,
+ "oracle_total_s": 25.244784593582153,
+ "full_budget": true
+}

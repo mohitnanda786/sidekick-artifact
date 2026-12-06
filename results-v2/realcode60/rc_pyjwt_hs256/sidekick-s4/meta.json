@@ -1,0 +1,32 @@
+{
+ "target": "rc_pyjwt_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796549684.755022,
+ "t_end": 1796549746.423564,
+ "symbolic_rounds": [
+  {
+   "t": 8.505256652832031,
+   "dur": 10.352766752243042,
+   "examples": 285,
+   "added": 278
+  },
+  {
+   "t": 24.360718727111816,
+   "dur": 10.367743015289307,
+   "examples": 273,
+   "added": 0
+  },
+  {
+   "t": 39.73119044303894,
+   "dur": 10.428087711334229,
+   "examples": 255,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,32 @@
+{
+ "target": "rc_oauthlib_hmac_sha1",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796549376.8809438,
+ "t_end": 1796549438.4993718,
+ "symbolic_rounds": [
+  {
+   "t": 5.50587797164917,
+   "dur": 10.341542959213257,
+   "examples": 84,
+   "added": 83
+  },
+  {
+   "t": 21.35404896736145,
+   "dur": 10.414048433303833,
+   "examples": 86,
+   "added": 2
+  },
+  {
+   "t": 37.27031135559082,
+   "dur": 10.33893346786499,
+   "examples": 82,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

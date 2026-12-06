@@ -1,0 +1,31 @@
+{
+ "target": "rc_oauthlib_hmac_sha1",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 183,
+ "curve": [
+  [
+   0.0,
+   174
+  ],
+  [
+   0.0,
+   183
+  ],
+  [
+   0.2769739627838135,
+   183
+  ],
+  [
+   0.2782628536224365,
+   183
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": []
+}

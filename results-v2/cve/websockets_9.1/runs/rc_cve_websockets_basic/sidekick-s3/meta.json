@@ -1,0 +1,32 @@
+{
+ "target": "rc_cve_websockets_basic",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796548088.4560356,
+ "t_end": 1796548149.808133,
+ "symbolic_rounds": [
+  {
+   "t": 5.505823135375977,
+   "dur": 10.41685700416565,
+   "examples": 559,
+   "added": 520
+  },
+  {
+   "t": 21.42682123184204,
+   "dur": 10.496780633926392,
+   "examples": 549,
+   "added": 0
+  },
+  {
+   "t": 36.93037939071655,
+   "dur": 10.408490657806396,
+   "examples": 549,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

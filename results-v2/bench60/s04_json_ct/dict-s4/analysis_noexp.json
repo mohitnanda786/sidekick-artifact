@@ -1,0 +1,30 @@
+{
+ "target": "s04_json_ct",
+ "mode": "dict",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.06506967544555664,
+   8
+  ],
+  [
+   19.828620433807373,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0006809234619140625,
+ "oracle_total_s": 0.0006835460662841797,
+ "full_budget": true
+}

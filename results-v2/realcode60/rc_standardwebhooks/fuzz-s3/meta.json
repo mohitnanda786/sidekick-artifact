@@ -1,0 +1,11 @@
+{
+ "target": "rc_standardwebhooks",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796474757.0835564,
+ "t_end": 1796474818.621206,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

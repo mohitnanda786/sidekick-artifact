@@ -1,0 +1,161 @@
+{
+ "rc_cve_oauthlib_pkce": {
+  "fuzz": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "arcs_median": 2,
+   "sym_rounds": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sidekick": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "arcs_median": 2,
+   "sym_rounds": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "symbolic": {
+   "runs": 5,
+   "detected": 0,
+   "t_detect": [],
+   "t_detect_median": null,
+   "final_arcs": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "arcs_median": 2,
+   "sym_rounds": [
+    191,
+    188,
+    187,
+    189,
+    178
+   ],
+   "candidates": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mwu_p": 1.0,
+  "a12": 0.5
+ },
+ "_resolution": {},
+ "_curves": {
+  "grid": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ],
+  "curves": {
+   "fuzz": {},
+   "sidekick": {},
+   "symbolic": {}
+  }
+ }
+}

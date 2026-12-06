@@ -1,0 +1,32 @@
+{
+ "target": "v08_otp_digits",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796535785.068348,
+ "t_end": 1796535846.5724494,
+ "symbolic_rounds": [
+  {
+   "t": 5.505478143692017,
+   "dur": 0.40268397331237793,
+   "examples": 9,
+   "added": 9
+  },
+  {
+   "t": 11.413681030273438,
+   "dur": 0.5677616596221924,
+   "examples": 9,
+   "added": 0
+  },
+  {
+   "t": 16.983301639556885,
+   "dur": 0.4827446937561035,
+   "examples": 9,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

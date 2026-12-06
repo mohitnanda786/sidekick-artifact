@@ -1,0 +1,57 @@
+{
+ "target": "rc_cve_oauthlib_pkce",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.3294963836669922,
+   2
+  ],
+  [
+   5.828681707382202,
+   2
+  ],
+  [
+   5.833324670791626,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.5061116218566895,
+   "dur": 0.32724905014038086,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.335326671600342,
+   "dur": 0.26857542991638184,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.60538625717163,
+   "dur": 0.27492427825927734,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0009551048278808594,
+ "oracle_total_s": 0.0009591579437255859,
+ "full_budget": true
+}

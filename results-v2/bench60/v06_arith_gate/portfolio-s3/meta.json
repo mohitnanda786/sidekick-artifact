@@ -1,0 +1,32 @@
+{
+ "target": "v06_arith_gate",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796540608.3884857,
+ "t_end": 1796540666.1716666,
+ "symbolic_rounds": [
+  {
+   "t": 31.519908666610718,
+   "dur": 10.492435216903687,
+   "examples": 308,
+   "added": 308
+  },
+  {
+   "t": 42.01234793663025,
+   "dur": 14.498454570770264,
+   "examples": 401,
+   "added": 93
+  },
+  {
+   "t": 56.510807275772095,
+   "dur": 1.2723686695098877,
+   "examples": 27,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

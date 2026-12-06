@@ -1,0 +1,32 @@
+{
+ "target": "v09_email_domain",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 2,
+ "t0": 1796541499.3476532,
+ "t_end": 1796541557.3589976,
+ "symbolic_rounds": [
+  {
+   "t": 31.518869876861572,
+   "dur": 12.009479999542236,
+   "examples": 41,
+   "added": 41
+  },
+  {
+   "t": 43.528353691101074,
+   "dur": 13.15844178199768,
+   "examples": 41,
+   "added": 0
+  },
+  {
+   "t": 56.68679928779602,
+   "dur": 1.3245363235473633,
+   "examples": 11,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

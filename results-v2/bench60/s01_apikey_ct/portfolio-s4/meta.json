@@ -1,0 +1,32 @@
+{
+ "target": "s01_apikey_ct",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796537981.2971795,
+ "t_end": 1796538039.0046563,
+ "symbolic_rounds": [
+  {
+   "t": 31.51811718940735,
+   "dur": 10.315935373306274,
+   "examples": 265,
+   "added": 258
+  },
+  {
+   "t": 41.83405685424805,
+   "dur": 14.68360424041748,
+   "examples": 339,
+   "added": 73
+  },
+  {
+   "t": 56.51766753196716,
+   "dur": 1.1898038387298584,
+   "examples": 63,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

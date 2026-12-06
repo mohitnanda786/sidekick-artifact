@@ -1,0 +1,32 @@
+{
+ "target": "rc_djangootp_totp",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796543403.1903605,
+ "t_end": 1796543464.6657326,
+ "symbolic_rounds": [
+  {
+   "t": 5.501813888549805,
+   "dur": 10.432886123657227,
+   "examples": 290,
+   "added": 264
+  },
+  {
+   "t": 21.43754529953003,
+   "dur": 10.387879371643066,
+   "examples": 284,
+   "added": 0
+  },
+  {
+   "t": 36.83197617530823,
+   "dur": 10.628549337387085,
+   "examples": 261,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

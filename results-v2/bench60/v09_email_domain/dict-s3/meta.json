@@ -1,0 +1,13 @@
+{
+ "target": "v09_email_domain",
+ "mode": "dict",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796541376.342289,
+ "t_end": 1796541437.8782167,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

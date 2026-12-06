@@ -1,0 +1,32 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796545198.9588141,
+ "t_end": 1796545265.465571,
+ "symbolic_rounds": [
+  {
+   "t": 5.501880168914795,
+   "dur": 0.33095455169677734,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 10.834578514099121,
+   "dur": 0.32788825035095215,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 16.164174556732178,
+   "dur": 0.31857991218566895,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

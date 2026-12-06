@@ -1,0 +1,32 @@
+{
+ "target": "rc_gh_rswift_authoriser",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796548515.9889688,
+ "t_end": 1796548577.2569633,
+ "symbolic_rounds": [
+  {
+   "t": 5.505438804626465,
+   "dur": 9.970252275466919,
+   "examples": 355,
+   "added": 324
+  },
+  {
+   "t": 20.98253846168518,
+   "dur": 10.393564701080322,
+   "examples": 359,
+   "added": 4
+  },
+  {
+   "t": 36.87946319580078,
+   "dur": 10.377451181411743,
+   "examples": 364,
+   "added": 5
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

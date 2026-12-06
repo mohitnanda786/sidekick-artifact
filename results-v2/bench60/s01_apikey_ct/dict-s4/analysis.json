@@ -1,0 +1,22 @@
+{
+ "target": "s01_apikey_ct",
+ "mode": "dict",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 1,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.00041675567626953125,
+ "oracle_total_s": 0.0004191398620605469,
+ "full_budget": true
+}

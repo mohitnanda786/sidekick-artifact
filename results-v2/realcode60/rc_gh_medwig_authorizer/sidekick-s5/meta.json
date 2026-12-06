@@ -1,0 +1,32 @@
+{
+ "target": "rc_gh_medwig_authorizer",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796548515.5035899,
+ "t_end": 1796548576.719708,
+ "symbolic_rounds": [
+  {
+   "t": 5.505636930465698,
+   "dur": 10.687815189361572,
+   "examples": 280,
+   "added": 280
+  },
+  {
+   "t": 21.695806741714478,
+   "dur": 10.24319052696228,
+   "examples": 291,
+   "added": 11
+  },
+  {
+   "t": 37.44138264656067,
+   "dur": 10.266103744506836,
+   "examples": 292,
+   "added": 1
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

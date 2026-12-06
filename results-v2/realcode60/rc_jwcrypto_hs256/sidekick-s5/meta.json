@@ -1,0 +1,32 @@
+{
+ "target": "rc_jwcrypto_hs256",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "t0": 1796549254.1193824,
+ "t_end": 1796549315.487307,
+ "symbolic_rounds": [
+  {
+   "t": 12.008693218231201,
+   "dur": 10.388972997665405,
+   "examples": 177,
+   "added": 177
+  },
+  {
+   "t": 30.40125012397766,
+   "dur": 10.152753829956055,
+   "examples": 160,
+   "added": 0
+  },
+  {
+   "t": 45.559258460998535,
+   "dur": 10.306295156478882,
+   "examples": 178,
+   "added": 1
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

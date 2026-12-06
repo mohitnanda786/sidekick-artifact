@@ -1,0 +1,56 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 63,
+ "curve": [
+  [
+   0.0,
+   32
+  ],
+  [
+   0.0,
+   63
+  ]
+ ],
+ "n_candidates": 1,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-4d51daf28ad8e61693c2d062d5c690247e9690e0",
+   "args": [
+    "svc.backup",
+    "anything"
+   ],
+   "alt": 0,
+   "cost": 63,
+   "cost_alt": 32,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    1.5158711059375787e-18,
+    1.8660385339993134e-12
+   ],
+   "delta_ns": [
+    -29986.286963627674,
+    -39874.08638009941
+   ],
+   "p_by_resolution": {
+    "1": 1.5158711059375787e-18,
+    "1000": 9.030005711754151e-19,
+    "10000": 7.570010294138992e-19,
+    "100000": 2.3714940501347582e-15,
+    "1000000": 0.018495113190063316
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.017810821533203125,
+ "oracle_total_s": 25.89990544319153,
+ "full_budget": true
+}

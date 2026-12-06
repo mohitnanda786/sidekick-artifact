@@ -135,6 +135,7 @@ def load_corpus(run_dir):
 
 
 def analyse(run_dir, do_timing=True, seed=0, expand=True, tag=""):
+    t_start = time.time()
     meta, items = load_corpus(run_dir)
     target = meta["target"]
     rng = random.Random(seed)
@@ -188,6 +189,7 @@ def analyse(run_dir, do_timing=True, seed=0, expand=True, tag=""):
             best = d
     tested = frontier if len(frontier) <= MAX_CANDIDATES else (
         frontier[:MAX_CANDIDATES // 2] + frontier[-(MAX_CANDIDATES // 2):])
+    t_replay = time.time() - t_start
     confirmed = []
     if do_timing:
         k = max(1, len(tested))
@@ -206,6 +208,8 @@ def analyse(run_dir, do_timing=True, seed=0, expand=True, tag=""):
         "leak": bool(confirmed),
         "t_detect": min((c["t"] for c in confirmed), default=None),
         "symbolic_rounds": meta["symbolic_rounds"],
+        "oracle_replay_s": t_replay, "oracle_total_s": time.time() - t_start,
+        "full_budget": meta.get("full_budget"),
     }
     with open(os.path.join(run_dir, f"analysis{tag}.json"), "w") as f:
         json.dump(result, f, indent=1, default=str)

@@ -1,0 +1,11 @@
+{
+ "target": "v01_apikey_loop",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796460484.9647923,
+ "t_end": 1796460546.4993849,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}

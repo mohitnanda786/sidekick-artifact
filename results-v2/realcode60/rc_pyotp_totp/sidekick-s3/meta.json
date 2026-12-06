@@ -1,0 +1,26 @@
+{
+ "target": "rc_pyotp_totp",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "t0": 1796549807.991228,
+ "t_end": 1796549869.551954,
+ "symbolic_rounds": [
+  {
+   "t": 5.506950378417969,
+   "dur": 17.017016649246216,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.525403261184692,
+   "dur": 17.028417110443115,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

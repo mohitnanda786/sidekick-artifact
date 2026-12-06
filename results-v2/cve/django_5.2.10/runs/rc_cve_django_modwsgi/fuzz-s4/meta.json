@@ -1,0 +1,13 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796543535.0467982,
+ "t_end": 1796543601.5822914,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

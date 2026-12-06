@@ -1,0 +1,30 @@
+{
+ "target": "v11_json_gate",
+ "mode": "dict",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.06635355949401855,
+   8
+  ],
+  [
+   4.000490188598633,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0006303787231445312,
+ "oracle_total_s": 0.0006325244903564453,
+ "full_budget": true
+}

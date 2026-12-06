@@ -105,10 +105,13 @@ def main(redo=False, expand=True, tag=""):
 def calibration():
     """A/A test (identical secrets) and a direct test of V12 (built-in ==)."""
     out = {}
-    rej, ps = aa_test("v01_apikey_loop", ["sk_7Qm2Xc9Lp4R\x01"], 20, seed=7)
-    out["aa_v01"] = {"trials": 20, "false_rejections": rej, "p": ps}
-    rej, ps = aa_test("v03_user_enum", ["m.chen", "x"], 10, seed=8)
-    out["aa_v03"] = {"trials": 10, "false_rejections": rej, "p": ps}
+    for name, target, args, trials, seed in [("aa_v01", "v01_apikey_loop", ["sk_7Qm2Xc9Lp4R\x01"], 50, 7),
+                                             ("aa_v03", "v03_user_enum", ["m.chen", "x"], 20, 8),
+                                             ("aa_v05", "v05_action_gate", ["rotate-keys", "adm-91c3e7f\x01"], 30, 9)]:
+        rej, ps = aa_test(target, args, trials, seed=seed)
+        single = sum(p < 0.01 for pair in ps for p in pair)
+        out[name] = {"trials": trials, "false_rejections_two_batch_rule": rej,
+                     "single_batch_rejections": single, "single_batches": 2 * trials, "p": ps}
     # V12: near-miss input (63 of 64 chars right) under real vs alternative secret
     rng = random.Random(9)
     env = secret_defaults("v12_builtin_eq")

@@ -1,0 +1,32 @@
+{
+ "target": "s03_user_dummy_hash",
+ "mode": "portfolio",
+ "budget": 60,
+ "seed": 1,
+ "t0": 1796538461.99006,
+ "t_end": 1796538519.579722,
+ "symbolic_rounds": [
+  {
+   "t": 31.521821975708008,
+   "dur": 10.325725078582764,
+   "examples": 188,
+   "added": 186
+  },
+  {
+   "t": 41.84755063056946,
+   "dur": 14.503734588623047,
+   "examples": 249,
+   "added": 61
+  },
+  {
+   "t": 56.351290225982666,
+   "dur": 1.2383663654327393,
+   "examples": 28,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

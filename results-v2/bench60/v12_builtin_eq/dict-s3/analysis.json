@@ -1,0 +1,26 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "dict",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.23131966590881348,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0010154247283935547,
+ "oracle_total_s": 0.0010175704956054688,
+ "full_budget": true
+}

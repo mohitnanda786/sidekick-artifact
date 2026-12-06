@@ -1,0 +1,11 @@
+{
+ "target": "v08_otp_digits",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 4,
+ "t0": 1796462346.2003741,
+ "t_end": 1796462407.7373059,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0
+}
