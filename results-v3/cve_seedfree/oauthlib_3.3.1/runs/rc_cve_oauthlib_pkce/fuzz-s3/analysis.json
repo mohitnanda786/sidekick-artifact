@@ -1,0 +1,34 @@
+{
+ "target": "rc_cve_oauthlib_pkce",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.36251378059387207,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0009143352508544922,
+ "oracle_total_s": 0.0009179115295410156,
+ "full_budget": true
+}

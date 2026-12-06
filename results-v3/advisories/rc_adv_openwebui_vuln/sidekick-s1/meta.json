@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_openwebui_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796571449.1018348,
+ "t_end": 1796571510.5474677,
+ "symbolic_rounds": [
+  {
+   "t": 5.505408763885498,
+   "dur": 10.26876974105835,
+   "examples": 80,
+   "added": 75
+  },
+  {
+   "t": 21.27703022956848,
+   "dur": 10.322423458099365,
+   "examples": 83,
+   "added": 3
+  },
+  {
+   "t": 37.10528302192688,
+   "dur": 10.330782413482666,
+   "examples": 74,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

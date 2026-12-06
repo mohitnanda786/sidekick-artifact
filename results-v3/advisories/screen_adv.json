@@ -1,0 +1,36 @@
+{
+ "rc_adv_anymail_fixed": [],
+ "rc_adv_anymail_vuln": [],
+ "rc_adv_baipw_fixed": [],
+ "rc_adv_baipw_vuln": [
+  "password == configured_password"
+ ],
+ "rc_adv_jose_fixed": [],
+ "rc_adv_jose_vuln": [
+  "sig == self.sign(msg)"
+ ],
+ "rc_adv_lightrag_fixed": [],
+ "rc_adv_lightrag_vuln": [
+  "stored_password == plain_password"
+ ],
+ "rc_adv_mailman_fixed": [],
+ "rc_adv_mailman_vuln": [
+  "password == config.webservice.admin_pass"
+ ],
+ "rc_adv_octoprint_fixed": [],
+ "rc_adv_octoprint_vuln": [
+  "apikey == settings().get(['api', 'key'])"
+ ],
+ "rc_adv_openwebui_fixed": [],
+ "rc_adv_openwebui_vuln": [],
+ "rc_adv_richie_fixed": [],
+ "rc_adv_richie_vuln": [
+  "authorization_header == get_signature(message, secret)"
+ ],
+ "rc_adv_vllm_fixed": [],
+ "rc_adv_vllm_vuln": [],
+ "rc_adv_wagtail_fixed": [],
+ "rc_adv_wagtail_vuln": [
+  "data != self.restriction.password"
+ ]
+}

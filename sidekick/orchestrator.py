@@ -87,12 +87,20 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
     mod = load(target)
     n = len(mod.FIELDS)
     write_input(corpus, encode([""] * n), "seed-")
-    for s in getattr(mod, "SEEDS", []):  # valid inputs a developer would supply (real-code targets)
+    seeds = list(getattr(mod, "SEEDS", []))  # valid inputs a developer would supply (real-code targets)
+    if os.environ.get("SK_SEED_FREE") == "1":
+        # seed-free mode: drop any seed that contains a secret value, add generic seeds
+        from sidekick.oracle import secret_defaults
+        secrets_ = [v for v in secret_defaults(target).values() if isinstance(v, str) and len(v) >= 3]
+        seeds = [s for s in seeds if not any(sec in str(f) for f in s for sec in secrets_)]
+        seeds += [["admin"] * n, ["a" * 8] * n]
+        assert not any(sec in str(f) for s in seeds for f in s for sec in secrets_)
+    for s in seeds:
         write_input(corpus, encode(s), "seed-")
     if mode == "symbolic":
         t0 = time.time()
         events = run_symbolic_only(target, budget, outdir, corpus, t0)
-        meta = {"target": target, "mode": mode, "budget": budget, "seed": seed,
+        meta = {"target": target, "mode": mode, "budget": budget, "seed": seed, "seed_free": os.environ.get("SK_SEED_FREE") == "1",
                 "t0": t0, "t_end": time.time(), "symbolic_rounds": events}
         with open(os.path.join(outdir, "meta.json"), "w") as f:
             json.dump(meta, f, indent=1)
@@ -150,7 +158,7 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
             last_new = time.time()
     if mode == "portfolio":  # second half: CrossHair alone on the same corpus
         events = run_symbolic_only(target, budget, outdir, corpus, t0)
-    meta = {"target": target, "mode": mode, "budget": budget, "seed": seed,
+    meta = {"target": target, "mode": mode, "budget": budget, "seed": seed, "seed_free": os.environ.get("SK_SEED_FREE") == "1",
             "t0": t0, "t_end": time.time(), "symbolic_rounds": events,
             "stall_s": stall_s, "sym_timeout": sym_timeout,
             "atheris_early_exits": exits, "full_budget": time.time() - t0 >= budget - 3}

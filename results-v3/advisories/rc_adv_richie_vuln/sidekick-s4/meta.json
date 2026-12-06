@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_richie_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796582865.5687568,
+ "t_end": 1796582926.7501063,
+ "symbolic_rounds": [
+  {
+   "t": 5.506048917770386,
+   "dur": 10.587092876434326,
+   "examples": 74,
+   "added": 73
+  },
+  {
+   "t": 21.595964193344116,
+   "dur": 10.447661399841309,
+   "examples": 66,
+   "added": 0
+  },
+  {
+   "t": 37.04598093032837,
+   "dur": 10.62580132484436,
+   "examples": 73,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

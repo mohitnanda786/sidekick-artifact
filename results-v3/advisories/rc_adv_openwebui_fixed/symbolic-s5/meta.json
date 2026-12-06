@@ -1,0 +1,29 @@
+{
+ "target": "rc_adv_openwebui_fixed",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796570968.777632,
+ "t_end": 1796571025.8940873,
+ "symbolic_rounds": [
+  {
+   "t": 2.384185791015625e-06,
+   "dur": 10.42012619972229,
+   "examples": 33,
+   "added": 26
+  },
+  {
+   "t": 10.420132398605347,
+   "dur": 22.64359188079834,
+   "examples": 72,
+   "added": 35
+  },
+  {
+   "t": 33.06372785568237,
+   "dur": 24.052717685699463,
+   "examples": 62,
+   "added": 0
+  }
+ ]
+}

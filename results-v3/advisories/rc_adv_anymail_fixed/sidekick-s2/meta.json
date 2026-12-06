@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_anymail_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796566510.9334488,
+ "t_end": 1796566572.237389,
+ "symbolic_rounds": [
+  {
+   "t": 5.506008863449097,
+   "dur": 10.44646954536438,
+   "examples": 237,
+   "added": 230
+  },
+  {
+   "t": 21.455339193344116,
+   "dur": 10.354651689529419,
+   "examples": 271,
+   "added": 34
+  },
+  {
+   "t": 37.31502151489258,
+   "dur": 10.478594064712524,
+   "examples": 246,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,31 @@
+{
+ "target": "s04_json_ct",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.07459640502929688,
+   8
+  ],
+  [
+   21.15828275680542,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.5717875957489014,
+ "oracle_total_s": 0.5717971324920654,
+ "full_budget": null,
+ "oracle": "v2"
+}

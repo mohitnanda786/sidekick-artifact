@@ -1,0 +1,27 @@
+{
+ "target": "s02_action_ct",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.1000053882598877,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.5830204486846924,
+ "oracle_total_s": 0.5830328464508057,
+ "full_budget": null,
+ "oracle": "v2"
+}

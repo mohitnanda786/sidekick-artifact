@@ -1,0 +1,14 @@
+{
+ "target": "rc_cve_oauthlib_pkce",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796576928.5319352,
+ "t_end": 1796576990.0724025,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,72 @@
+{
+ "target": "rc_adv_mailman_vuln",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 24,
+ "curve": [
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.12769222259521484,
+   21
+  ],
+  [
+   0.42806005477905273,
+   24
+  ]
+ ],
+ "n_candidates": 4,
+ "tested": [
+  {
+   "t": 0.12769222259521484,
+   "input": "5a42e16d3ab3697edd7ec77af31b56fdbdf22120",
+   "args": [
+    "restadmin",
+    ""
+   ],
+   "alt": 0,
+   "cost": 20,
+   "cost_alt": 19,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": false,
+   "p": [
+    0.027628239082980136,
+    0.23234621884772216
+   ],
+   "delta_ns": [
+    12.360819736115673,
+    9.211660745572999
+   ],
+   "p_by_resolution": {
+    "1": 0.027628239082980136,
+    "1000": 0.8540490070656989,
+    "10000": 0.669296543361635,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.005735635757446289,
+ "oracle_total_s": 0.07589459419250488,
+ "full_budget": true
+}

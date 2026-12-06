@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_octoprint_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796581969.4958587,
+ "t_end": 1796582030.766019,
+ "symbolic_rounds": [
+  {
+   "t": 5.5067291259765625,
+   "dur": 0.5650677680969238,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.57816457748413,
+   "dur": 0.35715699195861816,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.937140226364136,
+   "dur": 0.3071022033691406,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,23 @@
+{
+ "target": "s03_user_dummy_hash",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 1,
+ "final_arcs": 9,
+ "curve": [
+  [
+   0.0,
+   9
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.5777988433837891,
+ "oracle_total_s": 0.5778098106384277,
+ "full_budget": null,
+ "oracle": "v2"
+}

@@ -1,0 +1,38 @@
+{
+ "target": "rc_adv_mailman_fixed",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 22,
+ "curve": [
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.09533834457397461,
+   22
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.001764059066772461,
+ "oracle_total_s": 0.001768350601196289,
+ "full_budget": true
+}

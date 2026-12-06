@@ -1,0 +1,14 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796574974.7056038,
+ "t_end": 1796575042.2481558,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

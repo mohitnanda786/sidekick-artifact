@@ -1,0 +1,33 @@
+{
+ "target": "rc_cve_oauthlib_pkce",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796576632.920567,
+ "t_end": 1796576694.5202782,
+ "symbolic_rounds": [
+  {
+   "t": 6.009877443313599,
+   "dur": 0.3646543025970459,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.876578569412231,
+   "dur": 0.39490818977355957,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 17.273223876953125,
+   "dur": 0.29227709770202637,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

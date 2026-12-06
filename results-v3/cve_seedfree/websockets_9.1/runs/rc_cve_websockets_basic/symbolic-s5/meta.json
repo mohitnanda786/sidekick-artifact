@@ -1,0 +1,29 @@
+{
+ "target": "rc_cve_websockets_basic",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796578314.1656923,
+ "t_end": 1796578371.2085912,
+ "symbolic_rounds": [
+  {
+   "t": 3.814697265625e-06,
+   "dur": 10.453240394592285,
+   "examples": 419,
+   "added": 393
+  },
+  {
+   "t": 10.453250408172607,
+   "dur": 22.562209844589233,
+   "examples": 952,
+   "added": 494
+  },
+  {
+   "t": 33.015466928482056,
+   "dur": 24.02735996246338,
+   "examples": 993,
+   "added": 35
+  }
+ ]
+}
