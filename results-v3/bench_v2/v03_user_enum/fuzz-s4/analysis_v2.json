@@ -1,0 +1,23 @@
+{
+ "target": "v03_user_enum",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 1,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.6813263893127441,
+ "oracle_total_s": 0.6813380718231201,
+ "full_budget": null,
+ "oracle": "v2"
+}

@@ -1,0 +1,61 @@
+{
+ "target": "rc_cve_websockets_basic",
+ "mode": "sidekick",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   5.946971654891968,
+   7
+  ],
+  [
+   5.947025775909424,
+   7
+  ],
+  [
+   5.947041749954224,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506744384765625,
+   "dur": 0.44032859802246094,
+   "examples": 3,
+   "added": 3
+  },
+  {
+   "t": 11.450305700302124,
+   "dur": 0.27434539794921875,
+   "examples": 3,
+   "added": 0
+  },
+  {
+   "t": 16.72640609741211,
+   "dur": 0.278580904006958,
+   "examples": 3,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0019152164459228516,
+ "oracle_total_s": 0.0019216537475585938,
+ "full_budget": true
+}

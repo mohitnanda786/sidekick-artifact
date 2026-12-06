@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_openwebui_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796571025.894922,
+ "t_end": 1796571087.4108913,
+ "symbolic_rounds": [
+  {
+   "t": 5.503503322601318,
+   "dur": 10.493090391159058,
+   "examples": 32,
+   "added": 25
+  },
+  {
+   "t": 21.500998735427856,
+   "dur": 10.50586986541748,
+   "examples": 28,
+   "added": 0
+  },
+  {
+   "t": 37.00870180130005,
+   "dur": 10.49826979637146,
+   "examples": 23,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,38 @@
+{
+ "target": "rc_adv_octoprint_fixed",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 18,
+ "curve": [
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.001369476318359375,
+ "oracle_total_s": 0.001377105712890625,
+ "full_budget": true
+}

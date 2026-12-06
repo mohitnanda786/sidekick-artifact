@@ -1,0 +1,47 @@
+{
+ "target": "rc_adv_vllm_vuln",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 20,
+ "curve": [
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   0.0,
+   18
+  ],
+  [
+   5.753766298294067,
+   18
+  ],
+  [
+   5.758671998977661,
+   20
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.8904328346252441,
+ "oracle_total_s": 0.8904452323913574,
+ "full_budget": true,
+ "oracle": "v2"
+}

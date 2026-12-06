@@ -1,0 +1,38 @@
+{
+ "target": "rc_adv_wagtail_fixed",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 11,
+ "curve": [
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.001359701156616211,
+ "oracle_total_s": 0.0013675689697265625,
+ "full_budget": true
+}

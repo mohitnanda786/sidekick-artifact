@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_wagtail_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796573304.6299262,
+ "t_end": 1796573365.9758146,
+ "symbolic_rounds": [
+  {
+   "t": 5.505743026733398,
+   "dur": 0.288006067276001,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.295720338821411,
+   "dur": 0.2762463092803955,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.57378911972046,
+   "dur": 0.24773836135864258,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

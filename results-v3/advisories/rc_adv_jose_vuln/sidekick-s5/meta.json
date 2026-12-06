@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_jose_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796568861.863098,
+ "t_end": 1796568923.1080887,
+ "symbolic_rounds": [
+  {
+   "t": 5.506450653076172,
+   "dur": 10.055699110031128,
+   "examples": 244,
+   "added": 234
+  },
+  {
+   "t": 21.070333242416382,
+   "dur": 10.328100442886353,
+   "examples": 257,
+   "added": 13
+  },
+  {
+   "t": 36.90227508544922,
+   "dur": 10.332507133483887,
+   "examples": 247,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

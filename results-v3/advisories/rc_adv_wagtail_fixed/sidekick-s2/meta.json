@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_wagtail_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796572832.4654362,
+ "t_end": 1796572893.832137,
+ "symbolic_rounds": [
+  {
+   "t": 5.5065836906433105,
+   "dur": 10.276717185974121,
+   "examples": 254,
+   "added": 247
+  },
+  {
+   "t": 21.28835964202881,
+   "dur": 10.392146825790405,
+   "examples": 272,
+   "added": 18
+  },
+  {
+   "t": 37.18632674217224,
+   "dur": 10.165952920913696,
+   "examples": 265,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

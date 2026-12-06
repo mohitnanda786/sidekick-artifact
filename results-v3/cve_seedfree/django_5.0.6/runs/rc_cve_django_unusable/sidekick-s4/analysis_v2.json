@@ -1,0 +1,80 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 41,
+ "curve": [
+  [
+   0.0,
+   40
+  ],
+  [
+   0.0,
+   41
+  ],
+  [
+   0.0,
+   41
+  ]
+ ],
+ "n_candidates": 3,
+ "n_derived_candidates": 2,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-b18056bff47ebc25eb71dd533da9da884191f5a5",
+   "args": [
+    "admin",
+    "admin"
+   ],
+   "alt_env": {
+    "RC_DJ_UNUSABLE_USER": "admin"
+   },
+   "alt_kind": "derived",
+   "cost": 40,
+   "cost_alt": 20,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 400,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      -2672500.328888889,
+      -2642489.0244444446,
+      -3040494.2544444446,
+      -2677270.411111111
+     ],
+     "call_ns": 2950054.3025
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -2672500.328888889,
+    -2642489.0244444446,
+    -3040494.2544444446,
+    -2677270.411111111
+   ],
+   "n_used": 400
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "oracle_replay_s": 1.6788837909698486,
+ "oracle_total_s": 9.726814985275269,
+ "full_budget": true,
+ "oracle": "v2"
+}

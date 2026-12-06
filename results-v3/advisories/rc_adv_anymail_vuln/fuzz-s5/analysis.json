@@ -1,0 +1,38 @@
+{
+ "target": "rc_adv_anymail_vuln",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 11,
+ "curve": [
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0013608932495117188,
+ "oracle_total_s": 0.0013670921325683594,
+ "full_budget": true
+}

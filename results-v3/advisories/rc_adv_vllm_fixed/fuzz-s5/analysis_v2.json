@@ -1,0 +1,43 @@
+{
+ "target": "rc_adv_vllm_fixed",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 28,
+ "curve": [
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   27
+  ],
+  [
+   0.0,
+   27
+  ],
+  [
+   0.0,
+   28
+  ],
+  [
+   0.0,
+   28
+  ],
+  [
+   0.08276915550231934,
+   28
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9075663089752197,
+ "oracle_total_s": 0.9075748920440674,
+ "full_budget": true,
+ "oracle": "v2"
+}

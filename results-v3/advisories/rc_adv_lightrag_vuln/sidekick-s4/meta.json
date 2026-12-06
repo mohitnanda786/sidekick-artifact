@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_lightrag_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796569753.9399593,
+ "t_end": 1796569815.263942,
+ "symbolic_rounds": [
+  {
+   "t": 5.508452653884888,
+   "dur": 0.2539806365966797,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.267465591430664,
+   "dur": 0.23756647109985352,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.510768175125122,
+   "dur": 0.2897062301635742,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

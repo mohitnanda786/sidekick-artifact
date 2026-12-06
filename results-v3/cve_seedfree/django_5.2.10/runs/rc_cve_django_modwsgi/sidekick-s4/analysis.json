@@ -1,0 +1,49 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506355285644531,
+   "dur": 0.516650915145874,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 11.02492070198059,
+   "dur": 0.48265862464904785,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 16.50940203666687,
+   "dur": 0.3736100196838379,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.019424915313720703,
+ "oracle_total_s": 0.019433975219726562,
+ "full_budget": true
+}

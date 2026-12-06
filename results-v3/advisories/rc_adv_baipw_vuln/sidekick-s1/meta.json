@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_baipw_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796567836.4514232,
+ "t_end": 1796567897.5501118,
+ "symbolic_rounds": [
+  {
+   "t": 6.505192756652832,
+   "dur": 10.301591634750366,
+   "examples": 383,
+   "added": 372
+  },
+  {
+   "t": 22.31381630897522,
+   "dur": 10.474036693572998,
+   "examples": 406,
+   "added": 23
+  },
+  {
+   "t": 38.291157245635986,
+   "dur": 10.295551061630249,
+   "examples": 467,
+   "added": 60
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

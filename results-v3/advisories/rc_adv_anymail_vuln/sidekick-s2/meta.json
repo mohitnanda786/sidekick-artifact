@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_anymail_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796566984.9394708,
+ "t_end": 1796567046.2024455,
+ "symbolic_rounds": [
+  {
+   "t": 5.506514549255371,
+   "dur": 0.2459571361541748,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.25445008277893,
+   "dur": 0.23958897590637207,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.496131896972656,
+   "dur": 0.2410449981689453,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}
