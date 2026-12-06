@@ -1,0 +1,109 @@
+{
+ "s01_apikey_ct": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "s02_action_ct": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "s03_user_dummy_hash": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "s04_json_ct": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "v01_apikey_loop": {
+  "own_hits": [
+   "key[i] != API_KEY[i]"
+  ],
+  "helper_hits": [],
+  "flagged": true
+ },
+ "v02_length_then_loop": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v03_user_enum": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "v04_jwt_sig": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v05_action_gate": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v06_arith_gate": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v07_checksum_gate": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v08_otp_digits": {
+  "own_hits": [
+   "a != b"
+  ],
+  "helper_hits": [],
+  "flagged": true
+ },
+ "v09_email_domain": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v10_zip_all": {
+  "own_hits": [],
+  "helper_hits": [],
+  "flagged": false
+ },
+ "v11_json_gate": {
+  "own_hits": [],
+  "helper_hits": [
+   "provided[i] != secret[i]",
+   "provided[i] != secret[i]"
+  ],
+  "flagged": true
+ },
+ "v12_builtin_eq": {
+  "own_hits": [
+   "event['headers'].get('x-api-key', '') == SECRET"
+  ],
+  "helper_hits": [],
+  "flagged": true
+ }
+}
