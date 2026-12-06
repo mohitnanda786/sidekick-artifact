@@ -30,8 +30,36 @@ def write_input(corpus, data, prefix):
     return False
 
 
+def literal_dictionary(target, path):
+    """libFuzzer dictionary of string/number literals in the target's source (an AFL++-style auto-dictionary)."""
+    import ast
+    from sidekick.targets import module_path
+    lits = set()
+    for f in (module_path(target), os.path.join(ROOT, "bench", "_common.py")):
+        if not os.path.exists(f):
+            continue
+        for node in ast.walk(ast.parse(open(f).read())):
+            if isinstance(node, ast.Constant) and isinstance(node.value, (str, int)) \
+                    and not isinstance(node.value, bool):
+                v = str(node.value)
+                if 1 <= len(v) <= 64 and "\n" not in v:
+                    lits.add(v)
+    # Secrets come from the environment in a real deployment, so their benchmark default values are not
+    # literals a fuzzer could harvest from source; leave them out of the dictionary.
+    from sidekick.oracle import secret_defaults
+    secrets = [str(v) for v in secret_defaults(target).values()]
+    lits = {v for v in lits if not any(len(v) >= 2 and v in sec for sec in secrets)}
+    with open(path, "w") as out:
+        for v in sorted(lits):
+            enc = "".join(c if 32 <= ord(c) < 127 and c not in '"\\' else "\\x%02x" % (ord(c) & 0xFF)
+                          for c in v)
+            out.write(f'"{enc}"\n')
+    return len(lits)
+
+
 def run_symbolic_only(target, budget, outdir, corpus, t0, first_timeout=12.0):
-    """Baseline: CrossHair alone, re-run with doubling time limits until the budget is spent."""
+    """Baseline: CrossHair alone, re-run with doubling time limits until the budget is spent
+    (budget is measured from t0)."""
     events, timeout = [], first_timeout
     while True:
         remaining = budget - (time.time() - t0)
@@ -64,21 +92,44 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
         return meta
     log = open(os.path.join(outdir, "atheris.log"), "w")
     t0 = time.time()
-    proc = subprocess.Popen(
-        [sys.executable, "-m", "sidekick.harness", target, corpus,
-         f"-max_total_time={budget}", "-reduce_inputs=0", "-reload=1",
-         f"-seed={seed}", "-timeout=5", "-rss_limit_mb=3000", "-print_final_stats=1"],
-        cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
-    events = []
+
+    extra = []
+    if mode == "dict":
+        dpath = os.path.join(outdir, "literals.dict")
+        literal_dictionary(target, dpath)
+        extra = [f"-dict={dpath}"]
+    fuzz_budget = budget / 2 if mode == "portfolio" else budget
+
+    def start_atheris(remaining):
+        # -timeout must exceed the longest SIGSTOP pause (sym_timeout + slack), otherwise
+        # libFuzzer's per-input watchdog fires on resume and kills the fuzzer.
+        return subprocess.Popen(
+            [sys.executable, "-m", "sidekick.harness", target, corpus,
+             f"-max_total_time={max(1, int(remaining))}", "-reduce_inputs=0", "-reload=1",
+             f"-seed={seed}", f"-timeout={int(sym_timeout) + 30}", "-rss_limit_mb=3000",
+             "-print_final_stats=1", f"-artifact_prefix={outdir}/"] + extra,
+            cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
+
+    proc = start_atheris(fuzz_budget)
+    events, exits = [], []
     last_count, last_new, rounds = 0, time.time(), 0
-    while proc.poll() is None:
+    while True:
         time.sleep(0.5)
-        count = len(os.listdir(corpus))
         now = time.time()
+        remaining = fuzz_budget - (now - t0)
+        if proc.poll() is not None:
+            if remaining <= 2:
+                break
+            # Atheris stopped early (e.g. a crash/timeout artefact): record it and resume on the same corpus
+            exits.append({"t": now - t0, "returncode": proc.returncode})
+            if len(exits) > 3:
+                raise RuntimeError(f"Atheris keeps exiting early: {exits}; see {outdir}/atheris.log")
+            proc = start_atheris(remaining)
+            continue
+        count = len(os.listdir(corpus))
         if count != last_count:
             last_count, last_new = count, now
             continue
-        remaining = budget - (now - t0)
         if (mode == "sidekick" and rounds < max_rounds and now - last_new >= stall_s
                 and remaining > sym_timeout + 2):
             rounds += 1
@@ -90,9 +141,12 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
             events.append({"t": s - t0, "dur": time.time() - s,
                            "examples": len(examples), "added": added})
             last_new = time.time()
+    if mode == "portfolio":  # second half: CrossHair alone on the same corpus
+        events = run_symbolic_only(target, budget, outdir, corpus, t0)
     meta = {"target": target, "mode": mode, "budget": budget, "seed": seed,
             "t0": t0, "t_end": time.time(), "symbolic_rounds": events,
-            "stall_s": stall_s, "sym_timeout": sym_timeout}
+            "stall_s": stall_s, "sym_timeout": sym_timeout,
+            "atheris_early_exits": exits, "full_budget": time.time() - t0 >= budget - 3}
     with open(os.path.join(outdir, "meta.json"), "w") as f:
         json.dump(meta, f, indent=1)
     return meta
@@ -101,7 +155,7 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("target")
-    ap.add_argument("mode", choices=["fuzz", "sidekick", "symbolic"])
+    ap.add_argument("mode", choices=["fuzz", "sidekick", "symbolic", "dict", "portfolio"])
     ap.add_argument("--budget", type=int, default=60)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", required=True)
