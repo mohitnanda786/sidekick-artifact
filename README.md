@@ -30,7 +30,7 @@ wall-clock timing confirms the difference in two independent batches.
 | `results-azure/` | Real Azure Functions deployment: raw timings and summary. |
 | `results-long/` | 10-minute campaigns (10 seeds) run with `pc/long_runs.sh`. Atheris/CrossHair runs valid; SideKick runs **superseded** (pre-fix). |
 | `pc/` | Resumable long-run kit for WSL2 (`long_runs.sh`), Azure deploy/measure scripts, and an AWS Lambda variant. |
-| `results/` | Raw results used in the paper: every campaign's corpus, `meta.json` and `analysis*.json`, plus `summary.json`, `summary_noexp.json`, `calibration.json` and the coverage figure. |
+| `results/` | Earlier 60 s benchmark results. Atheris/CrossHair runs valid; SideKick runs **superseded** by `results-v2/` (pre-fix). |
 | `paper/` | LaTeX source (`sidekick.tex`, `refs.bib`), figure and compiled PDF. |
 
 ## Requirements
