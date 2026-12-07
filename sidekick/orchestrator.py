@@ -97,6 +97,13 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
         assert not any(sec in str(f) for s in seeds for f in s for sec in secrets_)
     for s in seeds:
         write_input(corpus, encode(s), "seed-")
+    if mode == "seeds":  # ablation: no search at all, the corpus is the seeds
+        t0 = time.time()
+        meta = {"target": target, "mode": mode, "budget": 0, "seed": seed, "seed_free": os.environ.get("SK_SEED_FREE") == "1",
+                "t0": t0, "t_end": t0, "full_budget": True}
+        with open(os.path.join(outdir, "meta.json"), "w") as f:
+            json.dump(meta, f, indent=1)
+        return meta
     if mode == "symbolic":
         t0 = time.time()
         events = run_symbolic_only(target, budget, outdir, corpus, t0)
@@ -170,7 +177,7 @@ def run(target, mode, budget, outdir, seed, stall_s=5.0, sym_timeout=12.0, max_r
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("target")
-    ap.add_argument("mode", choices=["fuzz", "sidekick", "symbolic", "dict", "portfolio"])
+    ap.add_argument("mode", choices=["fuzz", "sidekick", "symbolic", "dict", "portfolio", "seeds"])
     ap.add_argument("--budget", type=int, default=60)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--out", required=True)
