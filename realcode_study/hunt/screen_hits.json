@@ -1,0 +1,2952 @@
+{
+ "aiohttp-basicauth==1.2.0": [
+  {
+   "file": "aiohttp_basicauth/__init__.py",
+   "line": 42,
+   "expr": "password == self.password",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "allianceauth==5.7.1": [
+  {
+   "file": "allianceauth/corputils/models.py",
+   "line": 142,
+   "expr": "self.token.user == user",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/services/modules/mumble/authenticator.py",
+   "line": 855,
+   "expr": "sha1(password).hexdigest() == hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/services/modules/mumble/authenticator.py",
+   "line": 398,
+   "expr": "current.ctx['secret'] != server_config_obj.secret",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/authentication/views.py",
+   "line": 133,
+   "expr": "request.user == token.user",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/authentication/views.py",
+   "line": 147,
+   "expr": "request.user == token.user",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/authentication/backends.py",
+   "line": 49,
+   "expr": "ownership.owner_hash == token.character_owner_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/authentication/backends.py",
+   "line": 52,
+   "expr": "ownership.user.profile.main_character.character_id == token.character_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allianceauth/authentication/backends.py",
+   "line": 76,
+   "expr": "user.profile.main_character.character_id != token.character_id",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "anaconda-auth==0.15.3": [
+  {
+   "file": "anaconda_auth/token.py",
+   "line": 405,
+   "expr": "token.org_name == org_name",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/_conda/auth_handler.py",
+   "line": 180,
+   "expr": "credential_type == CredentialType.API_KEY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/_conda/auth_handler.py",
+   "line": 272,
+   "expr": "token.type == CredentialType.REPO_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/_conda/auth_handler.py",
+   "line": 287,
+   "expr": "credential_type == CredentialType.REPO_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/_conda/auth_handler.py",
+   "line": 304,
+   "expr": "credential_type == CredentialType.API_KEY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/_conda/auth_handler.py",
+   "line": 218,
+   "expr": "token_netloc.lower() == domain",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "anaconda_auth/token.py",
+   "line": 405,
+   "expr": "token.org_name == org_name",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "apache-airflow-providers-keycloak==0.13.0": [
+  {
+   "file": "airflow/providers/keycloak/auth_manager/keycloak_auth_manager.py",
+   "line": 476,
+   "expr": "(client_id is None) != (client_secret is None)",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "airflow/providers/keycloak/auth_manager/keycloak_auth_manager.py",
+   "line": 218,
+   "expr": "self._token_subject(access_token) != user.get_id()",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "asttokens==3.0.2": [
+  {
+   "file": "asttokens/mark_tokens.py",
+   "line": 310,
+   "expr": "first_token == child_first",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asttokens/mark_tokens.py",
+   "line": 411,
+   "expr": "first_token.type == token.NUMBER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asttokens/util.py",
+   "line": 90,
+   "expr": "token.type == tok_type",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asttokens/util.py",
+   "line": 90,
+   "expr": "token.string == tok_str",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asttokens/util.py",
+   "line": 386,
+   "expr": "tok.type == tokenize.ERRORTOKEN",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "asyauth==0.0.26": [
+  {
+   "file": "asyauth/common/credentials/__init__.py",
+   "line": 22,
+   "expr": "stype == asyauthSecret.PWB64",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/__init__.py",
+   "line": 25,
+   "expr": "stype == asyauthSecret.PWHEX",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/__init__.py",
+   "line": 35,
+   "expr": "stype == asyauthSecret.PWPROMPT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 53,
+   "expr": "self.stype == asyauthSecret.CERTSTORE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 86,
+   "expr": "basetype == asyauthSecret.KEYTAB",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 88,
+   "expr": "basetype == asyauthSecret.KIRBI",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 90,
+   "expr": "basetype == asyauthSecret.CCACHE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 92,
+   "expr": "basetype == asyauthSecret.PFX",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 94,
+   "expr": "basetype == asyauthSecret.PFXSTR",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 112,
+   "expr": "self.stype == asyauthSecret.AES",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 129,
+   "expr": "self.stype == asyauthSecret.DES",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/common/credentials/kerberos.py",
+   "line": 145,
+   "expr": "self.stype == asyauthSecret.NONE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/kerberos/gssapirfc.py",
+   "line": 67,
+   "expr": "length != len(token) - pos",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/kerberos/gssapirfc.py",
+   "line": 70,
+   "expr": "token[pos:pos + len(oid_data)] != oid_data",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/kerberos/client/gssnative.py",
+   "line": 419,
+   "expr": "token_id == TOK_ID_ERROR",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/kerberos/client/gssnative.py",
+   "line": 421,
+   "expr": "token_id != TOK_ID_AP_REP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/spnegoex/protocol/messages.py",
+   "line": 64,
+   "expr": "t.tok_id == PKU2U_TOKEN_TYPE.KRB_AS_REQ",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/spnegoex/protocol/messages.py",
+   "line": 66,
+   "expr": "t.tok_id == PKU2U_TOKEN_TYPE.KRB_AS_REP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/spnegoex/protocol/messages.py",
+   "line": 68,
+   "expr": "t.tok_id == PKU2U_TOKEN_TYPE.KRB_AP_REQ",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/spnegoex/protocol/messages.py",
+   "line": 70,
+   "expr": "t.tok_id == PKU2U_TOKEN_TYPE.KRB_AP_REP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/credssp/client/native.py",
+   "line": 288,
+   "expr": "cred.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 216,
+   "expr": "self.ClientResponse == hm.hexdigest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 234,
+   "expr": "self.credentials.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 251,
+   "expr": "credentials.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 360,
+   "expr": "self.credentials.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 385,
+   "expr": "credentials.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 493,
+   "expr": "credentials.stype == asyauthSecret.PASSWORD",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/creds_calc.py",
+   "line": 586,
+   "expr": "self.ClientResponse == hm.hexdigest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/server/native.py",
+   "line": 192,
+   "expr": "signature == calc_sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "asyauth/protocols/ntlm/client/native.py",
+   "line": 186,
+   "expr": "signature == calc_sig",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "auth0-api-python==1.0.0b11": [
+  {
+   "file": "auth0_api_python/api_client.py",
+   "line": 763,
+   "expr": "claims['ath'] != sha256_base64url(access_token)",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "auth0_api_python/api_client.py",
+   "line": 819,
+   "expr": "verified.access_token != access_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "auth0_api_python/api_client.py",
+   "line": 1180,
+   "expr": "verified.access_token != access_token",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "auth0-python==6.11.0": [
+  {
+   "file": "auth0/authentication/token_verifier.py",
+   "line": 397,
+   "expr": "payload['nonce'] != nonce",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "authlib==1.9.11": [
+  {
+   "file": "authlib/oidc/core/claims.py",
+   "line": 85,
+   "expr": "nonce_value != self['nonce']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/integrations/sqla_oauth2/client_mixin.py",
+   "line": 137,
+   "expr": "self.token_endpoint_auth_method == method",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/oauth1/rfc5849/client_auth.py",
+   "line": 110,
+   "expr": "self.signature_type == SIGNATURE_TYPE_HEADER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/oauth1/rfc5849/client_auth.py",
+   "line": 173,
+   "expr": "self.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/oauth1/rfc5849/client_auth.py",
+   "line": 112,
+   "expr": "self.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/oauth1/rfc5849/client_auth.py",
+   "line": 117,
+   "expr": "self.signature_type == SIGNATURE_TYPE_QUERY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authlib/oauth1/rfc5849/base_server.py",
+   "line": 51,
+   "expr": "request.signature_method == SIGNATURE_PLAINTEXT",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "authres==1.2.0": [
+  {
+   "file": "authres-1.2.0/authres/dkim_b.py",
+   "line": 56,
+   "expr": "self.header_d != signature_d",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authres-1.2.0/authres/dkim_b.py",
+   "line": 65,
+   "expr": "self.header_b == signature_b",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authres-1.2.0/authres/core.py",
+   "line": 267,
+   "expr": "self.header_d == signature_d",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authres-1.2.0/authres/core.py",
+   "line": 303,
+   "expr": "self.header_d == signature_d",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authres-1.2.0/authres/core.py",
+   "line": 272,
+   "expr": "self.header_d == signature_d",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authres-1.2.0/authres/core.py",
+   "line": 272,
+   "expr": "self.header_a == signature_a",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "authy==2.2.6": [
+  {
+   "file": "authy-2.2.6/authy/api/resources.py",
+   "line": 558,
+   "expr": "calculated_signature.decode() == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "authy-2.2.6/authy/api/resources.py",
+   "line": 562,
+   "expr": "calculated_signature == signature",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "azure-keyvault-secrets==4.12.0": [
+  {
+   "file": "azure/keyvault/secrets/_generated/_utils/serialization.py",
+   "line": 1334,
+   "expr": "lower_attr == key.lower()",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "azure-mgmt-authorization==4.0.0": [
+  {
+   "file": "azure/mgmt/authorization/_serialization.py",
+   "line": 1258,
+   "expr": "lower_attr == key.lower()",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "badsecrets==1.3.0": [
+  {
+   "file": "badsecrets/modules/passive/aspnet_viewstate.py",
+   "line": 368,
+   "expr": "signature == h.digest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/express_signedcookies_cs.py",
+   "line": 54,
+   "expr": "generated_hash == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/rails_secretkeybase.py",
+   "line": 31,
+   "expr": "h.hexdigest() == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/express_signedcookies_es.py",
+   "line": 52,
+   "expr": "generated_hash == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/telerik_hashkey.py",
+   "line": 50,
+   "expr": "base64.b64encode(h.digest()) == dp_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/aspnet_resource.py",
+   "line": 60,
+   "expr": "signature == h.digest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/rack2_signedcookies.py",
+   "line": 29,
+   "expr": "h.hexdigest() != signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/peoplesoft_pstoken.py",
+   "line": 38,
+   "expr": "h.digest() == SHA1_mac",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/peoplesoft_pstoken.py",
+   "line": 45,
+   "expr": "h.digest() == SHA1_mac",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/jsf_viewstate.py",
+   "line": 63,
+   "expr": "h.digest() == sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/jsf_viewstate.py",
+   "line": 76,
+   "expr": "sig == h.digest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/yii2_signedcookies.py",
+   "line": 28,
+   "expr": "signature.lower() == expected_signature.lower()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/laravel_signedcookies.py",
+   "line": 20,
+   "expr": "mac == hmac.new(raw_secret, iv + value, hashlib.sha256).hexdigest()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "badsecrets/modules/passive/aspnet_viewstate.py",
+   "line": 368,
+   "expr": "signature == h.digest()",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "badsecrets/modules/passive/express_signedcookies_cs.py",
+   "line": 54,
+   "expr": "generated_hash == signature",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "badsecrets/modules/passive/express_signedcookies_es.py",
+   "line": 52,
+   "expr": "generated_hash == signature",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "badsecrets/modules/passive/aspnet_resource.py",
+   "line": 60,
+   "expr": "signature == h.digest()",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "badsecrets/modules/passive/peoplesoft_pstoken.py",
+   "line": 45,
+   "expr": "h.digest() == SHA1_mac",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "badsecrets/modules/passive/jsf_viewstate.py",
+   "line": 76,
+   "expr": "sig == h.digest()",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "bc-detect-secrets==1.5.55": [
+  {
+   "file": "detect_secrets/transformers/yaml.py",
+   "line": 250,
+   "expr": "self.loader.marks[-1].line == self.loader.peek_token().start_mark.line",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/common.py",
+   "line": 108,
+   "expr": "identified_secret == secret",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/report.py",
+   "line": 40,
+   "expr": "SecretClassToPrint.from_class(verified_result) != class_to_print",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/compare.py",
+   "line": 142,
+   "expr": "old_hash == left_secrets[left_index].secret_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/compare.py",
+   "line": 149,
+   "expr": "old_hash == right_secrets[right_index].secret_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/filters/heuristic.py",
+   "line": 53,
+   "expr": "match.group() == secret",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "can-isotp==2.0.7": [
+  {
+   "file": "isotp/protocol.py",
+   "line": 731,
+   "expr": "target_address_type == isotp.address.TargetAddressType.Functional",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "cookies==2.2.1": [
+  {
+   "file": "cookies.py",
+   "line": 1162,
+   "expr": "self[key] != other[key]",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "dash-auth==2.3.0": [
+  {
+   "file": "dash_auth/basic_auth.py",
+   "line": 91,
+   "expr": "self._users.get(username) == password",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "detect-secrets==1.5.0": [
+  {
+   "file": "detect_secrets/transformers/yaml.py",
+   "line": 259,
+   "expr": "self.loader.marks[-1].line == self.loader.peek_token().start_mark.line",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/common.py",
+   "line": 109,
+   "expr": "identified_secret == secret",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/report.py",
+   "line": 38,
+   "expr": "SecretClassToPrint.from_class(verified_result) != class_to_print",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/compare.py",
+   "line": 142,
+   "expr": "old_hash == left_secrets[left_index].secret_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "detect_secrets/audit/compare.py",
+   "line": 149,
+   "expr": "old_hash == right_secrets[right_index].secret_hash",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "dinkster-token-verifier==0.1.2": [
+  {
+   "file": "dinkster_token_verifier/verifier.py",
+   "line": 239,
+   "expr": "api_key_id != UUID(raw_id)",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "dj-rest-auth==7.2.0": [
+  {
+   "file": "dj_rest_auth-7.2.0/dj_rest_auth/models.py",
+   "line": 19,
+   "expr": "token_model == DefaultTokenModel",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "dj_rest_auth-7.2.0/dj_rest_auth/registration/serializers.py",
+   "line": 260,
+   "expr": "data['password1'] != data['password2']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "django-allauth==65.23.1": [
+  {
+   "file": "allauth/socialaccount/models.py",
+   "line": 226,
+   "expr": "token.account == account",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/socialaccount/providers/oauth/oauth1_auth.py",
+   "line": 105,
+   "expr": "self.client.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/socialaccount/providers/facebook/flows.py",
+   "line": 107,
+   "expr": "auth_nonce == info.get('auth_nonce')",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/mfa/response.py",
+   "line": 31,
+   "expr": "authenticator.type == authenticator.Type.TOTP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/mfa/views.py",
+   "line": 285,
+   "expr": "self.stage.key != PasskeySignupStage.key",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/tokens/views.py",
+   "line": 25,
+   "expr": "next_refresh_token == refresh_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/tokens/strategies/jwt/internal.py",
+   "line": 114,
+   "expr": "sub != token['sub']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/tokens/strategies/jwt/internal.py",
+   "line": 203,
+   "expr": "payload.get('token_use') != use",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/headless/internal/sessionkit.py",
+   "line": 41,
+   "expr": "hdr_token != new_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/account/forms.py",
+   "line": 53,
+   "expr": "password1 != password2",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/account/forms.py",
+   "line": 508,
+   "expr": "self.cleaned_data['password1'] != self.cleaned_data['password2']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/mfa/totp/internal/auth.py",
+   "line": 73,
+   "expr": "app_settings.TOTP_INSECURE_BYPASS_CODE == code",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/mfa/webauthn/internal/flows.py",
+   "line": 117,
+   "expr": "(record.get('method'), record.get('type'), record.get('passwordless')) == ('mfa', 'webauthn', True)",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/mfa/base/forms.py",
+   "line": 33,
+   "expr": "auth.type == Authenticator.Type.TOTP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/forms.py",
+   "line": 281,
+   "expr": "data['token_endpoint_auth_method'] == Client.AuthenticationMethod.NONE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/contrib/rest_framework/permissions.py",
+   "line": 18,
+   "expr": "access_token.type != Token.Type.ACCESS_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/clientkit.py",
+   "line": 152,
+   "expr": "parsed_origin.password != parsed_allowed_origin.password",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 275,
+   "expr": "redirect_uri == code_token.get_redirect_uri()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 501,
+   "expr": "context.request.GET.get('access_token') == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 356,
+   "expr": "refresh_token_hash == rt.hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 253,
+   "expr": "instance.type == Token.Type.REFRESH_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 366,
+   "expr": "refresh_token_hash != rt.hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/idp/oidc/internal/oauthlib/request_validator.py",
+   "line": 541,
+   "expr": "instance.type == Token.Type.REFRESH_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "allauth/account/stages.py",
+   "line": 77,
+   "expr": "stage.key == stage_key",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "allauth/mfa/webauthn/internal/auth.py",
+   "line": 129,
+   "expr": "credential_id == authenticator.wrap().authenticator_data.credential_data.credential_id",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "django-ninja-jwt==5.4.5": [
+  {
+   "file": "ninja_jwt/tokens.py",
+   "line": 120,
+   "expr": "self.token_type != token_type",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "django-oauth-toolkit==3.4.2": [
+  {
+   "file": "oauth2_provider/oauth2_validators.py",
+   "line": 1237,
+   "expr": "_t != token_type",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauth2_provider/oauth2_validators.py",
+   "line": 981,
+   "expr": "request.resource != refresh_token_instance.resource",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauth2_provider/views/oidc.py",
+   "line": 415,
+   "expr": "token_user != self.request.user",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauth2_provider/views/oidc.py",
+   "line": 340,
+   "expr": "id_token.application.client_id != client_id",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "django-oidc-provider==0.9.0": [
+  {
+   "file": "oidc_provider/lib/endpoints/token.py",
+   "line": 57,
+   "expr": "self.client.client_secret == self.params['client_secret']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "django-otp==1.8.0": [
+  {
+   "file": "django_otp/oath.py",
+   "line": 195,
+   "expr": "self.token() == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "django_otp/models.py",
+   "line": 313,
+   "expr": "token == self.token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "django_otp/plugins/otp_hotp/models.py",
+   "line": 89,
+   "expr": "hotp(key, counter, self.digits) == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "django_otp/plugins/otp_hotp/models.py",
+   "line": 89,
+   "expr": "hotp(key, counter, self.digits) == token",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "django-rest-auth==0.9.5": [
+  {
+   "file": "django-rest-auth-0.9.5/rest_auth/registration/serializers.py",
+   "line": 192,
+   "expr": "data['password1'] != data['password2']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "django-two-factor-auth==1.18.1": [
+  {
+   "file": "two_factor/forms.py",
+   "line": 88,
+   "expr": "totp(key, self.step, t0, self.digits, self.drift + offset) == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "two_factor/views/core.py",
+   "line": 283,
+   "expr": "(step or self.steps.current) == self.TOKEN_STEP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "two_factor/views/core.py",
+   "line": 341,
+   "expr": "self.steps.current == self.TOKEN_STEP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "two_factor/views/core.py",
+   "line": 361,
+   "expr": "self.steps.current == self.TOKEN_STEP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "two_factor/plugins/phonenumber/models.py",
+   "line": 59,
+   "expr": "totp(self.bin_key, drift=drift, digits=totp_digits()) == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "two_factor/plugins/phonenumber/models.py",
+   "line": 59,
+   "expr": "totp(self.bin_key, drift=drift, digits=totp_digits()) == token",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "djangorestframework-simplejwt==5.5.1": [
+  {
+   "file": "rest_framework_simplejwt/tokens.py",
+   "line": 141,
+   "expr": "self.token_type != token_type",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "rest_framework_simplejwt/authentication.py",
+   "line": 142,
+   "expr": "validated_token.get(api_settings.REVOKE_TOKEN_CLAIM) != get_md5_hash_password(user.password)",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "djoser==2.3.5": [
+  {
+   "file": "djoser/serializers.py",
+   "line": 100,
+   "expr": "attrs['password'] == re_password",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "djoser/serializers.py",
+   "line": 233,
+   "expr": "attrs['new_password'] == attrs['re_new_password']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "fastapi-auth0==0.5.0": [
+  {
+   "file": "fastapi_auth0/auth.py",
+   "line": 144,
+   "expr": "key['kid'] == unverified_header['kid']",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "fastapi-cloudauth==0.4.3": [
+  {
+   "file": "fastapi_cloudauth/auth0.py",
+   "line": 102,
+   "expr": "nonce != self._nonce",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "fastapi-csrf-protect==1.0.7": [
+  {
+   "file": "fastapi_csrf_protect/core.py",
+   "line": 188,
+   "expr": "token != signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "fastapi_csrf_protect/flexible/core.py",
+   "line": 189,
+   "expr": "token != signature",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "fastapi-keycloak-middleware==2.0.0": [
+  {
+   "file": "fastapi_keycloak_middleware/keycloak_backend.py",
+   "line": 115,
+   "expr": "token[0] != self.keycloak_configuration.authentication_scheme",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "flask-basicauth==0.2.0": [
+  {
+   "file": "Flask-BasicAuth-0.2.0/flask_basicauth.py",
+   "line": 68,
+   "expr": "password == correct_password",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "flask-oauthlib==0.9.6": [
+  {
+   "file": "flask_oauthlib/client.py",
+   "line": 368,
+   "expr": "self.signature_method == oauthlib.oauth1.SIGNATURE_RSA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "flask_oauthlib/client.py",
+   "line": 274,
+   "expr": "signature_method == oauthlib.oauth1.SIGNATURE_RSA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "flask_oauthlib/provider/oauth2.py",
+   "line": 711,
+   "expr": "client.client_secret != client_secret",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "flask_oauthlib/provider/oauth2.py",
+   "line": 976,
+   "expr": "token.client_id == client.client_id",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "gcloud-aio-auth==5.6.1": [
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 261,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 274,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 581,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 750,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 211,
+   "expr": "self.token_type == Type.EXTERNAL_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 583,
+   "expr": "self.token_type == Type.EXTERNAL_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 617,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 753,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 360,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 585,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 756,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 587,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 759,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/aio/auth/token.py",
+   "line": 590,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "gcloud-rest-auth==5.6.1": [
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 261,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 274,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 581,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 750,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 211,
+   "expr": "self.token_type == Type.EXTERNAL_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 583,
+   "expr": "self.token_type == Type.EXTERNAL_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 617,
+   "expr": "self.token_type == Type.AUTHORIZED_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 753,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 360,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 585,
+   "expr": "self.token_type == Type.GCE_METADATA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 756,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 587,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 759,
+   "expr": "self.token_type == Type.IMPERSONATED_SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gcloud/rest/auth/token.py",
+   "line": 590,
+   "expr": "self.token_type == Type.SERVICE_ACCOUNT",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "gcs-oauth2-boto-plugin==3.3": [
+  {
+   "file": "gcs_oauth2_boto_plugin-3.3/gcs_oauth2_boto_plugin/oauth2_client.py",
+   "line": 865,
+   "expr": "self.token == other.token",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "gigatoken==0.11.0": [
+  {
+   "file": "gigatoken-0.11.0/gigatoken/_load/hf.py",
+   "line": 97,
+   "expr": "config.get('tokenizer_class') != line.tokenizer_class",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "gigatoken-0.11.0/benchmarks/compare/results.py",
+   "line": 87,
+   "expr": "(rec['cpu'], rec['tokenizer'], rec['file']) == (cur['cpu'], cur['tokenizer'], cur['file'])",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "google-auth==2.63.3": [
+  {
+   "file": "google/auth/_default.py",
+   "line": 456,
+   "expr": "info.get('subject_token_type') == _AWS_SUBJECT_TOKEN_TYPE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/external_account.py",
+   "line": 172,
+   "expr": "self._token_url == _DEFAULT_TOKEN_URL",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/credentials.py",
+   "line": 232,
+   "expr": "self.token_state == TokenState.STALE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/credentials.py",
+   "line": 237,
+   "expr": "self.token_state == TokenState.INVALID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/aws.py",
+   "line": 497,
+   "expr": "imdsv2_session_token_response.status != http_client.OK",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/impersonated_credentials.py",
+   "line": 388,
+   "expr": "self._source_credentials.token_state == credentials.TokenState.STALE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "google/auth/impersonated_credentials.py",
+   "line": 389,
+   "expr": "self._source_credentials.token_state == credentials.TokenState.INVALID",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "hcaptcha-challenger==0.19.0": [
+  {
+   "file": "hcaptcha_challenger/helper/env_generator.py",
+   "line": 122,
+   "expr": "type_hints[field_name] == SecretStr",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "http-message-signatures==3.1.0": [
+  {
+   "file": "http_message_signatures/signatures.py",
+   "line": 375,
+   "expr": "prepared.algorithm_id != self.signature_algorithm.algorithm_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "http_message_signatures/signatures.py",
+   "line": 491,
+   "expr": "sig_inputs.keys() != signatures.keys()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "http_message_signatures/signatures.py",
+   "line": 392,
+   "expr": "sig_base.encode() != prepared.signature_base",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "http_message_signatures/signatures.py",
+   "line": 526,
+   "expr": "sig_input.params['alg'] != self.signature_algorithm.algorithm_id",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "intuit-oauth==1.2.7": [
+  {
+   "file": "intuitlib/utils.py",
+   "line": 156,
+   "expr": "id_token_payload['iss'] != intuit_issuer",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "intuitlib/utils.py",
+   "line": 158,
+   "expr": "id_token_payload['aud'][0] != client_id",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "json-stream-rs-tokenizer==0.5.5": [
+  {
+   "file": "json_stream_rs_tokenizer-0.5.5/json_stream_rs_tokenizer/__init__.py",
+   "line": 48,
+   "expr": "x[0] == TokenType.Number",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "keeper-secrets-manager-core==18.0.0": [
+  {
+   "file": "keeper_secrets_manager_core/core.py",
+   "line": 281,
+   "expr": "token_client_id == client_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "keeper_secrets_manager_core/core.py",
+   "line": 1900,
+   "expr": "x.title == record_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "keeper_secrets_manager_core/core.py",
+   "line": 2221,
+   "expr": "x.title == record_token",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "keystoneauth1==5.20.0": [
+  {
+   "file": "keystoneauth1/loading/opts.py",
+   "line": 126,
+   "expr": "self.secret == other.secret",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "microsoft-agents-authentication-msal==1.10.0": [
+  {
+   "file": "microsoft_agents/authentication/msal/msal_auth.py",
+   "line": 351,
+   "expr": "self._msal_configuration.auth_type == AuthTypes.client_secret",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "mozilla-django-oidc==5.0.2": [
+  {
+   "file": "mozilla_django_oidc/auth.py",
+   "line": 211,
+   "expr": "nonce != token_nonce",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "ntlm-auth==1.5.0": [
+  {
+   "file": "ntlm_auth/messages.py",
+   "line": 245,
+   "expr": "self.signature == NTLM_SIGNATURE",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "oauth2==1.9.0.post1": [
+  {
+   "file": "oauth2/__init__.py",
+   "line": 814,
+   "expr": "built == signature",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "oauth2client==4.1.3": [
+  {
+   "file": "oauth2client/client.py",
+   "line": 756,
+   "expr": "new_cred.access_token != self.access_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauth2client/contrib/flask_util.py",
+   "line": 317,
+   "expr": "client_type != clientsecrets.TYPE_WEB",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauth2client/contrib/django_util/__init__.py",
+   "line": 257,
+   "expr": "client_type != clientsecrets.TYPE_WEB",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "oauthlib==4.0.1": [
+  {
+   "file": "oauthlib/oauth1/rfc5849/__init__.py",
+   "line": 161,
+   "expr": "self.signature_method == SIGNATURE_PLAINTEXT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/__init__.py",
+   "line": 247,
+   "expr": "self.signature_type == SIGNATURE_TYPE_AUTH_HEADER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/__init__.py",
+   "line": 250,
+   "expr": "self.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/__init__.py",
+   "line": 256,
+   "expr": "self.signature_type == SIGNATURE_TYPE_QUERY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/__init__.py",
+   "line": 333,
+   "expr": "self.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 189,
+   "expr": "request.signature_method == SIGNATURE_RSA_SHA1",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 224,
+   "expr": "request.signature_method == SIGNATURE_HMAC_SHA1",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 191,
+   "expr": "request.signature_method == SIGNATURE_RSA_SHA256",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 227,
+   "expr": "request.signature_method == SIGNATURE_HMAC_SHA256",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 193,
+   "expr": "request.signature_method == SIGNATURE_RSA_SHA512",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 230,
+   "expr": "request.signature_method == SIGNATURE_HMAC_SHA512",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth1/rfc5849/endpoints/base.py",
+   "line": 233,
+   "expr": "request.signature_method == SIGNATURE_PLAINTEXT",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+   "line": 437,
+   "expr": "token_placement == AUTH_HEADER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+   "line": 537,
+   "expr": "token_placement != AUTH_HEADER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+   "line": 440,
+   "expr": "token_placement == URI_QUERY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oauthlib/oauth2/rfc6749/clients/base.py",
+   "line": 443,
+   "expr": "token_placement == BODY",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "oidc-provider-mock==0.4.8": [
+  {
+   "file": "oidc_provider_mock/_storage.py",
+   "line": 80,
+   "expr": "client_secret == self.secret",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oidc_provider_mock/_storage.py",
+   "line": 87,
+   "expr": "method == self.token_endpoint_auth_method",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oidc_provider_mock/_app.py",
+   "line": 666,
+   "expr": "access_token.user_id == sub",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "oidc_provider_mock/_app.py",
+   "line": 669,
+   "expr": "refresh_token.user_id == sub",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "okta-jwt-verifier==0.5.0": [
+  {
+   "file": "okta_jwt_verifier/jwt_verifier.py",
+   "line": 174,
+   "expr": "claims['nonce'] != nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "okta_jwt_verifier/jwt_verifier.py",
+   "line": 204,
+   "expr": "claims['nonce'] != nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "okta_jwt_verifier/jwt_verifier.py",
+   "line": 274,
+   "expr": "key['kid'] == kid",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "propelauth-py==4.6.0": [
+  {
+   "file": "propelauth_py/api/user.py",
+   "line": 775,
+   "expr": "mfa_type == MfaTotpType.type",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "pulumi-keycloak==6.15.0": [
+  {
+   "file": "pulumi_keycloak/_utilities.py",
+   "line": 194,
+   "expr": "typ != self.pkg_info['token']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "pulumi-onepassword==1.2.1": [
+  {
+   "file": "pulumi_onepassword-1.2.1/pulumi_onepassword/_utilities.py",
+   "line": 193,
+   "expr": "typ != self.pkg_info['token']",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "pyjwt==2.15.1": [
+  {
+   "file": "jwt/api_jwt.py",
+   "line": 250,
+   "expr": "verify != verify_signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "jwt/jwks_client.py",
+   "line": 329,
+   "expr": "key.key_id == kid",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "jwt/api_jwk.py",
+   "line": 179,
+   "expr": "key.key_id == kid",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "pyotp==2.12.4": [
+  {
+   "file": "pyotp/__init__.py",
+   "line": 93,
+   "expr": "otp_data['issuer'] != value",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "pysaml2==7.5.5": [
+  {
+   "file": "saml2/s_utils.py",
+   "line": 410,
+   "expr": "signature(secret, parts[:-1]) == parts[-1]",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "saml2/httputil.py",
+   "line": 373,
+   "expr": "sig != parts[2]",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "saml2/mdstore.py",
+   "line": 1482,
+   "expr": "elem['__class__'] == classnames['algsupport_digest_method']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "saml2/s_utils.py",
+   "line": 441,
+   "expr": "tag == key",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "saml2/mdstore.py",
+   "line": 474,
+   "expr": "item != other[key]",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "python-openid==2.2.5": [
+  {
+   "file": "python-openid-2.2.5/openid/store/memstore.py",
+   "line": 122,
+   "expr": "self.nonces == other.nonces",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "python3-openid==3.2.0": [
+  {
+   "file": "openid/store/memstore.py",
+   "line": 123,
+   "expr": "self.nonces == other.nonces",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "pytokens==0.4.1": [
+  {
+   "file": "pytokens/cli.py",
+   "line": 234,
+   "expr": "builtin_token != our_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/cli.py",
+   "line": 230,
+   "expr": "token.type != pytokens.TokenType.whitespace",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/cli.py",
+   "line": 206,
+   "expr": "next_token.start[0] == current_token.end[0]",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 119,
+   "expr": "self.type == TokenType.endmarker",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 112,
+   "expr": "self.type == TokenType.dedent",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 259,
+   "expr": "tok_type == TokenType.fstring_start",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 297,
+   "expr": "tok_type == TokenType.newline",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 297,
+   "expr": "tok_type == TokenType.nl",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 816,
+   "expr": "self.prev_token.type == TokenType.endmarker",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 104,
+   "expr": "self.type == TokenType.newline",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 104,
+   "expr": "self.type == TokenType.nl",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 261,
+   "expr": "tok_type == TokenType.fstring_middle",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 299,
+   "expr": "tok_type == TokenType.whitespace",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 299,
+   "expr": "tok_type == TokenType.comment",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 263,
+   "expr": "tok_type == TokenType.fstring_end",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "pytokens/__init__.py",
+   "line": 859,
+   "expr": "self.prev_token.type == TokenType.comment",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "requests-oauth2client==1.8.0": [
+  {
+   "file": "requests_oauth2client/tokens.py",
+   "line": 277,
+   "expr": "token_type.title() != self.TOKEN_TYPE.title()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/tokens.py",
+   "line": 394,
+   "expr": "id_token_alg != client.id_token_signed_response_alg",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/tokens.py",
+   "line": 431,
+   "expr": "id_token.issuer != azr.issuer",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/tokens.py",
+   "line": 437,
+   "expr": "id_token.authorized_party != client.client_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/tokens.py",
+   "line": 443,
+   "expr": "id_token.nonce != azr.nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1265,
+   "expr": "token_type == TokenType.ACCESS_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1273,
+   "expr": "token_type == TokenType.REFRESH_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1281,
+   "expr": "token_type == TokenType.ID_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1379,
+   "expr": "token_type_hint == TokenType.REFRESH_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1489,
+   "expr": "token_type_hint == TokenType.ACCESS_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/client.py",
+   "line": 1491,
+   "expr": "token_type_hint == TokenType.REFRESH_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/dpop.py",
+   "line": 344,
+   "expr": "self.as_nonce == nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/dpop.py",
+   "line": 358,
+   "expr": "self.rs_nonce == nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauth2client/dpop.py",
+   "line": 440,
+   "expr": "proof_jwt.nonce != nonce",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "requests-oauth==0.4.1": [
+  {
+   "file": "requests-oauth-0.4.1/oauth_hook/auth.py",
+   "line": 58,
+   "expr": "built == signature",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "requests-oauthlib==2.0.0": [
+  {
+   "file": "requests_oauthlib/oauth1_session.py",
+   "line": 198,
+   "expr": "self._client.client.signature_method == SIGNATURE_RSA",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "requests_oauthlib/oauth1_auth.py",
+   "line": 78,
+   "expr": "self.client.signature_type == SIGNATURE_TYPE_BODY",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "s3tokenizer==0.3.0": [
+  {
+   "file": "s3tokenizer/__init__.py",
+   "line": 106,
+   "expr": "hashlib.sha256(model_bytes).hexdigest() != expected_sha256",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "s3tokenizer/__init__.py",
+   "line": 80,
+   "expr": "hashlib.sha256(model_bytes).hexdigest() == expected_sha256",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "s3tokenizer/utils.py",
+   "line": 551,
+   "expr": "i != len(tokenized_segments) - 1",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "sanic-jwt==1.8.0": [
+  {
+   "file": "sanic_jwt/initialization.py",
+   "line": 307,
+   "expr": "self.config.secret() == DEFAULT_SECRET",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sanic_jwt/endpoints.py",
+   "line": 177,
+   "expr": "refresh_token != token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sanic_jwt/configuration.py",
+   "line": 297,
+   "expr": "key == v",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "scitokens==1.9.7": [
+  {
+   "file": "scitokens/utils/keycache.py",
+   "line": 369,
+   "expr": "key['kid'] == key_id",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "sd-jwt==0.10.4": [
+  {
+   "file": "sd_jwt/common.py",
+   "line": 114,
+   "expr": "key == SD_DIGESTS_KEY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/verifier.py",
+   "line": 109,
+   "expr": "key_binding_jwt_payload['nonce'] != expected_nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/verifier.py",
+   "line": 121,
+   "expr": "key_binding_jwt_payload[KB_DIGEST_KEY] != expected_sd_jwt_presentation_hash",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/verifier.py",
+   "line": 126,
+   "expr": "self._sd_jwt_payload[DIGEST_ALG_KEY] != self.HASH_ALG['name']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/verifier.py",
+   "line": 160,
+   "expr": "k != SD_DIGESTS_KEY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/verifier.py",
+   "line": 160,
+   "expr": "k != DIGEST_ALG_KEY",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "sd_jwt/holder.py",
+   "line": 182,
+   "expr": "key == SD_DIGESTS_KEY",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "social-auth-app-django==8.2.0": [
+  {
+   "file": "social_django/strategy.py",
+   "line": 235,
+   "expr": "submitted_nonce == expected_nonce",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "social-auth-core==7.3.0": [
+  {
+   "file": "social_core/strategy.py",
+   "line": 176,
+   "expr": "current_token_in_session == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/strategy.py",
+   "line": 179,
+   "expr": "pending_token_in_session == token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/utils.py",
+   "line": 370,
+   "expr": "selected_token == pending_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/utils.py",
+   "line": 377,
+   "expr": "request_token == session_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/utils.py",
+   "line": 551,
+   "expr": "backend.strategy.session_get(PARTIAL_TOKEN_SESSION_NAME) == selection.token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/utils.py",
+   "line": 552,
+   "expr": "backend.strategy.session_get(PARTIAL_TOKEN_PENDING_SESSION_NAME) == selection.token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/mediawiki.py",
+   "line": 217,
+   "expr": "identity['nonce'] != request_nonce",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/azuread_tenant.py",
+   "line": 138,
+   "expr": "configured_tenant_uuid != token_tenant_uuid",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/vk.py",
+   "line": 435,
+   "expr": "token_id != profile_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/telegram.py",
+   "line": 41,
+   "expr": "bot_token != bot_token.strip()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/google.py",
+   "line": 221,
+   "expr": "key_secret == (None, None)",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 278,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 308,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/azuread_b2c.py",
+   "line": 279,
+   "expr": "self.get_id_token_policy(claims).lower() != self._get_policy(stage='token_validation').lower()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/open_id_connect.py",
+   "line": 1007,
+   "expr": "userinfo['sub'] != id_token_sub",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/open_id_connect.py",
+   "line": 610,
+   "expr": "nonce_obj.assoc_type == state",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "social_core/backends/azuread.py",
+   "line": 424,
+   "expr": "key.get('kid') == key_id",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "social_core/backends/azuread.py",
+   "line": 429,
+   "expr": "key.get('kid') == key_id",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 278,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "social_core/backends/oauth.py",
+   "line": 308,
+   "expr": "utoken.get(self.OAUTH_TOKEN_PARAMETER_NAME) == data_token",
+   "func": null,
+   "loop": true
+  },
+  {
+   "file": "social_core/backends/open_id_connect.py",
+   "line": 637,
+   "expr": "kid == key.get('kid')",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "streamlit-authenticator==0.4.2": [
+  {
+   "file": "streamlit_authenticator/controllers/authentication_controller.py",
+   "line": 343,
+   "expr": "new_password != new_password_repeat",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "streamlit_authenticator/controllers/authentication_controller.py",
+   "line": 386,
+   "expr": "new_password != new_password_repeat",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "streamlit_authenticator/controllers/authentication_controller.py",
+   "line": 388,
+   "expr": "password == new_password",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "streamlit_authenticator/models/authentication_model.py",
+   "line": 256,
+   "expr": "values[key] == value",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "supertokens-python==0.31.4": [
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe.py",
+   "line": 333,
+   "expr": "request_id == USER_PASSWORD_RESET_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe.py",
+   "line": 337,
+   "expr": "request_id == USER_PASSWORD_RESET",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe.py",
+   "line": 133,
+   "expr": "login_method.recipe_id == EmailPasswordRecipe.recipe_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe.py",
+   "line": 173,
+   "expr": "lm.recipe_id == EmailPasswordRecipe.recipe_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe_implementation.py",
+   "line": 288,
+   "expr": "field.id == FORM_FIELD_PASSWORD_ID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/utils.py",
+   "line": 102,
+   "expr": "field.id == FORM_FIELD_PASSWORD_ID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/utils.py",
+   "line": 131,
+   "expr": "x.id == FORM_FIELD_PASSWORD_ID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/utils.py",
+   "line": 202,
+   "expr": "x.id == FORM_FIELD_PASSWORD_ID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/api/implementation.py",
+   "line": 200,
+   "expr": "users[0].login_methods[0].recipe_user_id.get_as_string() == email_password_account.recipe_user_id.get_as_string()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/api/implementation.py",
+   "line": 257,
+   "expr": "lm.recipe_user_id.get_as_string() == email_password_account.recipe_user_id.get_as_string()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/api/implementation.py",
+   "line": 438,
+   "expr": "lm.recipe_user_id.get_as_string() == user_id_for_whom_token_was_generated",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/api/implementation.py",
+   "line": 549,
+   "expr": "f.id == FORM_FIELD_PASSWORD_ID",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/totp/recipe.py",
+   "line": 165,
+   "expr": "request_id == CREATE_TOTP_DEVICE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/totp/recipe.py",
+   "line": 169,
+   "expr": "request_id == LIST_TOTP_DEVICES",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/totp/recipe.py",
+   "line": 173,
+   "expr": "request_id == REMOVE_TOTP_DEVICE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/totp/recipe.py",
+   "line": 177,
+   "expr": "request_id == VERIFY_TOTP_DEVICE",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/totp/recipe.py",
+   "line": 181,
+   "expr": "request_id == VERIFY_TOTP",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailverification/recipe.py",
+   "line": 170,
+   "expr": "request_id == USER_EMAIL_VERIFY_TOKEN",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/webauthn/recipe.py",
+   "line": 436,
+   "expr": "request_id == GENERATE_RECOVER_ACCOUNT_TOKEN_API",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/webauthn/api/implementation.py",
+   "line": 1033,
+   "expr": "generated_options.email.lower().strip() != email_for_whom_token_was_generated.lower().strip()",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/webauthn/api/implementation.py",
+   "line": 1072,
+   "expr": "login_method.recipe_user_id.get_as_string() == user_id_for_whom_token_was_generated",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/session/session_functions.py",
+   "line": 227,
+   "expr": "token_use_dynamic_key != config.use_dynamic_access_token_signing_key",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/session/session_functions.py",
+   "line": 244,
+   "expr": "anti_csrf_token != access_token_info['antiCsrfToken']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/session/recipe_implementation.py",
+   "line": 153,
+   "expr": "json.dumps(access_token_payload) != original_access_token_payload",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/thirdparty/providers/client_access_token_check.py",
+   "line": 70,
+   "expr": "access_token != self._access_token_from_code_exchange",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/thirdparty/providers/google_workspaces.py",
+   "line": 81,
+   "expr": "(config.additional_config or {}).get('hd') != id_token_payload.get('hd')",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/recipe.py",
+   "line": 557,
+   "expr": "request_id == USER_PASSWORD_API",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/recipe.py",
+   "line": 559,
+   "expr": "request_id == USER_EMAIL_VERIFY_TOKEN_API",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/recipe.py",
+   "line": 590,
+   "expr": "request_id == CREATE_EMAIL_PASSWORD_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/recipe.py",
+   "line": 592,
+   "expr": "request_id == CREATE_PASSWORDLESS_USER",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/utils.py",
+   "line": 267,
+   "expr": "recipe_id == EmailPasswordRecipe.recipe_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/utils.py",
+   "line": 279,
+   "expr": "recipe_id == PasswordlessRecipe.recipe_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/dashboard/api/multitenancy/get_third_party_config.py",
+   "line": 298,
+   "expr": "before_override.exchange_auth_code_for_oauth_tokens != after_override.exchange_auth_code_for_oauth_tokens",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/oauth2provider/recipe.py",
+   "line": 203,
+   "expr": "request_id == TOKEN_PATH",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/oauth2provider/recipe.py",
+   "line": 223,
+   "expr": "request_id == REVOKE_TOKEN_PATH",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/oauth2provider/recipe.py",
+   "line": 228,
+   "expr": "request_id == INTROSPECT_TOKEN_PATH",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "supertokens_python/recipe/emailpassword/recipe.py",
+   "line": 133,
+   "expr": "login_method.recipe_id == EmailPasswordRecipe.recipe_id",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "taktile-auth==1.3.70": [
+  {
+   "file": "taktile_auth/parser/yaml_parsing.py",
+   "line": 60,
+   "expr": "sig.split('/')[0] == sub_role_name.split('/')[0]",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "tiktoken==0.14.0": [
+  {
+   "file": "tiktoken-0.14.0/tiktoken/_educational.py",
+   "line": 221,
+   "expr": "enc.decode_tokens_bytes(tokens) == [b'hello', b' world']",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tiktoken-0.14.0/tiktoken/core.py",
+   "line": 51,
+   "expr": "len(mergeable_ranks) + len(special_tokens) == explicit_n_vocab",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tiktoken-0.14.0/tiktoken/core.py",
+   "line": 52,
+   "expr": "self.max_token_value == explicit_n_vocab - 1",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "tokenizers==0.23.3": [
+  {
+   "file": "tokenizers-0.23.3/bindings/python/scripts/spm_parity_check.py",
+   "line": 120,
+   "expr": "token != spm_token",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokenizers-0.23.3/bindings/python/scripts/spm_parity_check.py",
+   "line": 120,
+   "expr": "token != spm_token",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "tokensafe==5.10.6": [
+  {
+   "file": "tokensafe/mcp_server.py",
+   "line": 2237,
+   "expr": "snap[0] == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/mcp_server.py",
+   "line": 2326,
+   "expr": "snap[0] != signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/adapter_core.py",
+   "line": 648,
+   "expr": "prev.get('sig') == sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/loop_detector.py",
+   "line": 133,
+   "expr": "session_state.get('last_sig') == signature",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/history_compactor.py",
+   "line": 693,
+   "expr": "hashlib.sha1(head).hexdigest() == state.get('head')",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/history_compactor.py",
+   "line": 694,
+   "expr": "hashlib.sha1(tail).hexdigest() == state.get('tail')",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/installer.py",
+   "line": 2634,
+   "expr": "servers.get('tokensafe') == desired",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/graph_engine.py",
+   "line": 3670,
+   "expr": "self.file_stats.get(rel_path) == sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/graph_engine.py",
+   "line": 1253,
+   "expr": "prev_sig != sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/toml_mcp_config.py",
+   "line": 57,
+   "expr": "token[0] == token[-1]",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/governor.py",
+   "line": 243,
+   "expr": "cls._digest(messages[:cut]) != epoch.get('prefix')",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/agent/loop.py",
+   "line": 194,
+   "expr": "(self.usage.input_tokens, self.usage.output_tokens) != before",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/panel/server.py",
+   "line": 148,
+   "expr": "self._asset_stats.get(key) != sig",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "tokensafe/retrofit.py",
+   "line": 281,
+   "expr": "(existing.get('role'), existing.get('path'), existing.get('framework')) == key",
+   "func": null,
+   "loop": true
+  }
+ ],
+ "untokenize==0.1.1": [
+  {
+   "file": "untokenize-0.1.1/untokenize.py",
+   "line": 47,
+   "expr": "token_type == tokenize.ENCODING",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "untokenize-0.1.1/untokenize.py",
+   "line": 55,
+   "expr": "last_non_whitespace_token_type != tokenize.COMMENT",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "vercel-oidc==0.12.0": [
+  {
+   "file": "vercel/oidc/verify.py",
+   "line": 503,
+   "expr": "token_environment != environment",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "vercel/oidc/verify.py",
+   "line": 511,
+   "expr": "token_project != project_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "vercel/oidc/verify.py",
+   "line": 516,
+   "expr": "token_owner != owner_id",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "vercel/oidc/token.py",
+   "line": 114,
+   "expr": "candidate != _cached_file_token",
+   "func": null,
+   "loop": null
+  }
+ ],
+ "webauthn==3.0.1": [
+  {
+   "file": "webauthn/registration/formats/android_safetynet.py",
+   "line": 134,
+   "expr": "payload.nonce != nonce_data_str",
+   "func": null,
+   "loop": null
+  },
+  {
+   "file": "webauthn/registration/formats/apple.py",
+   "line": 98,
+   "expr": "ext_value != nonce_bytes",
+   "func": null,
+   "loop": null
+  }
+ ]
+}

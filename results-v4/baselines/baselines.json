@@ -2054,5 +2054,37 @@
     "py/possible-timing-attack-sensitive-info"
    ]
   }
+ },
+ "rc_ho_signxml@signxml_4.0.4": {
+  "screen": {
+   "n": 5,
+   "rules": [
+    "root.tag == ds_tag('Signature')",
+    "b64decode(digest_value.text) != self._get_digest(payload_c14n, digest_alg)",
+    "transform.get('Algorithm') == SignatureConstructionMethod.enveloped.value",
+    "expect_config.signature_methods == SignatureConfiguration().signature_methods",
+    "subject_cn_from_signing_cert != cert_subject_name"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 1,
+   "rules": [
+    "B101"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 3,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
  }
 }

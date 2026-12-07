@@ -9,8 +9,8 @@ PYSEC-2026-42,django,CVE-2025-13473,yes,user-enum,python,selected: harnessed (CV
 PYSEC-2026-1325,ecdsa,CVE-2024-23342,yes,crypto-math,python,not harnessed: no fixed version (project considers side channels out of scope),Minerva nonce leak in ECDSA signing on P-256
 PYSEC-2026-1331,ethyca-fides,CVE-2024-45052,yes,user-enum,python,not harnessed: deferred (framework stubs: FastAPI/SQLAlchemy login flow),Fides webserver login response time reveals valid usernames
 PYSEC-2026-1358,fastapi-api-key,CVE-2026-23996,yes,other,python,"not harnessed: deferred (leak is a failure-only random delay, not a comparison)",verify_key random delay applied only on failures
-PYSEC-2024-199,gradio,CVE-2024-47869,yes,string-compare,python,not harnessed: the advisory's listed last vulnerable version already contains hmac.compare_digest (advisory version-range error),analytics_dashboard hash comparison not constant time
-PYSEC-2026-1416,gradio,CVE-2024-1729,yes,string-compare,python,not harnessed: the advisory's listed last vulnerable version already contains hmac.compare_digest (advisory version-range error),app password comparison terminates early
+PYSEC-2024-199,gradio,CVE-2024-47869,yes,string-compare,python,selected: harnessed as HELD-OUT after pre-registration (corrected version pair; see heldout_build.py),analytics_dashboard hash comparison not constant time
+PYSEC-2026-1416,gradio,CVE-2024-1729,yes,string-compare,python,selected: harnessed as HELD-OUT after pre-registration (corrected version pair; see heldout_build.py),app password comparison terminates early
 PYSEC-2026-2554,kolibri,CVE-2026-48053,no,none,python,excluded: not a timing vulnerability,unauthenticated SSRF in RemoteFacilityUserViewset
 PYSEC-2026-4061,lightrag-hku,CVE-2026-85725,yes,string-compare,python,selected: harnessed (v2 seed-free study),verify_password plaintext == comparison
 PYSEC-2026-1590,lollms,CVE-2025-6386,yes,string-compare,python,not harnessed: no fixed release on PyPI (fixed by commit only),authenticate_user password == comparison
@@ -31,9 +31,9 @@ PYSEC-2026-3028,pyquorum,CVE-2026-44368,yes,crypto-math,python,not harnessed: le
 PYSEC-2017-28,python-jose,CVE-2016-7036,yes,string-compare,python,selected: harnessed (v2 seed-free study),HMAC comparison not constant time
 PYSEC-2026-3052,richie,CVE-2026-26717,yes,string-compare,python,selected: harnessed (v2 seed-free study),sync_course_run_from_request HMAC signature == check
 PYSEC-2020-100,rsa,CVE-2020-25658,yes,crypto-math,python,selected: harnessed (CVE study + v2 seed-free study),Bleichenbacher timing in RSA decryption API
-PYSEC-2026-1922,signxml,CVE-2025-48995,yes,string-compare,python,not harnessed: deferred (HMAC compare inside cryptography-backed verifier),XMLVerifier HMAC compared with user-supplied hash
+PYSEC-2026-1922,signxml,CVE-2025-48995,yes,string-compare,python,selected: harnessed as HELD-OUT after pre-registration (library harness),XMLVerifier HMAC compared with user-supplied hash
 PYSEC-2014-116,swift,CVE-2014-0006,yes,string-compare,python,not harnessed: affected versions not on PyPI,TempURL middleware signature timing side channel
-PYSEC-2026-2008,vantage6-server,CVE-2024-21671,yes,user-enum,python,not harnessed: deferred (framework stubs),login response time reveals usernames
+PYSEC-2026-2008,vantage6-server,CVE-2024-21671,yes,user-enum,python,selected: harnessed as HELD-OUT after pre-registration,login response time reveals usernames
 PYSEC-2026-2005,vantage6,CVE-2024-24770,yes,user-enum,python,not harnessed: deferred (framework stubs),/recover/lost and /2fa/lost reveal usernames by timing
 PYSEC-2026-2026,vllm,CVE-2025-59425,yes,string-compare,python,selected: harnessed (v2 seed-free study),bearer API key validation string comparison
 PYSEC-2020-153,wagtail,CVE-2020-11037,yes,string-compare,python,selected: harnessed (v2 seed-free study),Privacy shared-password character-by-character comparison
