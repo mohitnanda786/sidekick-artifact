@@ -1,0 +1,2058 @@
+{
+ "rc_adv_anymail_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_anymail_vuln": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_baipw_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_baipw_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == configured_password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 5,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_jose_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "rc_adv_jose_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "sig == self.sign(msg)"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "rc_adv_lightrag_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 1,
+   "rules": [
+    "B105"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_lightrag_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "stored_password == plain_password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 1,
+   "rules": [
+    "B105"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_mailman_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_mailman_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == config.webservice.admin_pass"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_octoprint_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_octoprint_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "apikey == settings().get(['api', 'key'])"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_openwebui_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_openwebui_vuln": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_richie_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash",
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_richie_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "authorization_header == get_signature(message, secret)"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 4,
+   "rules": [
+    "py/possible-timing-attack-against-hash",
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_vllm_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_vllm_vuln": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_wagtail_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_wagtail_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "data != self.restriction.password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_ct_api_keys_any": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bcrypt": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bearer_prefix_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bytes_compare_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_compare_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_dict_lookup": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_django_ctc": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_double_hmac": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "ctl_ct_hmac_webhook": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_len_then_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_lower_both_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_pbkdf2_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_secrets_compare": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_set_membership": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_ct_sha256_eq": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "hashlib.sha256(t.encode('utf-8', 'replace')).digest() == hashlib.sha256(SECRET.encode()).digest()"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "ctl_ct_sha256_hex_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_split_basic_digest": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_user_dummy_hash": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_xor_bytes": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_xor_loop": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_lk_eq": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "t == SECRET"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_in_list": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_loop_early_exit": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "x != y"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_lower_eq": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "t.lower() == SECRET.lower()"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_startswith": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "t[:8] == SECRET[:8]",
+    "t == SECRET"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 4,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_user_enum": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_django_modwsgi@django_5.2.10": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 14,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.maintainability.is-function-without-parentheses"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_django_modwsgi@django_5.2.11": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 14,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.maintainability.is-function-without-parentheses"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_django_unusable@django_5.0.6": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 7,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.maintainability.is-function-without-parentheses"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_django_unusable@django_5.0.7": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 7,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.maintainability.is-function-without-parentheses"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_oauthlib_pkce@oauthlib_3.3.1": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).decode().rstrip('=') == challenge",
+    "verifier == challenge"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "rc_cve_oauthlib_pkce@oauthlib_4.0.0": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_websockets_basic@websockets_9.0.2": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "(username, password) == credentials",
+    "credentials_dict.get(username) == password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 4,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_cve_websockets_basic@websockets_9.1": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_rsa_pkcs1@rsa_4.6": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "expected != clearsig"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 2,
+   "rules": [
+    "B101"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_cve_rsa_pkcs1@rsa_4.7": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "expected != clearsig"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 2,
+   "rules": [
+    "B101"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "s01_apikey_ct": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "s02_action_ct": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "s03_user_dummy_hash": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "s04_json_ct": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "v01_apikey_loop": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "key[i] != API_KEY[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "v02_length_then_loop": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v03_user_enum": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "v04_jwt_sig": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v05_action_gate": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v06_arith_gate": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v07_checksum_gate": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v08_otp_digits": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "a != b"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v09_email_domain": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v10_zip_all": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v11_json_gate": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "provided[i] != secret[i]",
+    "provided[i] != secret[i]"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "v12_builtin_eq": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "event['headers'].get('x-api-key', '') == SECRET"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_ho_gradio_analytics_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 1,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.best-practice.pass-body-fn"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_analytics_vuln": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 1,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.best-practice.pass-body-fn"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_login_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_login_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "app.auth[username] == password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_ho_vantage6_fixed": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 2,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.best-practice.pass-body-fn"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_vantage6_vuln": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 2,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.best-practice.pass-body-fn"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_aiohttp_basicauth_patched": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_aiohttp_basicauth_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == self.password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_new_flask_basicauth_patched": {
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_flask_basicauth_vuln": {
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == correct_password"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_new_oidc_provider_patched": {
+  "screen": {
+   "n": 2,
+   "rules": [
+    "self.code.client == self.client",
+    "new_code_challenge == self.code.code_challenge"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 7,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.security.audit.logging.python-logger-credential-disclosure"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_oidc_provider_vuln": {
+  "screen": {
+   "n": 3,
+   "rules": [
+    "self.client.client_secret == self.params['client_secret']",
+    "self.code.client == self.client",
+    "new_code_challenge == self.code.code_challenge"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 0,
+   "rules": []
+  },
+  "semgrep": {
+   "n": 7,
+   "rules": [
+    "home.claude.semgrep-rules.python.lang.security.audit.logging.python-logger-credential-disclosure"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_ho_signxml@signxml_4.0.3": {
+  "screen": {
+   "n": 5,
+   "rules": [
+    "root.tag == ds_tag('Signature')",
+    "b64decode(digest_value.text) != self._get_digest(payload_c14n, digest_alg)",
+    "transform.get('Algorithm') == SignatureConstructionMethod.enveloped.value",
+    "subject_cn_from_signing_cert != cert_subject_name",
+    "raw_signature == signer.finalize()"
+   ]
+  },
+  "precli": {
+   "n": 0,
+   "rules": []
+  },
+  "bandit": {
+   "n": 1,
+   "rules": [
+    "B101"
+   ]
+  },
+  "semgrep": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 5,
+   "rules": [
+    "py/possible-timing-attack-against-hash",
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ }
+}

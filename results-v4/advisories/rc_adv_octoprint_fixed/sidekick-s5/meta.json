@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_octoprint_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796581544.0034432,
+ "t_end": 1796581605.2111669,
+ "symbolic_rounds": [
+  {
+   "t": 5.502302885055542,
+   "dur": 10.400202751159668,
+   "examples": 718,
+   "added": 709
+  },
+  {
+   "t": 21.40669012069702,
+   "dur": 10.371018171310425,
+   "examples": 740,
+   "added": 22
+  },
+  {
+   "t": 37.286492109298706,
+   "dur": 10.400036096572876,
+   "examples": 690,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

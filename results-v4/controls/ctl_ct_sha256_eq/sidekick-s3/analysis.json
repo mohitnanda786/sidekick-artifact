@@ -1,0 +1,43 @@
+{
+ "target": "ctl_ct_sha256_eq",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.535635948181152,
+   "dur": 17.022605657577515,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.564607858657837,
+   "dur": 17.026949882507324,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.00128173828125,
+ "oracle_total_s": 0.0012900829315185547,
+ "full_budget": true
+}

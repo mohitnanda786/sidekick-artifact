@@ -1,0 +1,33 @@
+{
+ "target": "rc_ho_signxml",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796621943.2157145,
+ "t_end": 1796622004.8226347,
+ "symbolic_rounds": [
+  {
+   "t": 5.5053393840789795,
+   "dur": 10.521020889282227,
+   "examples": 176,
+   "added": 155
+  },
+  {
+   "t": 21.533034086227417,
+   "dur": 10.452438116073608,
+   "examples": 176,
+   "added": 0
+  },
+  {
+   "t": 36.99234318733215,
+   "dur": 10.605037212371826,
+   "examples": 179,
+   "added": 3
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

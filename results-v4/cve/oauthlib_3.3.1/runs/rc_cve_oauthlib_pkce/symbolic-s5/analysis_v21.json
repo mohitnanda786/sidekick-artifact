@@ -1,0 +1,108 @@
+{
+ "target": "rc_cve_oauthlib_pkce",
+ "mode": "symbolic",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.27353382110595703,
+   2
+  ],
+  [
+   0.2787325382232666,
+   2
+  ]
+ ],
+ "n_candidates": 18,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709~i2s0",
+   "args": [
+    "dBjftJeZ4CVPmB92K27uhbUJU1p1rwW1gFWFOEjXa"
+   ],
+   "alt_env": {
+    "RC_PKCE_CHALLENGE": "oKrmlCxB3SBSkP18Z40mdyDMA5s2wdE7wEFHLYmKt"
+   },
+   "alt_kind": "random",
+   "cost": 43,
+   "cost_alt": 3,
+   "output": "{\"status\": 401}",
+   "source": "input-to-state",
+   "line_cost": 2,
+   "line_cost_alt": 2,
+   "cmp_cost": 41,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.7730316997853388,
+      0.5376022909033071,
+      0.3971787298046656,
+      0.5934653862899756
+     ],
+     "delta_ns": [
+      0.47952345495158966,
+      1.378712885000425,
+      1.4342538845270667,
+      -1.0594765830462904
+     ],
+     "call_ns": 253.074
+    },
+    {
+     "n": 20000,
+     "p": [
+      0.00410088471861103,
+      1.1200896204667957e-06,
+      0.0011608920532434235,
+      0.036724103513290196
+     ],
+     "delta_ns": [
+      -1.561526938482018,
+      2.7288877624939687,
+      -1.758489420426912,
+      -1.2292507177669734
+     ],
+     "call_ns": 260.58575
+    }
+   ],
+   "p": [
+    0.00410088471861103,
+    1.1200896204667957e-06,
+    0.0011608920532434235,
+    0.036724103513290196
+   ],
+   "delta_ns": [
+    -1.561526938482018,
+    2.7288877624939687,
+    -1.758489420426912,
+    -1.2292507177669734
+   ],
+   "n_used": 20000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.1684067249298096,
+ "oracle_total_s": 1.6097526550292969,
+ "full_budget": null,
+ "oracle": "v2"
+}

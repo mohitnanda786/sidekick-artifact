@@ -1,0 +1,38 @@
+{
+ "target": "rc_adv_openwebui_vuln",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 11,
+ "curve": [
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.008451223373413086,
+ "oracle_total_s": 0.008458375930786133,
+ "full_budget": true
+}

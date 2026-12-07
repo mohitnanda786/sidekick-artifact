@@ -1,0 +1,27 @@
+{
+ "target": "ctl_ct_double_hmac",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796608924.561656,
+ "t_end": 1796608986.1707146,
+ "symbolic_rounds": [
+  {
+   "t": 5.513659954071045,
+   "dur": 17.03183913230896,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.550805807113647,
+   "dur": 17.026739835739136,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

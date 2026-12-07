@@ -1,0 +1,31 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "symbolic",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 32,
+ "curve": [
+  [
+   0.0,
+   32
+  ],
+  [
+   0.0,
+   32
+  ],
+  [
+   0.0,
+   32
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.746138334274292,
+ "oracle_total_s": 1.7461481094360352,
+ "full_budget": null,
+ "oracle": "v2"
+}

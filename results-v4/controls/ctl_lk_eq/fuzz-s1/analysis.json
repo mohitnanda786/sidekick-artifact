@@ -1,0 +1,34 @@
+{
+ "target": "ctl_lk_eq",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.2582130432128906,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0011353492736816406,
+ "oracle_total_s": 0.0011396408081054688,
+ "full_budget": true
+}

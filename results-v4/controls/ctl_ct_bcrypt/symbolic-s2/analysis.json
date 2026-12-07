@@ -1,0 +1,49 @@
+{
+ "target": "ctl_ct_bcrypt",
+ "mode": "symbolic",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 3.0994415283203125e-06,
+   "dur": 17.033214807510376,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 17.033223390579224,
+   "dur": 29.04499125480652,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 46.07821798324585,
+   "dur": 16.94803810119629,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.010538101196289062,
+ "oracle_total_s": 0.010547161102294922,
+ "full_budget": null
+}

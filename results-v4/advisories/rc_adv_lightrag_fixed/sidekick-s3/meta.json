@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_lightrag_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796569275.9620352,
+ "t_end": 1796569337.096016,
+ "symbolic_rounds": [
+  {
+   "t": 5.508105278015137,
+   "dur": 10.364776611328125,
+   "examples": 266,
+   "added": 259
+  },
+  {
+   "t": 21.380510807037354,
+   "dur": 10.447334289550781,
+   "examples": 265,
+   "added": 0
+  },
+  {
+   "t": 36.83056402206421,
+   "dur": 10.293277502059937,
+   "examples": 281,
+   "added": 15
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

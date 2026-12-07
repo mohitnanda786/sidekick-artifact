@@ -1,0 +1,29 @@
+{
+ "target": "rc_ho_gradio_login_vuln",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796619912.9949892,
+ "t_end": 1796619976.0333076,
+ "symbolic_rounds": [
+  {
+   "t": 3.5762786865234375e-06,
+   "dur": 10.512686252593994,
+   "examples": 153,
+   "added": 153
+  },
+  {
+   "t": 10.512695550918579,
+   "dur": 29.04005241394043,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 39.552751541137695,
+   "dur": 23.485554933547974,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

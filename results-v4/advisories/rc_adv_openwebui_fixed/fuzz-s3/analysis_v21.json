@@ -1,0 +1,43 @@
+{
+ "target": "rc_adv_openwebui_fixed",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 22,
+ "curve": [
+  [
+   0.0,
+   22
+  ],
+  [
+   0.0,
+   22
+  ],
+  [
+   0.0,
+   22
+  ],
+  [
+   0.0,
+   22
+  ],
+  [
+   0.0,
+   22
+  ],
+  [
+   0.12354373931884766,
+   22
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9964959621429443,
+ "oracle_total_s": 0.9965059757232666,
+ "full_budget": true,
+ "oracle": "v2"
+}

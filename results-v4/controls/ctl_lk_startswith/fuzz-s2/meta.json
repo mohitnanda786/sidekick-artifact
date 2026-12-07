@@ -1,0 +1,14 @@
+{
+ "target": "ctl_lk_startswith",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796616287.8040946,
+ "t_end": 1796616349.3602452,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

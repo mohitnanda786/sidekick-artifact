@@ -1,0 +1,92 @@
+{
+ "target": "v10_zip_all",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.05010724067687988,
+   6
+  ],
+  [
+   5.735506772994995,
+   6
+  ],
+  [
+   5.742464542388916,
+   8
+  ],
+  [
+   5.742499351501465,
+   8
+  ]
+ ],
+ "n_candidates": 11,
+ "n_derived_candidates": 8,
+ "tested": [
+  {
+   "t": 0.05010724067687988,
+   "input": "35d2341f2cd7019e6db51f5e369c789ea1a8b9e8",
+   "args": [
+    ",,,,,,,,,\n"
+   ],
+   "alt_env": {
+    "V10_SIG": ",,,,,,,,,a"
+   },
+   "alt_kind": "derived",
+   "cost": 7,
+   "cost_alt": 34,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 6,
+   "line_cost_alt": 15,
+   "cmp_cost": 1,
+   "cmp_cost_alt": 19,
+   "type": "comparison",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      248.9716259939463,
+      269.12225137883604,
+      332.6239218672132,
+      246.37457490776956
+     ],
+     "call_ns": 743.879
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    248.9716259939463,
+    269.12225137883604,
+    332.6239218672132,
+    246.37457490776956
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.05010724067687988,
+ "oracle_replay_s": 0.7744193077087402,
+ "oracle_total_s": 0.9220576286315918,
+ "full_budget": true,
+ "oracle": "v2"
+}

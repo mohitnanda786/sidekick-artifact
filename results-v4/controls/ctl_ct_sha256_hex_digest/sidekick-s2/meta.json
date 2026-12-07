@@ -1,0 +1,33 @@
+{
+ "target": "ctl_ct_sha256_hex_digest",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796612517.2024646,
+ "t_end": 1796612578.760218,
+ "symbolic_rounds": [
+  {
+   "t": 5.5062360763549805,
+   "dur": 10.46739149093628,
+   "examples": 211,
+   "added": 204
+  },
+  {
+   "t": 21.480263710021973,
+   "dur": 10.441900968551636,
+   "examples": 199,
+   "added": 0
+  },
+  {
+   "t": 36.92630338668823,
+   "dur": 10.612513303756714,
+   "examples": 186,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

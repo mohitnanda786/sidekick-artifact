@@ -1,0 +1,163 @@
+{
+ "target": "ctl_lk_loop_early_exit",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 8,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0957343578338623,
+   6
+  ],
+  [
+   0.11013269424438477,
+   7
+  ],
+  [
+   1.6794979572296143,
+   7
+  ],
+  [
+   3.287916421890259,
+   7
+  ],
+  [
+   4.741450786590576,
+   7
+  ]
+ ],
+ "n_candidates": 4,
+ "tested": [
+  {
+   "t": 0.11013269424438477,
+   "input": "4aa5668255fc187eaef0c28d45aa2616676122cb",
+   "args": [
+    "sDn\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd)m"
+   ],
+   "alt": 0,
+   "cost": 7,
+   "cost_alt": 5,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    3.717255927633942e-31,
+    9.512862157353211e-58
+   ],
+   "delta_ns": [
+    -24.74631521173859,
+    -27.113103909447034
+   ],
+   "p_by_resolution": {
+    "1": 3.717255927633942e-31,
+    "1000": 0.036372007557442465,
+    "10000": 1.0,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 1.6794979572296143,
+   "input": "df4ae4420a35ff68fd1f208b3ea6851baedb8d63",
+   "args": [
+    "s3n\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd)m"
+   ],
+   "alt": 0,
+   "cost": 9,
+   "cost_alt": 5,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    2.8620910643981073e-63,
+    9.754013044433015e-98
+   ],
+   "delta_ns": [
+    -44.52785145888589,
+    -46.37299024775962
+   ],
+   "p_by_resolution": {
+    "1": 2.8620910643981073e-63,
+    "1000": 0.008917229437057306,
+    "10000": 1.0,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 3.287916421890259,
+   "input": "91350165c9a2b12972a9c0490245b4f5e00635bf",
+   "args": [
+    "s3c\ufffd)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd)m"
+   ],
+   "alt": 0,
+   "cost": 11,
+   "cost_alt": 5,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    8.040781294287629e-203,
+    2.4017093234746725e-154
+   ],
+   "delta_ns": [
+    -81.43194625991305,
+    -81.25078539601134
+   ],
+   "p_by_resolution": {
+    "1": 8.040781294287629e-203,
+    "1000": 1.3118726273364164e-08,
+    "10000": 1.0,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  },
+  {
+   "t": 4.741450786590576,
+   "input": "578fb7bb36f057cfd1259f688247490ec0969dce",
+   "args": [
+    "s3cr)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd)m"
+   ],
+   "alt": 0,
+   "cost": 13,
+   "cost_alt": 5,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    6.492756449107967e-264,
+    0.0
+   ],
+   "delta_ns": [
+    -87.8340161004466,
+    -86.8067372172739
+   ],
+   "p_by_resolution": {
+    "1": 6.492756449107967e-264,
+    "1000": 9.541827072157867e-08,
+    "10000": 1.0,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.11013269424438477,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0013539791107177734,
+ "oracle_total_s": 0.24109458923339844,
+ "full_budget": true
+}

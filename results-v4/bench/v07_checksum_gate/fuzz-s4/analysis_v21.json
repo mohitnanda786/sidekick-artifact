@@ -1,0 +1,113 @@
+{
+ "target": "v07_checksum_gate",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 10,
+ "final_arcs": 20,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.09938168525695801,
+   6
+  ],
+  [
+   0.18206334114074707,
+   9
+  ],
+  [
+   3.870396614074707,
+   12
+  ],
+  [
+   8.234840869903564,
+   16
+  ],
+  [
+   8.378955841064453,
+   19
+  ],
+  [
+   9.51234769821167,
+   20
+  ],
+  [
+   9.812641620635986,
+   20
+  ],
+  [
+   10.00705337524414,
+   20
+  ],
+  [
+   11.011826515197754,
+   20
+  ]
+ ],
+ "n_candidates": 8,
+ "n_derived_candidates": 4,
+ "tested": [
+  {
+   "t": 8.378955841064453,
+   "input": "ca57e8bc19859be274dd247babf6525778325090",
+   "args": [
+    "ffff-f3024",
+    "\ufffd\ufffd\ufffd\ufffd\ufffd\u0001"
+   ],
+   "alt_env": {
+    "V07_PIN": "\ufffd\ufffd\ufffd\ufffd\ufffda"
+   },
+   "alt_kind": "derived",
+   "cost": 23,
+   "cost_alt": 33,
+   "output": "{\"body\": \"bad pin\", \"statusCode\": 403}",
+   "source": "corpus",
+   "line_cost": 21,
+   "line_cost_alt": 31,
+   "cmp_cost": 2,
+   "cmp_cost_alt": 2,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      291.7807736266491,
+      278.632157476683,
+      295.99616237799455,
+      291.81662750642863
+     ],
+     "call_ns": 1294.1945
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    291.7807736266491,
+    278.632157476683,
+    295.99616237799455,
+    291.81662750642863
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 8.378955841064453,
+ "oracle_replay_s": 0.9966096878051758,
+ "oracle_total_s": 1.1470873355865479,
+ "full_budget": null,
+ "oracle": "v2"
+}

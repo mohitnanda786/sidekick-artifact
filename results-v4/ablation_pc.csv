@@ -1,0 +1,16 @@
+pair,full,seeds-only,-cost model,-derived secrets,-input-to-state
+anymail,True,True,False,True,True
+baipw,True,True,False,True,True
+django_modwsgi,False,False,False,False,False
+django_unusable,False,False,False,False,False
+jose,True,True,False,True,False
+lightrag,True,True,False,True,True
+mailman,True,False,False,True,True
+oauthlib,True,True,False,True,True
+octoprint,True,True,False,True,True
+openwebui,True,False,True,True,True
+richie,True,True,False,True,True
+rsa,False,False,False,False,False
+vllm,False,False,False,False,False
+wagtail,True,True,False,True,True
+websockets,True,True,False,True,True

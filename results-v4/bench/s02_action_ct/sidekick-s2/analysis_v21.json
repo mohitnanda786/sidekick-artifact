@@ -1,0 +1,27 @@
+{
+ "target": "s02_action_ct",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 2,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.06661486625671387,
+   7
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9255843162536621,
+ "oracle_total_s": 0.9255940914154053,
+ "full_budget": true,
+ "oracle": "v2"
+}

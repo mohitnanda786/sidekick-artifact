@@ -1,0 +1,47 @@
+{
+ "target": "rc_ho_vantage6_vuln",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 10,
+ "curve": [
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.510014533996582,
+   "dur": 17.019991874694824,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.539346933364868,
+   "dur": 17.022534370422363,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.006090879440307617,
+ "oracle_total_s": 0.006098031997680664,
+ "full_budget": true
+}

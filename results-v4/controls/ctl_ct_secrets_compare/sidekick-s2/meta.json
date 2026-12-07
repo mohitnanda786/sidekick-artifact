@@ -1,0 +1,33 @@
+{
+ "target": "ctl_ct_secrets_compare",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796611126.245563,
+ "t_end": 1796611187.702806,
+ "symbolic_rounds": [
+  {
+   "t": 5.506382465362549,
+   "dur": 10.460229635238647,
+   "examples": 591,
+   "added": 582
+  },
+  {
+   "t": 21.47190022468567,
+   "dur": 10.501718282699585,
+   "examples": 602,
+   "added": 11
+  },
+  {
+   "t": 37.482383728027344,
+   "dur": 10.451532125473022,
+   "examples": 605,
+   "added": 3
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

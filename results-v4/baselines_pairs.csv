@@ -1,0 +1,16 @@
+pair,screen,precli,bandit,semgrep,codeql
+anymail,-,-,-,-,-
+baipw,SEP,-,-,-,both
+django_modwsgi,-,-,-,both,-
+django_unusable,-,-,-,both,-
+jose,SEP,-,-,-,both
+lightrag,SEP,-,both,-,SEP
+mailman,SEP,-,-,-,both
+oauthlib_pkce,SEP,-,-,-,SEP
+octoprint,SEP,-,-,-,-
+openwebui,-,-,-,-,-
+richie,SEP,-,-,-,both
+rsa_pkcs1,both,-,both,-,-
+vllm,-,-,-,-,SEP
+wagtail,SEP,-,-,-,SEP
+websockets_basic,SEP,-,-,-,SEP

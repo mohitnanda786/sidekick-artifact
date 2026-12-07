@@ -50,11 +50,20 @@ def scan_dirs(work):
 
     for f in sorted(glob.glob(os.path.join(ROOT, "realtargets", "rc_adv_*.py"))):
         mk(os.path.basename(f)[:-3], [(f, os.path.basename(f))])
+    for f in sorted(glob.glob(os.path.join(ROOT, "realtargets", "rc_ho_*_*.py"))) + sorted(glob.glob(os.path.join(ROOT, "realtargets", "rc_new_*.py"))):
+        mk(os.path.basename(f)[:-3], [(f, os.path.basename(f))])
+    for ver in ("4.0.3", "4.0.4"):   # held-out library harness: scan the installed verifier
+        site = glob.glob(f"{VENVS}/signxml_{ver}/lib/python3*/site-packages")
+        if site:
+            mk(f"rc_ho_signxml@signxml_{ver}", [(os.path.join(site[0], "signxml/verifier.py"), "signxml/verifier.py")])
     for f in sorted(glob.glob(os.path.join(ROOT, "realtargets", "ctl_*.py"))):
         if not f.endswith("ctl_build.py"):
             mk(os.path.basename(f)[:-3], [(f, os.path.basename(f))])
     for f in sorted(glob.glob(os.path.join(ROOT, "bench", "[sv][0-9][0-9]_*.py"))):
-        mk(os.path.basename(f)[:-3], [(f, os.path.basename(f)), (os.path.join(ROOT, "bench", "_common.py"), "_common.py")])
+        files = [(f, os.path.basename(f))]
+        if "loop_equal" in open(f).read():   # include the shared helper only where the handler calls it
+            files.append((os.path.join(ROOT, "bench", "_common.py"), "_common.py"))
+        mk(os.path.basename(f)[:-3], files)
     for tgt, (pkg, rels) in CVE_FILES.items():
         for ver in CVE_VERSIONS[tgt]:
             site = glob.glob(f"{VENVS}/{ver}/lib/python3*/site-packages")[0]

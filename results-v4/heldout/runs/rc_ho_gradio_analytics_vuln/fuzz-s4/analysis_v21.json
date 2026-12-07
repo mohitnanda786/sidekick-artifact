@@ -1,0 +1,97 @@
+{
+ "target": "rc_ho_gradio_analytics_vuln",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   3.123525857925415,
+   14
+  ]
+ ],
+ "n_candidates": 18,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709~i2s0",
+   "args": [
+    "ak-3f9QxL7mWt2a"
+   ],
+   "alt_env": {
+    "RC_GRADIO_PASS": "Nqow-Hk68-0oNc",
+    "RC_GRADIO_AKEY": "yi-9q7TpW8fNx0I"
+   },
+   "alt_kind": "random",
+   "cost": 22,
+   "cost_alt": 8,
+   "output": "{\"status\": 403}",
+   "source": "input-to-state",
+   "line_cost": 7,
+   "line_cost_alt": 7,
+   "cmp_cost": 15,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.3903876633453085,
+      0.6957894296530804,
+      0.7095944109168812,
+      0.6901169575833004
+     ],
+     "delta_ns": [
+      -7144.58867380931,
+      2457.7841344660847,
+      2170.1339695860515,
+      -2237.8924619306927
+     ],
+     "call_ns": 378049.873
+    }
+   ],
+   "p": [
+    0.3903876633453085,
+    0.6957894296530804,
+    0.7095944109168812,
+    0.6901169575833004
+   ],
+   "delta_ns": [
+    -7144.58867380931,
+    2457.7841344660847,
+    2170.1339695860515,
+    -2237.8924619306927
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9942584037780762,
+ "oracle_total_s": 8.55903172492981,
+ "full_budget": true,
+ "oracle": "v2"
+}

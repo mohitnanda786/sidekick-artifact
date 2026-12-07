@@ -1,0 +1,33 @@
+{
+ "target": "ctl_ct_dict_lookup",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796607949.2959971,
+ "t_end": 1796608010.8461132,
+ "symbolic_rounds": [
+  {
+   "t": 5.502632141113281,
+   "dur": 0.324190616607666,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.329134225845337,
+   "dur": 0.3598811626434326,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.694917917251587,
+   "dur": 0.3232753276824951,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

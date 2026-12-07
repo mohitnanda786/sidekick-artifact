@@ -1,0 +1,104 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.811927318572998,
+   5
+  ],
+  [
+   6.365016460418701,
+   5
+  ],
+  [
+   6.371577024459839,
+   5
+  ]
+ ],
+ "n_candidates": 18,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709~i2s0",
+   "args": [
+    "ffffffff3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7a"
+   ],
+   "alt_env": {
+    "V12_SECRET": "mzczonbi0h8y2n8w0y2u2s5r5s4t5h9t9y7p8r6j1l4y6t5u8g9a4g5o4f9w7q0r"
+   },
+   "alt_kind": "random",
+   "cost": 68,
+   "cost_alt": 5,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "input-to-state",
+   "line_cost": 4,
+   "line_cost_alt": 4,
+   "cmp_cost": 64,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.4296327053968152,
+      0.24760941892807123,
+      0.1323754816702567,
+      0.4769474397900455
+     ],
+     "delta_ns": [
+      -1.6698888844566682,
+      -5.58568680636813,
+      4.463560298199354,
+      1.8807387862796077
+     ],
+     "call_ns": 605.3125
+    },
+    {
+     "n": 20000,
+     "p": [
+      0.3474846446389135,
+      0.0018843087984037174,
+      9.804235327378752e-05,
+      4.818472864918189e-14
+     ],
+     "delta_ns": [
+      1.063748237182267,
+      0.9941889847098082,
+      1.1077865622922332,
+      2.0431313457771694
+     ],
+     "call_ns": 326.9758
+    }
+   ],
+   "p": [
+    0.3474846446389135,
+    0.0018843087984037174,
+    9.804235327378752e-05,
+    4.818472864918189e-14
+   ],
+   "delta_ns": [
+    1.063748237182267,
+    0.9941889847098082,
+    1.1077865622922332,
+    2.0431313457771694
+   ],
+   "n_used": 20000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.1615204811096191,
+ "oracle_total_s": 1.6610994338989258,
+ "full_budget": true,
+ "oracle": "v2"
+}

@@ -1,0 +1,33 @@
+{
+ "target": "rc_ho_gradio_analytics_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796618651.696227,
+ "t_end": 1796618713.0805392,
+ "symbolic_rounds": [
+  {
+   "t": 5.502407789230347,
+   "dur": 10.536187887191772,
+   "examples": 83,
+   "added": 80
+  },
+  {
+   "t": 21.541142225265503,
+   "dur": 10.626677751541138,
+   "examples": 86,
+   "added": 3
+  },
+  {
+   "t": 37.670384645462036,
+   "dur": 10.704208612442017,
+   "examples": 87,
+   "added": 1
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

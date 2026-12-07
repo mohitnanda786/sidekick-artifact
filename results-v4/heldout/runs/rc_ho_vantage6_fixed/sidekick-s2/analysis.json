@@ -1,0 +1,47 @@
+{
+ "target": "rc_ho_vantage6_fixed",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 38,
+ "curve": [
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.5021398067474365,
+   "dur": 17.027470350265503,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.538989305496216,
+   "dur": 17.0306396484375,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.017535686492919922,
+ "oracle_total_s": 0.017545461654663086,
+ "full_budget": true
+}

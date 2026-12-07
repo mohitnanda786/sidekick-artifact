@@ -1,0 +1,31 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.7850892543792725,
+ "oracle_total_s": 1.7851078510284424,
+ "full_budget": true,
+ "oracle": "v2"
+}

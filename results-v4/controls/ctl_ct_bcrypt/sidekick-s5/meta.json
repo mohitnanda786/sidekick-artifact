@@ -1,0 +1,33 @@
+{
+ "target": "ctl_ct_bcrypt",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796606192.1611288,
+ "t_end": 1796606253.2716303,
+ "symbolic_rounds": [
+  {
+   "t": 5.506827354431152,
+   "dur": 10.536093950271606,
+   "examples": 385,
+   "added": 377
+  },
+  {
+   "t": 21.550232887268066,
+   "dur": 10.484338521957397,
+   "examples": 379,
+   "added": 0
+  },
+  {
+   "t": 37.03817653656006,
+   "dur": 10.552334547042847,
+   "examples": 364,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

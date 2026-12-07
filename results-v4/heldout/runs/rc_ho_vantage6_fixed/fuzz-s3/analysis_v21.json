@@ -1,0 +1,35 @@
+{
+ "target": "rc_ho_vantage6_fixed",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 38,
+ "curve": [
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ],
+  [
+   0.0,
+   38
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9909412860870361,
+ "oracle_total_s": 0.9909567832946777,
+ "full_budget": true,
+ "oracle": "v2"
+}

@@ -1,0 +1,35 @@
+{
+ "target": "rc_ho_vantage6_vuln",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 10,
+ "curve": [
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ],
+  [
+   0.0,
+   10
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.2596633434295654,
+ "oracle_total_s": 1.2596759796142578,
+ "full_budget": true,
+ "oracle": "v2"
+}

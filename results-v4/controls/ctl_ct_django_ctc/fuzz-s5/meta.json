@@ -1,0 +1,14 @@
+{
+ "target": "ctl_ct_django_ctc",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796608195.6594875,
+ "t_end": 1796608256.8512745,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

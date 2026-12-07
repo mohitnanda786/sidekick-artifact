@@ -1,0 +1,100 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "symbolic",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.4579355716705322,
+   4
+  ],
+  [
+   0.46053266525268555,
+   5
+  ]
+ ],
+ "n_candidates": 12,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709~i2s0",
+   "args": [
+    "ffffffff3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7a"
+   ],
+   "alt_env": {
+    "V12_SECRET": "tbmkyotk4q4v7c3m7h6j4m8g9x8c4g8z9q2t1o5f5w2g7q5b4l8b7c8l2h2g4u5z"
+   },
+   "alt_kind": "random",
+   "cost": 68,
+   "cost_alt": 5,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "input-to-state",
+   "line_cost": 4,
+   "line_cost_alt": 4,
+   "cmp_cost": 64,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      2.7691998046315975e-05,
+      0.029701647939186625,
+      0.675635281572024,
+      0.6885794821437278
+     ],
+     "delta_ns": [
+      -8.138818627232354,
+      3.1295839694138294,
+      0.8531869829562311,
+      -0.8860163254604458
+     ],
+     "call_ns": 537.8255
+    },
+    {
+     "n": 20000,
+     "p": [
+      8.041542490732741e-08,
+      0.3705669913038693,
+      0.00037938989301190633,
+      9.165886056555769e-10
+     ],
+     "delta_ns": [
+      -6.12360058903954,
+      -0.679667745326924,
+      1.2268060074134723,
+      2.3422110310668813
+     ],
+     "call_ns": 353.82095
+    }
+   ],
+   "p": [
+    8.041542490732741e-08,
+    0.3705669913038693,
+    0.00037938989301190633,
+    9.165886056555769e-10
+   ],
+   "delta_ns": [
+    -6.12360058903954,
+    -0.679667745326924,
+    1.2268060074134723,
+    2.3422110310668813
+   ],
+   "n_used": 20000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.7840428352355957,
+ "oracle_total_s": 1.1624369621276855,
+ "full_budget": null,
+ "oracle": "v2"
+}

@@ -1,0 +1,109 @@
+{
+ "target": "v09_email_domain",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 9,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.0956261157989502,
+   6
+  ],
+  [
+   0.09570479393005371,
+   6
+  ],
+  [
+   0.23326468467712402,
+   10
+  ],
+  [
+   0.5232915878295898,
+   13
+  ],
+  [
+   0.6543416976928711,
+   14
+  ],
+  [
+   1.2111599445343018,
+   14
+  ],
+  [
+   2.7452304363250732,
+   14
+  ],
+  [
+   5.425362586975098,
+   14
+  ]
+ ],
+ "n_candidates": 8,
+ "n_derived_candidates": 4,
+ "tested": [
+  {
+   "t": 0.5232915878295898,
+   "input": "d56000b8db2b618628c1a3dfe39a9ab82cfa284f",
+   "args": [
+    "zz@corp.example",
+    "\f\ufffd\ufffdexample"
+   ],
+   "alt_env": {
+    "V09_RESET": "\f\ufffd\ufffdexampla"
+   },
+   "alt_kind": "derived",
+   "cost": 24,
+   "cost_alt": 42,
+   "output": "{\"body\": \"invalid token\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 11,
+   "line_cost_alt": 29,
+   "cmp_cost": 13,
+   "cmp_cost_alt": 13,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      364.6815737352564,
+      415.20378241569415,
+      280.1202803812972,
+      360.90557826542033
+     ],
+     "call_ns": 914.2915
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    364.6815737352564,
+    415.20378241569415,
+    280.1202803812972,
+    360.90557826542033
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.5232915878295898,
+ "oracle_replay_s": 0.871513843536377,
+ "oracle_total_s": 1.047234296798706,
+ "full_budget": null,
+ "oracle": "v2"
+}

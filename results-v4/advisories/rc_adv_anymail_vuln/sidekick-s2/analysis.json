@@ -1,0 +1,65 @@
+{
+ "target": "rc_adv_anymail_vuln",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 12,
+ "curve": [
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   0.0,
+   11
+  ],
+  [
+   5.747906446456909,
+   11
+  ],
+  [
+   5.752443075180054,
+   12
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506514549255371,
+   "dur": 0.2459571361541748,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.25445008277893,
+   "dur": 0.23958897590637207,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.496131896972656,
+   "dur": 0.2410449981689453,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0017876625061035156,
+ "oracle_total_s": 0.0017974376678466797,
+ "full_budget": true
+}

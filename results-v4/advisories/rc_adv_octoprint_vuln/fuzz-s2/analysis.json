@@ -1,0 +1,42 @@
+{
+ "target": "rc_adv_octoprint_vuln",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 26,
+ "curve": [
+  [
+   0.0,
+   17
+  ],
+  [
+   0.0,
+   17
+  ],
+  [
+   0.0,
+   17
+  ],
+  [
+   0.0,
+   17
+  ],
+  [
+   0.0,
+   17
+  ],
+  [
+   0.1777820587158203,
+   26
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0025877952575683594,
+ "oracle_total_s": 0.0025959014892578125,
+ "full_budget": true
+}

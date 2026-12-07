@@ -1,0 +1,248 @@
+{
+ "target": "v01_apikey_loop",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 7,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.1183938980102539,
+   7
+  ],
+  [
+   0.1856372356414795,
+   7
+  ],
+  [
+   0.36050868034362793,
+   7
+  ],
+  [
+   0.769190788269043,
+   7
+  ]
+ ],
+ "n_candidates": 4,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.1183938980102539,
+   "input": "ded5ba42480fe75dcebba1ce068489ff7be2186a",
+   "args": [
+    "s\n"
+   ],
+   "alt_env": {
+    "V01_API_KEY": "qp_4Yo3Gv6Mv7Vg"
+   },
+   "alt_kind": "random",
+   "cost": 11,
+   "cost_alt": 7,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 8,
+   "line_cost_alt": 6,
+   "cmp_cost": 3,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      1.572724534914354e-250,
+      2.8607512929961887e-238,
+      2.4087372060250944e-249,
+      4.974591339815206e-267
+     ],
+     "delta_ns": [
+      -41.12287447634634,
+      -40.90856450216455,
+      -37.35042417523175,
+      -41.747521985769595
+     ],
+     "call_ns": 501.7525
+    }
+   ],
+   "p": [
+    1.572724534914354e-250,
+    2.8607512929961887e-238,
+    2.4087372060250944e-249,
+    4.974591339815206e-267
+   ],
+   "delta_ns": [
+    -41.12287447634634,
+    -40.90856450216455,
+    -37.35042417523175,
+    -41.747521985769595
+   ],
+   "n_used": 2000
+  },
+  {
+   "t": 0.1856372356414795,
+   "input": "1255288073fb544064be50933fe7040022f02c3a",
+   "args": [
+    "sk\ns\n"
+   ],
+   "alt_env": {
+    "V01_API_KEY": "qp_4Yo3Gv6Mv7Vg"
+   },
+   "alt_kind": "random",
+   "cost": 15,
+   "cost_alt": 7,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 10,
+   "line_cost_alt": 6,
+   "cmp_cost": 5,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      -71.04825737562624,
+      -68.56907825826727,
+      -77.89202284841133,
+      -71.63021329217906
+     ],
+     "call_ns": 502.7965
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -71.04825737562624,
+    -68.56907825826727,
+    -77.89202284841133,
+    -71.63021329217906
+   ],
+   "n_used": 2000
+  },
+  {
+   "t": 0.36050868034362793,
+   "input": "d5486c0a6cfdebc8f56222a52aab6688921aee40",
+   "args": [
+    "sk_!\n"
+   ],
+   "alt_env": {
+    "V01_API_KEY": "qp_4Yo3Gv6Mv7Vg"
+   },
+   "alt_kind": "random",
+   "cost": 19,
+   "cost_alt": 7,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 12,
+   "line_cost_alt": 6,
+   "cmp_cost": 7,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      -104.60564184669983,
+      -102.36499527676392,
+      -103.42011925226501,
+      -105.19847300792543
+     ],
+     "call_ns": 524.3785
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -104.60564184669983,
+    -102.36499527676392,
+    -103.42011925226501,
+    -105.19847300792543
+   ],
+   "n_used": 2000
+  },
+  {
+   "t": 0.769190788269043,
+   "input": "57616f538a68cacc89bd71160ae8aa69eb5bb827",
+   "args": [
+    "sk_77777777777777777777777777777777777777777777777o\n"
+   ],
+   "alt_env": {
+    "V01_API_KEY": "qp_4Yo3Gv6Mv7Vg"
+   },
+   "alt_kind": "random",
+   "cost": 23,
+   "cost_alt": 7,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 14,
+   "line_cost_alt": 6,
+   "cmp_cost": 9,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "delta_ns": [
+      -135.74855492606451,
+      -128.59319426696487,
+      -131.9574365169313,
+      -136.76580921995446
+     ],
+     "call_ns": 608.8525
+    }
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delta_ns": [
+    -135.74855492606451,
+    -128.59319426696487,
+    -131.9574365169313,
+    -136.76580921995446
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.1183938980102539,
+ "oracle_replay_s": 0.7072606086730957,
+ "oracle_total_s": 1.0502002239227295,
+ "full_budget": null,
+ "oracle": "v2"
+}

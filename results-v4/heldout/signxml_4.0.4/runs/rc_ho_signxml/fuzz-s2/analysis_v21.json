@@ -1,0 +1,43 @@
+{
+ "target": "rc_ho_signxml",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 108,
+ "curve": [
+  [
+   0.0,
+   73
+  ],
+  [
+   0.0,
+   108
+  ],
+  [
+   0.0,
+   108
+  ],
+  [
+   0.0,
+   108
+  ],
+  [
+   0.0,
+   108
+  ],
+  [
+   0.272383451461792,
+   108
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9156503677368164,
+ "oracle_total_s": 0.9156651496887207,
+ "full_budget": true,
+ "oracle": "v2"
+}

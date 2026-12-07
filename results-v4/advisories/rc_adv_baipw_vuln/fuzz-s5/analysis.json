@@ -1,0 +1,46 @@
+{
+ "target": "rc_adv_baipw_vuln",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 26,
+ "curve": [
+  [
+   0.0,
+   24
+  ],
+  [
+   0.0,
+   24
+  ],
+  [
+   0.0,
+   24
+  ],
+  [
+   0.0,
+   24
+  ],
+  [
+   0.0,
+   24
+  ],
+  [
+   0.09011340141296387,
+   24
+  ],
+  [
+   0.3351559638977051,
+   26
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0025184154510498047,
+ "oracle_total_s": 0.0025250911712646484,
+ "full_budget": true
+}

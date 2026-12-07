@@ -1,0 +1,29 @@
+{
+ "target": "rc_ho_gradio_analytics_fixed",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796618531.7946293,
+ "t_end": 1796618588.8243098,
+ "symbolic_rounds": [
+  {
+   "t": 3.0994415283203125e-06,
+   "dur": 10.413147926330566,
+   "examples": 86,
+   "added": 83
+  },
+  {
+   "t": 10.413156509399414,
+   "dur": 22.645804405212402,
+   "examples": 152,
+   "added": 62
+  },
+  {
+   "t": 33.05896759033203,
+   "dur": 23.970691919326782,
+   "examples": 142,
+   "added": 0
+  }
+ ]
+}

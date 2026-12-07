@@ -1,0 +1,29 @@
+{
+ "target": "rc_new_oidc_provider_patched",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796624453.0750282,
+ "t_end": 1796624516.1150632,
+ "symbolic_rounds": [
+  {
+   "t": 2.384185791015625e-06,
+   "dur": 10.549475908279419,
+   "examples": 601,
+   "added": 592
+  },
+  {
+   "t": 10.549482107162476,
+   "dur": 29.041895389556885,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 39.59138202667236,
+   "dur": 23.448639631271362,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

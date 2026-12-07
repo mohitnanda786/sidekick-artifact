@@ -1,0 +1,42 @@
+{
+ "target": "rc_ho_signxml",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 102,
+ "curve": [
+  [
+   0.0,
+   67
+  ],
+  [
+   0.0,
+   102
+  ],
+  [
+   0.0,
+   102
+  ],
+  [
+   0.0,
+   102
+  ],
+  [
+   0.0,
+   102
+  ],
+  [
+   0.5420675277709961,
+   102
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.004667997360229492,
+ "oracle_total_s": 0.004674196243286133,
+ "full_budget": true
+}

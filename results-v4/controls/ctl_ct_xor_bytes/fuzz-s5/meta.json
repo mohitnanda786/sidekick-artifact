@@ -1,0 +1,14 @@
+{
+ "target": "ctl_ct_xor_bytes",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796613672.252168,
+ "t_end": 1796613733.3613665,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

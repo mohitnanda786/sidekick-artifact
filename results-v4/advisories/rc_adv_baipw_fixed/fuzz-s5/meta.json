@@ -1,0 +1,14 @@
+{
+ "target": "rc_adv_baipw_fixed",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796567230.6271007,
+ "t_end": 1796567292.1701863,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

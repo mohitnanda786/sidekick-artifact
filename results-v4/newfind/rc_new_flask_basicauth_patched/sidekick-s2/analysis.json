@@ -1,0 +1,51 @@
+{
+ "target": "rc_new_flask_basicauth_patched",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 4,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506182909011841,
+   "dur": 17.039524793624878,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.56059503555298,
+   "dur": 17.032129526138306,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.001129150390625,
+ "oracle_total_s": 0.001134634017944336,
+ "full_budget": true
+}

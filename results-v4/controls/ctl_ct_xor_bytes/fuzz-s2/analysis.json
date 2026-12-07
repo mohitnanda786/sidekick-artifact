@@ -1,0 +1,34 @@
+{
+ "target": "ctl_ct_xor_bytes",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 9,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.0,
+   4
+  ],
+  [
+   0.16656041145324707,
+   9
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0011513233184814453,
+ "oracle_total_s": 0.0011582374572753906,
+ "full_budget": true
+}

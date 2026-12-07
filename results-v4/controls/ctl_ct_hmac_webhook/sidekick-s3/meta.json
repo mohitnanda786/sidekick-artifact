@@ -1,0 +1,33 @@
+{
+ "target": "ctl_ct_hmac_webhook",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796609352.8648562,
+ "t_end": 1796609414.2490516,
+ "symbolic_rounds": [
+  {
+   "t": 5.5064733028411865,
+   "dur": 10.430809020996094,
+   "examples": 615,
+   "added": 606
+  },
+  {
+   "t": 21.445609092712402,
+   "dur": 10.4232177734375,
+   "examples": 624,
+   "added": 9
+  },
+  {
+   "t": 37.37354493141174,
+   "dur": 10.492411136627197,
+   "examples": 617,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

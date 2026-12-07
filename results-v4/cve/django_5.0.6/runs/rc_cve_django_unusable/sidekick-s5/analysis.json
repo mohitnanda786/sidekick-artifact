@@ -1,0 +1,49 @@
+{
+ "target": "rc_cve_django_unusable",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 32,
+ "curve": [
+  [
+   0.0,
+   32
+  ],
+  [
+   0.0,
+   32
+  ],
+  [
+   0.0,
+   32
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.5054309368133545,
+   "dur": 0.43276214599609375,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 10.939989566802979,
+   "dur": 0.3161313533782959,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 16.261549711227417,
+   "dur": 0.4035317897796631,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.026305437088012695,
+ "oracle_total_s": 0.02631354331970215,
+ "full_budget": true
+}

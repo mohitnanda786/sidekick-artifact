@@ -1,0 +1,31 @@
+{
+ "target": "ctl_ct_user_dummy_hash",
+ "mode": "fuzz",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.0263700485229492,
+ "oracle_total_s": 1.0263817310333252,
+ "full_budget": true,
+ "oracle": "v2"
+}

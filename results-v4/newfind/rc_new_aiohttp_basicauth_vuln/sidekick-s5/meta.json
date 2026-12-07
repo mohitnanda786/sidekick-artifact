@@ -1,0 +1,33 @@
+{
+ "target": "rc_new_aiohttp_basicauth_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796623244.6613166,
+ "t_end": 1796623306.2510912,
+ "symbolic_rounds": [
+  {
+   "t": 5.506335020065308,
+   "dur": 0.677422046661377,
+   "examples": 3,
+   "added": 3
+  },
+  {
+   "t": 11.68755555152893,
+   "dur": 1.2781572341918945,
+   "examples": 3,
+   "added": 0
+  },
+  {
+   "t": 18.002204656600952,
+   "dur": 1.49300217628479,
+   "examples": 3,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

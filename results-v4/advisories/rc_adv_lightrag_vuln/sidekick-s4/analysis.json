@@ -1,0 +1,69 @@
+{
+ "target": "rc_adv_lightrag_vuln",
+ "mode": "sidekick",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 8,
+ "final_arcs": 3,
+ "curve": [
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.08288097381591797,
+   3
+  ],
+  [
+   5.755516767501831,
+   3
+  ],
+  [
+   5.761788368225098,
+   3
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.508452653884888,
+   "dur": 0.2539806365966797,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.267465591430664,
+   "dur": 0.23756647109985352,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.510768175125122,
+   "dur": 0.2897062301635742,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0011289119720458984,
+ "oracle_total_s": 0.0011343955993652344,
+ "full_budget": true
+}

@@ -1,0 +1,29 @@
+{
+ "target": "rc_new_flask_basicauth_patched",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796623550.5198665,
+ "t_end": 1796623607.6093721,
+ "symbolic_rounds": [
+  {
+   "t": 2.1457672119140625e-06,
+   "dur": 10.566226720809937,
+   "examples": 465,
+   "added": 456
+  },
+  {
+   "t": 10.566235303878784,
+   "dur": 22.76784634590149,
+   "examples": 839,
+   "added": 359
+  },
+  {
+   "t": 33.334086894989014,
+   "dur": 23.755379676818848,
+   "examples": 876,
+   "added": 36
+  }
+ ]
+}

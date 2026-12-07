@@ -1,0 +1,39 @@
+{
+ "target": "ctl_ct_set_membership",
+ "mode": "symbolic",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.3658566474914551,
+   2
+  ],
+  [
+   0.3680746555328369,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.827850341796875,
+ "oracle_total_s": 0.8278610706329346,
+ "full_budget": null,
+ "oracle": "v2"
+}

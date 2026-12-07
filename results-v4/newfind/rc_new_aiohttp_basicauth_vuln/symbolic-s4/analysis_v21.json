@@ -1,0 +1,105 @@
+{
+ "target": "rc_new_aiohttp_basicauth_vuln",
+ "mode": "symbolic",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 8,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.7030303478240967,
+   5
+  ],
+  [
+   0.7030797004699707,
+   5
+  ],
+  [
+   0.7030982971191406,
+   5
+  ]
+ ],
+ "n_candidates": 15,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-3a410e766f510328edbd03eb3af43dcb3a227e02~i2s1",
+   "args": [
+    "admin",
+    "Basic-Pa55-q7La"
+   ],
+   "alt_env": {
+    "RC_NEW_AIOBA_PASS": "Rxfok-Vl76-c0Hl"
+   },
+   "alt_kind": "random",
+   "cost": 26,
+   "cost_alt": 12,
+   "output": "{\"status\": 401}",
+   "source": "input-to-state",
+   "line_cost": 5,
+   "line_cost_alt": 5,
+   "cmp_cost": 21,
+   "cmp_cost_alt": 7,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.1525540032736607,
+      0.9605174885596252,
+      0.34500435344643027,
+      0.7250615930166373
+     ],
+     "delta_ns": [
+      281.8564840259569,
+      -9.027989752808935,
+      -178.6584210526271,
+      -84.03228892861807
+     ],
+     "call_ns": 63943.754
+    }
+   ],
+   "p": [
+    0.1525540032736607,
+    0.9605174885596252,
+    0.34500435344643027,
+    0.7250615930166373
+   ],
+   "delta_ns": [
+    281.8564840259569,
+    -9.027989752808935,
+    -178.6584210526271,
+    -84.03228892861807
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.081897497177124,
+ "oracle_total_s": 2.3192875385284424,
+ "full_budget": null,
+ "oracle": "v2"
+}

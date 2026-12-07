@@ -1,0 +1,96 @@
+{
+ "target": "rc_ho_signxml",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 104,
+ "curve": [
+  [
+   0.0,
+   67
+  ],
+  [
+   0.0,
+   103
+  ],
+  [
+   0.0,
+   104
+  ],
+  [
+   0.0,
+   104
+  ],
+  [
+   0.0,
+   104
+  ],
+  [
+   0.37134313583374023,
+   104
+  ]
+ ],
+ "n_candidates": 12,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-e2512172abf8cc9f67fdd49eb6cacf2df71bbad3~i2s0",
+   "args": [
+    "\u008e\u007f\u00e52\u008a?6\"\u0014e\u00aee\u0015\u00dcL\u00fc\u00a2G\u00a7\u001aG\u0018\u001do\u00e4f%\u00f8\u00de\u0010Ma"
+   ],
+   "alt_env": {
+    "RC_SIGNXML_KEY": "mvkq-D6c-uuyoydq-31"
+   },
+   "alt_kind": "random",
+   "cost": 154,
+   "cost_alt": 123,
+   "output": "{\"status\": 401}",
+   "source": "input-to-state",
+   "line_cost": 122,
+   "line_cost_alt": 122,
+   "cmp_cost": 32,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.22229275673504156,
+      0.12884405712621305,
+      0.2638877765035722,
+      0.9966931898596032
+     ],
+     "delta_ns": [
+      -1376.4435723239149,
+      1888.5538072400377,
+      -420.14555821206886,
+      -1.5547368421102874
+     ],
+     "call_ns": 124421.8205
+    }
+   ],
+   "p": [
+    0.22229275673504156,
+    0.12884405712621305,
+    0.2638877765035722,
+    0.9966931898596032
+   ],
+   "delta_ns": [
+    -1376.4435723239149,
+    1888.5538072400377,
+    -420.14555821206886,
+    -1.5547368421102874
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 1.1604528427124023,
+ "oracle_total_s": 4.083714246749878,
+ "full_budget": true,
+ "oracle": "v2"
+}

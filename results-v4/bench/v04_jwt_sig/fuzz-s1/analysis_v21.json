@@ -1,0 +1,276 @@
+{
+ "target": "v04_jwt_sig",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 8,
+ "final_arcs": 19,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.10701489448547363,
+   8
+  ],
+  [
+   0.17705607414245605,
+   15
+  ],
+  [
+   0.28826022148132324,
+   18
+  ],
+  [
+   8.963025331497192,
+   19
+  ],
+  [
+   12.830303192138672,
+   19
+  ],
+  [
+   16.213279485702515,
+   19
+  ],
+  [
+   24.808478593826294,
+   19
+  ]
+ ],
+ "n_candidates": 4,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 8.963025331497192,
+   "input": "c19b5b73d3b51df934cf4b2f1a42a475fa8aacfd",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\n.8\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+   ],
+   "alt_env": {
+    "V04_KEY": "kou-grhtjjh-vgs"
+   },
+   "alt_kind": "random",
+   "cost": 40,
+   "cost_alt": 38,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 19,
+   "line_cost_alt": 17,
+   "cmp_cost": 21,
+   "cmp_cost_alt": 21,
+   "type": "path",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      1.0871777230782194e-06,
+      3.3413297561383583e-13,
+      0.0769092768421601,
+      3.3043982762469015e-05
+     ],
+     "delta_ns": [
+      -24.28597056277067,
+      -42.61368421052657,
+      -29.617804029186573,
+      -42.08793534507822
+     ],
+     "call_ns": 8219.4865
+    },
+    {
+     "n": 20000,
+     "p": [
+      0.004041176704286818,
+      1.1811444924246633e-08,
+      2.79303530830001e-214,
+      1.795068627153248e-113
+     ],
+     "delta_ns": [
+      -12.687726141035455,
+      -18.1686267428031,
+      -54.94860037701574,
+      -35.76647492922075
+     ],
+     "call_ns": 2424.9219
+    }
+   ],
+   "p": [
+    0.004041176704286818,
+    1.1811444924246633e-08,
+    2.79303530830001e-214,
+    1.795068627153248e-113
+   ],
+   "delta_ns": [
+    -12.687726141035455,
+    -18.1686267428031,
+    -54.94860037701574,
+    -35.76647492922075
+   ],
+   "n_used": 20000
+  },
+  {
+   "t": 12.830303192138672,
+   "input": "046d0bb38f1a23274f290eb2a3fe7ac6ced3b4d9",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\n.80\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+   ],
+   "alt_env": {
+    "V04_KEY": "kou-grhtjjh-vgs"
+   },
+   "alt_kind": "random",
+   "cost": 42,
+   "cost_alt": 38,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 21,
+   "line_cost_alt": 17,
+   "cmp_cost": 21,
+   "cmp_cost_alt": 21,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      1.9484000667463057e-40,
+      9.549725671200552e-23,
+      6.610851217120088e-20,
+      4.132639186563669e-21
+     ],
+     "delta_ns": [
+      -70.61665396071203,
+      -42.92413978239938,
+      -49.47324974293542,
+      -46.127703613090944
+     ],
+     "call_ns": 2422.0785
+    }
+   ],
+   "p": [
+    1.9484000667463057e-40,
+    9.549725671200552e-23,
+    6.610851217120088e-20,
+    4.132639186563669e-21
+   ],
+   "delta_ns": [
+    -70.61665396071203,
+    -42.92413978239938,
+    -49.47324974293542,
+    -46.127703613090944
+   ],
+   "n_used": 2000
+  },
+  {
+   "t": 16.213279485702515,
+   "input": "c5ae6be47a3a21fa6dc6cc8722d1551be769c07b",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\n.80bGciOiJIUzI\ufffd\ufffd\ufffd"
+   ],
+   "alt_env": {
+    "V04_KEY": "kou-grhtjjh-vgs"
+   },
+   "alt_kind": "random",
+   "cost": 44,
+   "cost_alt": 38,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 23,
+   "line_cost_alt": 17,
+   "cmp_cost": 21,
+   "cmp_cost_alt": 21,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      4.845273698334493e-41,
+      1.350927632592197e-23,
+      9.449517294564793e-25,
+      5.11487768583024e-14
+     ],
+     "delta_ns": [
+      -108.80789981949192,
+      -55.20000421075474,
+      -53.417700960484126,
+      -51.34204577689525
+     ],
+     "call_ns": 2486.722
+    }
+   ],
+   "p": [
+    4.845273698334493e-41,
+    1.350927632592197e-23,
+    9.449517294564793e-25,
+    5.11487768583024e-14
+   ],
+   "delta_ns": [
+    -108.80789981949192,
+    -55.20000421075474,
+    -53.417700960484126,
+    -51.34204577689525
+   ],
+   "n_used": 2000
+  },
+  {
+   "t": 24.808478593826294,
+   "input": "2c3d51b8fa43b6d664e84cc3a38bbbc9a3873d52",
+   "args": [
+    "eyJhbGciOiJIUzI1NiJ9.\n.80b7ciOiJIUzI\ufffd\ufffd\ufffd"
+   ],
+   "alt_env": {
+    "V04_KEY": "kou-grhtjjh-vgs"
+   },
+   "alt_kind": "random",
+   "cost": 48,
+   "cost_alt": 38,
+   "output": "{\"body\": \"bad signature\", \"statusCode\": 401}",
+   "source": "corpus",
+   "line_cost": 27,
+   "line_cost_alt": 17,
+   "cmp_cost": 21,
+   "cmp_cost_alt": 21,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      7.222393548204824e-79,
+      7.450177214893131e-09,
+      1.069651789155751e-53,
+      1.0513675130748801e-66
+     ],
+     "delta_ns": [
+      -104.933865248227,
+      -38.78827517487434,
+      -78.3555904032105,
+      -96.38847890523266
+     ],
+     "call_ns": 2534.713
+    }
+   ],
+   "p": [
+    7.222393548204824e-79,
+    7.450177214893131e-09,
+    1.069651789155751e-53,
+    1.0513675130748801e-66
+   ],
+   "delta_ns": [
+    -104.933865248227,
+    -38.78827517487434,
+    -78.3555904032105,
+    -96.38847890523266
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 12.830303192138672,
+ "oracle_replay_s": 0.7286550998687744,
+ "oracle_total_s": 1.8837721347808838,
+ "full_budget": null,
+ "oracle": "v2"
+}

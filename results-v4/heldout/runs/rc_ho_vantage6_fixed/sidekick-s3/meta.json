@@ -1,0 +1,33 @@
+{
+ "target": "rc_ho_vantage6_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796620524.397858,
+ "t_end": 1796620585.8512845,
+ "symbolic_rounds": [
+  {
+   "t": 5.5065648555755615,
+   "dur": 10.455307006835938,
+   "examples": 146,
+   "added": 121
+  },
+  {
+   "t": 21.464723587036133,
+   "dur": 10.576245307922363,
+   "examples": 160,
+   "added": 48
+  },
+  {
+   "t": 37.54372262954712,
+   "dur": 10.395906686782837,
+   "examples": 154,
+   "added": 3
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

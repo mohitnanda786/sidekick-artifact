@@ -1,0 +1,34 @@
+{
+ "target": "rc_new_oidc_provider_patched",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 21,
+ "curve": [
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.0027916431427001953,
+ "oracle_total_s": 0.0027985572814941406,
+ "full_budget": true
+}

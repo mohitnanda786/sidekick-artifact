@@ -1,0 +1,69 @@
+{
+ "target": "rc_new_aiohttp_basicauth_vuln",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 8,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   6.183658599853516,
+   5
+  ],
+  [
+   6.183708906173706,
+   5
+  ],
+  [
+   6.183727502822876,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506335020065308,
+   "dur": 0.677422046661377,
+   "examples": 3,
+   "added": 3
+  },
+  {
+   "t": 11.68755555152893,
+   "dur": 1.2781572341918945,
+   "examples": 3,
+   "added": 0
+  },
+  {
+   "t": 18.002204656600952,
+   "dur": 1.49300217628479,
+   "examples": 3,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0035715103149414062,
+ "oracle_total_s": 0.0035779476165771484,
+ "full_budget": true
+}

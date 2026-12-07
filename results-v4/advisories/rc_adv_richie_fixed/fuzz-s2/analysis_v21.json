@@ -1,0 +1,39 @@
+{
+ "target": "rc_adv_richie_fixed",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 26,
+ "curve": [
+  [
+   0.0,
+   9
+  ],
+  [
+   0.0,
+   26
+  ],
+  [
+   0.0,
+   26
+  ],
+  [
+   0.0,
+   26
+  ],
+  [
+   0.0,
+   26
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.772629976272583,
+ "oracle_total_s": 0.7726409435272217,
+ "full_budget": true,
+ "oracle": "v2"
+}

@@ -1,0 +1,29 @@
+{
+ "target": "ctl_ct_len_then_digest",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796609610.815519,
+ "t_end": 1796609673.8515916,
+ "symbolic_rounds": [
+  {
+   "t": 2.384185791015625e-06,
+   "dur": 12.799681663513184,
+   "examples": 581,
+   "added": 571
+  },
+  {
+   "t": 12.799690008163452,
+   "dur": 29.04392123222351,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 41.84361553192139,
+   "dur": 21.19243860244751,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

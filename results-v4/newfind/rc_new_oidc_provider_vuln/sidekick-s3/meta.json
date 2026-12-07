@@ -1,0 +1,33 @@
+{
+ "target": "rc_new_oidc_provider_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796624999.1675715,
+ "t_end": 1796625060.8756263,
+ "symbolic_rounds": [
+  {
+   "t": 6.01951789855957,
+   "dur": 0.7029533386230469,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 12.228339910507202,
+   "dur": 0.6970741748809814,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 17.939892292022705,
+   "dur": 0.6836910247802734,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,14 @@
+{
+ "target": "rc_new_flask_basicauth_vuln",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796623792.3927987,
+ "t_end": 1796623854.0869071,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

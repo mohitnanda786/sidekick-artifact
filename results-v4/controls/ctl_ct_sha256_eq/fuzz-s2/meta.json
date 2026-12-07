@@ -1,0 +1,14 @@
+{
+ "target": "ctl_ct_sha256_eq",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796611731.60592,
+ "t_end": 1796611792.7670133,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

@@ -1,0 +1,33 @@
+{
+ "target": "rc_new_flask_basicauth_patched",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796623661.0721593,
+ "t_end": 1796623722.533922,
+ "symbolic_rounds": [
+  {
+   "t": 5.519658327102661,
+   "dur": 17.02717876434326,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.567011833190918,
+   "dur": 11.363366842269897,
+   "examples": 481,
+   "added": 471
+  },
+  {
+   "t": 44.43830847740173,
+   "dur": 10.518150329589844,
+   "examples": 516,
+   "added": 33
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

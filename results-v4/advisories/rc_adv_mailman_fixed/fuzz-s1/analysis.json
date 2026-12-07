@@ -1,0 +1,68 @@
+{
+ "target": "rc_adv_mailman_fixed",
+ "mode": "fuzz",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 23,
+ "curve": [
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.0,
+   19
+  ],
+  [
+   0.11345887184143066,
+   23
+  ]
+ ],
+ "n_candidates": 1,
+ "tested": [
+  {
+   "t": 0.11345887184143066,
+   "input": "5a42e16d3ab3697edd7ec77af31b56fdbdf22120",
+   "args": [
+    "restadmin",
+    ""
+   ],
+   "alt": 0,
+   "cost": 22,
+   "cost_alt": 19,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "confirmed": true,
+   "p": [
+    6.977141769993342e-25,
+    1.2520454414758046e-30
+   ],
+   "delta_ns": [
+    -47.677657566160406,
+    -61.05502002725325
+   ],
+   "p_by_resolution": {
+    "1": 6.977141769993342e-25,
+    "1000": 3.889415786076439e-05,
+    "10000": 0.0138412381800341,
+    "100000": 1.0,
+    "1000000": 1.0
+   }
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.11345887184143066,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.00177764892578125,
+ "oracle_total_s": 0.07019376754760742,
+ "full_budget": true
+}

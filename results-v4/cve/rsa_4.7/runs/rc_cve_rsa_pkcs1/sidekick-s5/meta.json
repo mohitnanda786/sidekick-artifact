@@ -1,0 +1,33 @@
+{
+ "target": "rc_cve_rsa_pkcs1",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796576212.7933593,
+ "t_end": 1796576274.407471,
+ "symbolic_rounds": [
+  {
+   "t": 5.50603985786438,
+   "dur": 10.489089727401733,
+   "examples": 299,
+   "added": 299
+  },
+  {
+   "t": 21.49915099143982,
+   "dur": 10.294060230255127,
+   "examples": 308,
+   "added": 109
+  },
+  {
+   "t": 37.30069446563721,
+   "dur": 10.295839548110962,
+   "examples": 315,
+   "added": 104
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

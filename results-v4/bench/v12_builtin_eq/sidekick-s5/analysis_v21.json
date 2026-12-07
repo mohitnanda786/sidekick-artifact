@@ -1,0 +1,104 @@
+{
+ "target": "v12_builtin_eq",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   4
+  ],
+  [
+   0.36078596115112305,
+   5
+  ],
+  [
+   5.811065673828125,
+   5
+  ],
+  [
+   5.81797194480896,
+   5
+  ]
+ ],
+ "n_candidates": 18,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709~i2s0",
+   "args": [
+    "ffffffff3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7d3c1e9a7a"
+   ],
+   "alt_env": {
+    "V12_SECRET": "vltqvbmd6s6c4k4v4b6w0l2o6u2x0v1f4w3h6x1s7m2z0h1n5z9f4l2p9t2x5o9q"
+   },
+   "alt_kind": "random",
+   "cost": 68,
+   "cost_alt": 5,
+   "output": "{\"body\": \"unauthorized\", \"statusCode\": 401}",
+   "source": "input-to-state",
+   "line_cost": 4,
+   "line_cost_alt": 4,
+   "cmp_cost": 64,
+   "cmp_cost_alt": 1,
+   "type": "comparison",
+   "confirmed": false,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      0.12900741984513187,
+      0.47145328041771783,
+      0.21413737021611284,
+      0.030177486235402992
+     ],
+     "delta_ns": [
+      3.020498824952199,
+      1.3244739048858492,
+      -2.647977600696379,
+      3.724747639746397
+     ],
+     "call_ns": 362.6615
+    },
+    {
+     "n": 20000,
+     "p": [
+      9.82803710326524e-07,
+      3.411692794683788e-10,
+      7.839432899664799e-07,
+      3.6928450794560036e-14
+     ],
+     "delta_ns": [
+      3.1113139970544808,
+      3.0118206555494567,
+      -2.3758133983778293,
+      2.5549403430431425
+     ],
+     "call_ns": 343.0416
+    }
+   ],
+   "p": [
+    9.82803710326524e-07,
+    3.411692794683788e-10,
+    7.839432899664799e-07,
+    3.6928450794560036e-14
+   ],
+   "delta_ns": [
+    3.1113139970544808,
+    3.0118206555494567,
+    -2.3758133983778293,
+    2.5549403430431425
+   ],
+   "n_used": 20000
+  }
+ ],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.8053452968597412,
+ "oracle_total_s": 1.1802749633789062,
+ "full_budget": true,
+ "oracle": "v2"
+}

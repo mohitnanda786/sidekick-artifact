@@ -1,0 +1,31 @@
+{
+ "target": "ctl_lk_user_enum",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ],
+  [
+   0.0,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.858651876449585,
+ "oracle_total_s": 0.8586626052856445,
+ "full_budget": true,
+ "oracle": "v2"
+}

@@ -1,0 +1,35 @@
+{
+ "target": "ctl_ct_len_then_digest",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 4,
+ "curve": [
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.06958270072937012,
+   4
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.7904782295227051,
+ "oracle_total_s": 0.7904901504516602,
+ "full_budget": true,
+ "oracle": "v2"
+}

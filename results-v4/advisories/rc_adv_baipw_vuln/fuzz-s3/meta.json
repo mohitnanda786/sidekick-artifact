@@ -1,0 +1,14 @@
+{
+ "target": "rc_adv_baipw_vuln",
+ "mode": "fuzz",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796567597.6079352,
+ "t_end": 1796567659.1465394,
+ "symbolic_rounds": [],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

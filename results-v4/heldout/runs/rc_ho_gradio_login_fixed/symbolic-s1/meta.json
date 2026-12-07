@@ -1,0 +1,29 @@
+{
+ "target": "rc_ho_gradio_login_fixed",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796619379.5697048,
+ "t_end": 1796619442.6109827,
+ "symbolic_rounds": [
+  {
+   "t": 2.86102294921875e-06,
+   "dur": 10.56957745552063,
+   "examples": 185,
+   "added": 184
+  },
+  {
+   "t": 10.569588661193848,
+   "dur": 29.035730600357056,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 39.605324268341064,
+   "dur": 23.435938596725464,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

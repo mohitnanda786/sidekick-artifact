@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_richie_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796582387.882884,
+ "t_end": 1796582449.0336425,
+ "symbolic_rounds": [
+  {
+   "t": 5.50239372253418,
+   "dur": 10.452626705169678,
+   "examples": 210,
+   "added": 169
+  },
+  {
+   "t": 21.45816206932068,
+   "dur": 10.39485502243042,
+   "examples": 198,
+   "added": 0
+  },
+  {
+   "t": 36.85917830467224,
+   "dur": 10.280805587768555,
+   "examples": 215,
+   "added": 5
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

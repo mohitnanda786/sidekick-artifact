@@ -1,0 +1,92 @@
+{
+ "target": "rc_cve_rsa_pkcs1",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 52,
+ "curve": [
+  [
+   0.0,
+   47
+  ],
+  [
+   0.0,
+   49
+  ],
+  [
+   0.0,
+   51
+  ],
+  [
+   0.0,
+   51
+  ],
+  [
+   0.2553274631500244,
+   52
+  ]
+ ],
+ "n_candidates": 3,
+ "n_derived_candidates": 0,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "args": [
+    ""
+   ],
+   "alt_env": {
+    "RC_RSA_KEYSEED": "qojkcvh-3242"
+   },
+   "alt_kind": "random",
+   "cost": 50,
+   "cost_alt": 49,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "line_cost": 50,
+   "line_cost_alt": 49,
+   "cmp_cost": 0,
+   "cmp_cost_alt": 0,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 2000,
+     "p": [
+      1.7796610413539953e-17,
+      1.5978950296591374e-15,
+      4.608443133825366e-18,
+      7.894760134477057e-22
+     ],
+     "delta_ns": [
+      582.2415332891433,
+      497.17794871113074,
+      535.7158568585473,
+      665.7072265043389
+     ],
+     "call_ns": 27764.148
+    }
+   ],
+   "p": [
+    1.7796610413539953e-17,
+    1.5978950296591374e-15,
+    4.608443133825366e-18,
+    7.894760134477057e-22
+   ],
+   "delta_ns": [
+    582.2415332891433,
+    497.17794871113074,
+    535.7158568585473,
+    665.7072265043389
+   ],
+   "n_used": 2000
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "oracle_replay_s": 1.0636472702026367,
+ "oracle_total_s": 1.7986934185028076,
+ "full_budget": true,
+ "oracle": "v2"
+}

@@ -1,0 +1,49 @@
+{
+ "target": "ctl_ct_django_ctc",
+ "mode": "symbolic",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 3.337860107421875e-06,
+   "dur": 17.03655982017517,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 17.036567211151123,
+   "dur": 29.03842568397522,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 46.07499814033508,
+   "dur": 16.951637506484985,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0008790493011474609,
+ "oracle_total_s": 0.000885009765625,
+ "full_budget": null
+}

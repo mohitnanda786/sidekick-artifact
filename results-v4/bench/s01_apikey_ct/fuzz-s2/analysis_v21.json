@@ -1,0 +1,23 @@
+{
+ "target": "s01_apikey_ct",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 1,
+ "final_arcs": 5,
+ "curve": [
+  [
+   0.0,
+   5
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.7596395015716553,
+ "oracle_total_s": 0.7596511840820312,
+ "full_budget": null,
+ "oracle": "v2"
+}

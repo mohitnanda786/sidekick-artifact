@@ -1,0 +1,92 @@
+{
+ "target": "rc_cve_rsa_pkcs1",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 52,
+ "curve": [
+  [
+   0.0,
+   47
+  ],
+  [
+   0.0,
+   49
+  ],
+  [
+   0.0,
+   51
+  ],
+  [
+   0.0,
+   51
+  ],
+  [
+   0.24704837799072266,
+   52
+  ]
+ ],
+ "n_candidates": 2,
+ "n_derived_candidates": 2,
+ "tested": [
+  {
+   "t": 0.0,
+   "input": "seed-b480c074d6b75947c02681f31c90c668c46bf6b8",
+   "args": [
+    "aaaaaaaa"
+   ],
+   "alt_env": {
+    "RC_RSA_KEYSEED": "aaaaaaaa\u0001\u0001\u0001a"
+   },
+   "alt_kind": "derived",
+   "cost": 50,
+   "cost_alt": 49,
+   "output": "{\"status\": 401}",
+   "source": "corpus",
+   "line_cost": 50,
+   "line_cost_alt": 49,
+   "cmp_cost": 0,
+   "cmp_cost_alt": 0,
+   "type": "path",
+   "confirmed": true,
+   "attempts": [
+    {
+     "n": 400,
+     "p": [
+      1.543917638818002e-79,
+      1.525629827778316e-88,
+      3.009057339216713e-45,
+      3.664550963349605e-126
+     ],
+     "delta_ns": [
+      25909.00408917037,
+      28370.01274583221,
+      26517.733545492985,
+      26057.682474641362
+     ],
+     "call_ns": 617005.0175
+    }
+   ],
+   "p": [
+    1.543917638818002e-79,
+    1.525629827778316e-88,
+    3.009057339216713e-45,
+    3.664550963349605e-126
+   ],
+   "delta_ns": [
+    25909.00408917037,
+    28370.01274583221,
+    26517.733545492985,
+    26057.682474641362
+   ],
+   "n_used": 400
+  }
+ ],
+ "leak": true,
+ "t_detect": 0.0,
+ "oracle_replay_s": 1.0465373992919922,
+ "oracle_total_s": 4.283222913742065,
+ "full_budget": true,
+ "oracle": "v2"
+}

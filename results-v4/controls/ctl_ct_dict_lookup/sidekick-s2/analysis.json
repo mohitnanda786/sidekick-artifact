@@ -1,0 +1,57 @@
+{
+ "target": "ctl_ct_dict_lookup",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   5.821303844451904,
+   2
+  ],
+  [
+   5.823851823806763,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.502632141113281,
+   "dur": 0.324190616607666,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.329134225845337,
+   "dur": 0.3598811626434326,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.694917917251587,
+   "dur": 0.3232753276824951,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0017671585083007812,
+ "oracle_total_s": 0.0017731189727783203,
+ "full_budget": true
+}

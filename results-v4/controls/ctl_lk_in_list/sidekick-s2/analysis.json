@@ -1,0 +1,61 @@
+{
+ "target": "ctl_lk_in_list",
+ "mode": "sidekick",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   5.871614456176758,
+   2
+  ],
+  [
+   5.873008489608765,
+   2
+  ],
+  [
+   5.873044967651367,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.507394552230835,
+   "dur": 0.36567163467407227,
+   "examples": 3,
+   "added": 3
+  },
+  {
+   "t": 11.378677606582642,
+   "dur": 0.3723123073577881,
+   "examples": 3,
+   "added": 0
+  },
+  {
+   "t": 16.753145694732666,
+   "dur": 0.38483452796936035,
+   "examples": 3,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0012378692626953125,
+ "oracle_total_s": 0.00124359130859375,
+ "full_budget": true
+}

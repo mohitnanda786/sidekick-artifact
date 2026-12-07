@@ -1,0 +1,31 @@
+{
+ "target": "rc_cve_django_modwsgi",
+ "mode": "symbolic",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 2.1183390617370605,
+ "oracle_total_s": 2.11834979057312,
+ "full_budget": null,
+ "oracle": "v2"
+}

@@ -1,0 +1,29 @@
+{
+ "target": "ctl_ct_secrets_compare",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 3,
+ "seed_free": true,
+ "t0": 1796611005.5157015,
+ "t_end": 1796611068.551162,
+ "symbolic_rounds": [
+  {
+   "t": 1.9073486328125e-06,
+   "dur": 10.428969144821167,
+   "examples": 588,
+   "added": 579
+  },
+  {
+   "t": 10.428976058959961,
+   "dur": 29.05047369003296,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 39.47945547103882,
+   "dur": 23.55598759651184,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "target": "ctl_ct_user_dummy_hash",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796613315.0246549,
+ "t_end": 1796613378.0589123,
+ "symbolic_rounds": [
+  {
+   "t": 4.291534423828125e-06,
+   "dur": 10.364833116531372,
+   "examples": 114,
+   "added": 111
+  },
+  {
+   "t": 10.364842414855957,
+   "dur": 29.049774408340454,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 39.41462302207947,
+   "dur": 23.61961603164673,
+   "examples": 0,
+   "added": 0
+  }
+ ]
+}

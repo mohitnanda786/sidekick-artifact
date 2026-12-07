@@ -1,0 +1,65 @@
+{
+ "target": "rc_ho_gradio_analytics_vuln",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 14,
+ "curve": [
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   0.0,
+   7
+  ],
+  [
+   6.098425626754761,
+   7
+  ],
+  [
+   6.099538803100586,
+   14
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.505131006240845,
+   "dur": 0.5944480895996094,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.604980707168579,
+   "dur": 0.7532908916473389,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 17.360400199890137,
+   "dur": 0.7280786037445068,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.006682157516479492,
+ "oracle_total_s": 0.0066890716552734375,
+ "full_budget": true
+}

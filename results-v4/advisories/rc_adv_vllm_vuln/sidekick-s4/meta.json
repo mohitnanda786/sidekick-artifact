@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_vllm_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 4,
+ "seed_free": true,
+ "t0": 1796572464.0738068,
+ "t_end": 1796572525.454967,
+ "symbolic_rounds": [
+  {
+   "t": 5.505616188049316,
+   "dur": 0.2530851364135742,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.264442920684814,
+   "dur": 0.25475263595581055,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.524881839752197,
+   "dur": 0.32855892181396484,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

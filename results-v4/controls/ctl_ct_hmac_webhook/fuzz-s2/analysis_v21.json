@@ -1,0 +1,31 @@
+{
+ "target": "ctl_ct_hmac_webhook",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 3,
+ "curve": [
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ],
+  [
+   0.0,
+   3
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.8463513851165771,
+ "oracle_total_s": 0.846362829208374,
+ "full_budget": true,
+ "oracle": "v2"
+}

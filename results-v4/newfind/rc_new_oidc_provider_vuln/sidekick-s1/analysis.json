@@ -1,0 +1,65 @@
+{
+ "target": "rc_new_oidc_provider_vuln",
+ "mode": "sidekick",
+ "seed": 1,
+ "budget": 60,
+ "corpus_size": 7,
+ "final_arcs": 34,
+ "curve": [
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ],
+  [
+   0.0,
+   21
+  ],
+  [
+   0.1205739974975586,
+   34
+  ],
+  [
+   5.881975173950195,
+   34
+  ],
+  [
+   5.882621765136719,
+   34
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.506640911102295,
+   "dur": 0.37603020668029785,
+   "examples": 2,
+   "added": 2
+  },
+  {
+   "t": 11.385083675384521,
+   "dur": 0.3820180892944336,
+   "examples": 2,
+   "added": 0
+  },
+  {
+   "t": 16.772454500198364,
+   "dur": 0.4375014305114746,
+   "examples": 2,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.00250244140625,
+ "oracle_total_s": 0.0025072097778320312,
+ "full_budget": true
+}

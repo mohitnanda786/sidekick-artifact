@@ -1,0 +1,27 @@
+{
+ "target": "ctl_ct_pbkdf2_digest",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 2,
+ "seed_free": true,
+ "t0": 1796610694.2437942,
+ "t_end": 1796610755.82143,
+ "symbolic_rounds": [
+  {
+   "t": 5.511693000793457,
+   "dur": 17.02713108062744,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.544671535491943,
+   "dur": 17.023571968078613,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

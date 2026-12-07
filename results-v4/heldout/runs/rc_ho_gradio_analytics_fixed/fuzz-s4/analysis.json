@@ -1,0 +1,38 @@
+{
+ "target": "rc_ho_gradio_analytics_fixed",
+ "mode": "fuzz",
+ "seed": 4,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   8
+  ],
+  [
+   0.0,
+   8
+  ],
+  [
+   0.0,
+   8
+  ],
+  [
+   0.0,
+   8
+  ],
+  [
+   0.0,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [],
+ "oracle_replay_s": 0.005361080169677734,
+ "oracle_total_s": 0.005368709564208984,
+ "full_budget": true
+}

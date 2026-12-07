@@ -1,0 +1,33 @@
+{
+ "target": "rc_ho_vantage6_vuln",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796620904.0285463,
+ "t_end": 1796620965.2317104,
+ "symbolic_rounds": [
+  {
+   "t": 5.5020647048950195,
+   "dur": 10.768338918685913,
+   "examples": 386,
+   "added": 351
+  },
+  {
+   "t": 21.779679536819458,
+   "dur": 10.723851919174194,
+   "examples": 359,
+   "added": 0
+  },
+  {
+   "t": 37.51096272468567,
+   "dur": 10.674149751663208,
+   "examples": 313,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

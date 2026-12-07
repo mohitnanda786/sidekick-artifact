@@ -1,0 +1,43 @@
+{
+ "target": "ctl_ct_compare_digest",
+ "mode": "sidekick",
+ "seed": 3,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 5.530263900756836,
+   "dur": 17.027464151382446,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 27.56585144996643,
+   "dur": 17.044331073760986,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.0008473396301269531,
+ "oracle_total_s": 0.0008528232574462891,
+ "full_budget": true
+}

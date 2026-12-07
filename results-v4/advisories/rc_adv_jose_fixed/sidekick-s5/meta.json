@@ -1,0 +1,33 @@
+{
+ "target": "rc_adv_jose_fixed",
+ "mode": "sidekick",
+ "budget": 60,
+ "seed": 5,
+ "seed_free": true,
+ "t0": 1796568434.2080464,
+ "t_end": 1796568495.3639588,
+ "symbolic_rounds": [
+  {
+   "t": 5.509927272796631,
+   "dur": 10.347914457321167,
+   "examples": 235,
+   "added": 221
+  },
+  {
+   "t": 21.360488653182983,
+   "dur": 10.364306926727295,
+   "examples": 241,
+   "added": 6
+  },
+  {
+   "t": 37.227511405944824,
+   "dur": 10.415527820587158,
+   "examples": 218,
+   "added": 0
+  }
+ ],
+ "stall_s": 5.0,
+ "sym_timeout": 12.0,
+ "atheris_early_exits": [],
+ "full_budget": true
+}

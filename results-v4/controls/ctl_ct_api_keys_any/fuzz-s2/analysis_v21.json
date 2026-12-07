@@ -1,0 +1,35 @@
+{
+ "target": "ctl_ct_api_keys_any",
+ "mode": "fuzz",
+ "seed": 2,
+ "budget": 60,
+ "corpus_size": 4,
+ "final_arcs": 6,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.0,
+   6
+  ],
+  [
+   0.0,
+   6
+  ],
+  [
+   0.10556674003601074,
+   6
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.7506818771362305,
+ "oracle_total_s": 0.7506942749023438,
+ "full_budget": true,
+ "oracle": "v2"
+}

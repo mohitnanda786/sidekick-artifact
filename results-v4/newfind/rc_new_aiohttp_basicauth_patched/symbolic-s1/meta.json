@@ -1,0 +1,35 @@
+{
+ "target": "rc_new_aiohttp_basicauth_patched",
+ "mode": "symbolic",
+ "budget": 60,
+ "seed": 1,
+ "seed_free": true,
+ "t0": 1796622521.5207307,
+ "t_end": 1796622579.6352003,
+ "symbolic_rounds": [
+  {
+   "t": 4.291534423828125e-06,
+   "dur": 10.50647258758545,
+   "examples": 57,
+   "added": 54
+  },
+  {
+   "t": 10.50648307800293,
+   "dur": 22.84543776512146,
+   "examples": 127,
+   "added": 67
+  },
+  {
+   "t": 33.35192584991455,
+   "dur": 23.403989791870117,
+   "examples": 156,
+   "added": 29
+  },
+  {
+   "t": 56.75592112541199,
+   "dur": 1.358536720275879,
+   "examples": 1,
+   "added": 0
+  }
+ ]
+}

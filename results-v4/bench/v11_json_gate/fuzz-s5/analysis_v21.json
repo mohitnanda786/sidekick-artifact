@@ -1,0 +1,31 @@
+{
+ "target": "v11_json_gate",
+ "mode": "fuzz",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 3,
+ "final_arcs": 8,
+ "curve": [
+  [
+   0.0,
+   6
+  ],
+  [
+   0.08884263038635254,
+   8
+  ],
+  [
+   6.813021659851074,
+   8
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.9561288356781006,
+ "oracle_total_s": 0.9561431407928467,
+ "full_budget": null,
+ "oracle": "v2"
+}

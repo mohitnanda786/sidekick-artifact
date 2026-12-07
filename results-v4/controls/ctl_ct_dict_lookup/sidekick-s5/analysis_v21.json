@@ -1,0 +1,39 @@
+{
+ "target": "ctl_ct_dict_lookup",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 5,
+ "final_arcs": 2,
+ "curve": [
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   0.0,
+   2
+  ],
+  [
+   5.780740976333618,
+   2
+  ],
+  [
+   5.782416343688965,
+   2
+  ]
+ ],
+ "n_candidates": 0,
+ "n_derived_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "oracle_replay_s": 0.7544877529144287,
+ "oracle_total_s": 0.7544987201690674,
+ "full_budget": true,
+ "oracle": "v2"
+}

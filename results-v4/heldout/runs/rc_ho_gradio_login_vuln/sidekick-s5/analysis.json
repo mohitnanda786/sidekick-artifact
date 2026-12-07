@@ -1,0 +1,55 @@
+{
+ "target": "rc_ho_gradio_login_vuln",
+ "mode": "sidekick",
+ "seed": 5,
+ "budget": 60,
+ "corpus_size": 6,
+ "final_arcs": 34,
+ "curve": [
+  [
+   0.0,
+   12
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   0.0,
+   14
+  ],
+  [
+   1.06504225730896,
+   34
+  ]
+ ],
+ "n_candidates": 0,
+ "tested": [],
+ "leak": false,
+ "t_detect": null,
+ "symbolic_rounds": [
+  {
+   "t": 6.514721870422363,
+   "dur": 17.02207374572754,
+   "examples": 0,
+   "added": 0
+  },
+  {
+   "t": 28.543317794799805,
+   "dur": 17.02423620223999,
+   "examples": 0,
+   "added": 0
+  }
+ ],
+ "oracle_replay_s": 0.002507448196411133,
+ "oracle_total_s": 0.002512693405151367,
+ "full_budget": true
+}
