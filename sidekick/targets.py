@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def package_of(target):
-    return "realtargets" if target.startswith("rc_") else "bench"
+    return "realtargets" if target.startswith(("rc_", "ctl_")) else "bench"
 
 
 def module_name(target):

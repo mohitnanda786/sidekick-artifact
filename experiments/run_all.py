@@ -11,6 +11,9 @@ from sidekick.orchestrator import run  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if os.environ.get("SK_SUITE") == "real":
     BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "realtargets")) if f.startswith("rc_"))
+elif os.environ.get("SK_SUITE") == "controls":
+    BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "realtargets"))
+                   if f.startswith("ctl_") and f != "ctl_build.py")
 else:
     BENCH = sorted(f[:-3] for f in os.listdir(os.path.join(ROOT, "bench"))
                    if f[0] in "vs" and f[1].isdigit())
