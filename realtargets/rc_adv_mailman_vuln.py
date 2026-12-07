@@ -15,7 +15,7 @@ class HTTPUnauthorized(Exception):
     def __init__(self, *a, **k):
         super().__init__(*a)
 class _WS:
-    admin_user = os.environ.get("RC_MAILMAN_USER", "restadmin")
+    admin_user = "restadmin"   # public: the documented default REST user (PREREGISTRATION.md)
     admin_pass = os.environ.get("RC_MAILMAN_PASS", "Qe7vB2nW9xKp")
 class config:
     webservice = _WS

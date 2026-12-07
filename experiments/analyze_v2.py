@@ -28,7 +28,8 @@ def main():
             continue
         seed = sum(map(ord, target + run))
         try:
-            if not os.path.exists(os.path.join(d, "analysis_v2.json")):
+            tag = os.environ.get("SK_V2_TAG", "_v21")
+            if not os.path.exists(os.path.join(d, f"analysis{tag}.json")):
                 r = analyse2(d, seed=seed)
                 print("v2", target, run, r["n_candidates"], r["leak"], flush=True)
             if do_v1 and not os.path.exists(os.path.join(d, "analysis.json")):

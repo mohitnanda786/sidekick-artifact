@@ -6,10 +6,12 @@ Stage 1 (replay, separate process: `python -m sidekick.oracle2 replay RUN_DIR SE
   Alternative secrets: 2 random same-shape secrets (as in v1) plus secrets derived from
   each input (each string field as the secret, and a near miss of it). A candidate is an
   (input, alternative secret) with the same output as the real secret but a different cost.
-Stage 2 (timing, this process, UNMODIFIED code): two batches of interleaved measurements of
-  the real-secret instance vs the alternative-secret instance; in batch 2 the two instances
-  are created in the opposite order. Confirmed if both batches give p < alpha/k with the
-  same sign.
+Stage 2 (timing, this process, UNMODIFIED code): N_BATCHES (4) batches of interleaved
+  measurements of the real-secret vs the alternative-secret instance, alternating which instance
+  is created first; every fresh instance is warmed up once. Confirmed if all batches give
+  p < alpha/(k * attempts) with one sign. Secret length is public: derived secrets keep the
+  real secret's length. Each candidate records line cost and modelled comparison cost separately
+  ("type": comparison or path). See PREREGISTRATION.md.
 """
 import json
 import os
@@ -33,6 +35,18 @@ def _env_ok(s):
         return True
     except (UnicodeError, ValueError):
         return False
+
+
+NO_COST = os.environ.get("SK_V2_NO_COST") == "1"        # ablation: no modelled comparison cost
+NO_DERIVED = os.environ.get("SK_V2_NO_DERIVED") == "1"  # ablation: random alternative secrets only
+NO_I2S = os.environ.get("SK_V2_NO_I2S") == "1"          # ablation: no input-to-state variants
+
+
+def _warm(mod):
+    try:
+        mod.entry(*([""] * len(mod.FIELDS)))
+    except Exception:  # noqa: BLE001
+        pass
 
 
 REPS_PER_PATH = 4
@@ -69,6 +83,7 @@ def _replay(run_dir, seed, expand=True):
                 mod = importlib.util.module_from_spec(spec)
                 mod.__file__ = module_path(target)
                 costmodel.exec_rewritten(mod, module_path(target))
+                _warm(mod)   # first-call setup work must not count as a secret-dependent cost
             finally:
                 for k, v in old.items():
                     if v is None:
@@ -84,10 +99,13 @@ def _replay(run_dir, seed, expand=True):
                 return b
         return 4096
 
+    last = {}
+
     def run(mod, args):
         e0 = costmodel.EXTRA[0]
         out, arcs, cost, sig = trace(mod, args)
-        extra = costmodel.EXTRA[0] - e0
+        extra = 0 if NO_COST else costmodel.EXTRA[0] - e0
+        last["line"], last["cmp"] = cost, extra
         # inputs on the same line path can differ in modelled comparison cost: keep them apart
         return out, arcs, cost + extra, (sig, bucket(extra))
 
@@ -112,7 +130,9 @@ def _replay(run_dir, seed, expand=True):
                 continue
             for f in args:
                 if isinstance(f, str) and f and f != val:
-                    for s in (f, near_miss(f)):
+                    # secret length is public: derived secrets keep the real secret's length
+                    g = (f + "\x01" * len(val))[:len(val)]
+                    for s in (g, near_miss(g)):
                         if s and s != val and _env_ok(s):
                             envs.append(dict(real_env, **{var: s}))
         return envs
@@ -122,7 +142,10 @@ def _replay(run_dir, seed, expand=True):
     def consider(t, name, args, out, cost, source):
         nonlocal n_alt_tried
         outs = []
-        for kind, envs in (("random", rand_envs), ("derived", derived_envs(args))):
+        run(real, args)
+        line_r, cmp_r = last["line"], last["cmp"]
+        groups = [("random", rand_envs)] + ([] if NO_DERIVED else [("derived", derived_envs(args))])
+        for kind, envs in groups:
             for env in envs:
                 n_alt_tried += 1
                 out2, _, cost2, _ = run(inst(env), args)
@@ -130,7 +153,10 @@ def _replay(run_dir, seed, expand=True):
                 if out2 == out and cost2 != cost:
                     candidates.append({"t": max(t, 0.0), "input": name, "args": args,
                                        "alt_env": env, "alt_kind": kind, "cost": cost,
-                                       "cost_alt": cost2, "output": out, "source": source})
+                                       "cost_alt": cost2, "output": out, "source": source,
+                                       "line_cost": line_r, "line_cost_alt": last["line"],
+                                       "cmp_cost": cmp_r, "cmp_cost_alt": last["cmp"],
+                                       "type": "comparison" if cmp_r != last["cmp"] else "path"})
                     return outs
         return outs
 
@@ -172,7 +198,7 @@ def _replay(run_dir, seed, expand=True):
         return uniq[:16]
 
     rep_list = [r for g in reps.values() for r in g]
-    for t, name, args, out, cost in rep_list:
+    for t, name, args, out, cost in ([] if NO_I2S else rep_list):
         for i, v in i2s_variants(args):
             o, _, c, _ = run(real, v)
             consider(t, name + f"~i2s{i}", v, o, c, "input-to-state")
@@ -222,6 +248,8 @@ def confirm_swapped(target, real_env, alt_env, args, k, rng, schedule=(N_PER_CLA
                 a, b = instance(target, real_env), instance(target, alt_env)
             else:
                 b, a = instance(target, alt_env), instance(target, real_env)
+            _warm(a)
+            _warm(b)
             sa, sb = measure(safe_call(a), safe_call(b), args, n, rng)
             res.append(welch(sa, sb))
             call_ns = float((sa[:, 1] - sa[:, 0]).mean())
@@ -232,7 +260,8 @@ def confirm_swapped(target, real_env, alt_env, args, k, rng, schedule=(N_PER_CLA
     return ok, attempts
 
 
-def analyse2(run_dir, seed=0, do_timing=True, tag="_v2"):
+def analyse2(run_dir, seed=0, do_timing=True, tag=None):
+    tag = tag or os.environ.get("SK_V2_TAG", "_v21")
     t0 = time.time()
     tmp = os.path.join(run_dir, f"replay{tag}.json")
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
