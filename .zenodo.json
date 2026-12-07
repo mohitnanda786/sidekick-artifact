@@ -1,0 +1,11 @@
+{
+  "title": "SideKick artifact: secret-differential timing-leak detection for Python authentication code",
+  "upload_type": "software",
+  "description": "Prototype, frozen analysis plan (PREREGISTRATION.md), harness generators and harnesses, control suite, baseline outputs and per-run results for the paper \"Secret-differential detection of timing leaks in Python authentication code: a tool and an evaluation under a frozen analysis plan\".",
+  "creators": [
+    {"name": "Nanda, Mohit", "affiliation": "School of Computing and Information Systems, The University of Melbourne"}
+  ],
+  "license": "MIT",
+  "keywords": ["timing side channel", "CWE-208", "Python", "differential testing", "fuzzing", "software security"],
+  "access_right": "open"
+}
