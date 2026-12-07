@@ -26,6 +26,20 @@ from sidekick.oracle import (ALPHA, MAX_CANDIDATES, N_PER_CLASS, alt_secret, ins
 from sidekick.targets import ROOT, module_name, module_path, trace_packages
 
 
+def _site_aligned(a, b):
+    """v2.2 (exploratory, not pre-registered): 'comparison' only if the SAME comparison site, at the
+    same occurrence index, is executed under both secrets and does different modelled work."""
+    from collections import defaultdict
+    def index(seq):
+        seen, out = defaultdict(int), {}
+        for site, c in seq:
+            out[(site, seen[site])] = c
+            seen[site] += 1
+        return out
+    ia, ib = index(a), index(b)
+    return "comparison" if any(ia[k] != ib[k] for k in ia.keys() & ib.keys()) else "path"
+
+
 def _env_ok(s):
     """Derived secrets are passed through the environment: skip values it cannot hold."""
     if "\x00" in s:
@@ -103,7 +117,9 @@ def _replay(run_dir, seed, expand=True):
 
     def run(mod, args):
         e0 = costmodel.EXTRA[0]
+        costmodel.SITES.clear()
         out, arcs, cost, sig = trace(mod, args)
+        last["sites"] = list(costmodel.SITES)
         extra = 0 if NO_COST else costmodel.EXTRA[0] - e0
         last["line"], last["cmp"] = cost, extra
         # inputs on the same line path can differ in modelled comparison cost: keep them apart
@@ -143,7 +159,7 @@ def _replay(run_dir, seed, expand=True):
         nonlocal n_alt_tried
         outs = []
         run(real, args)
-        line_r, cmp_r = last["line"], last["cmp"]
+        line_r, cmp_r, sites_r = last["line"], last["cmp"], last["sites"]
         groups = [("random", rand_envs)] + ([] if NO_DERIVED else [("derived", derived_envs(args))])
         for kind, envs in groups:
             for env in envs:
@@ -156,7 +172,8 @@ def _replay(run_dir, seed, expand=True):
                                        "cost_alt": cost2, "output": out, "source": source,
                                        "line_cost": line_r, "line_cost_alt": last["line"],
                                        "cmp_cost": cmp_r, "cmp_cost_alt": last["cmp"],
-                                       "type": "comparison" if cmp_r != last["cmp"] else "path"})
+                                       "type": "comparison" if cmp_r != last["cmp"] else "path",
+                                       "type_v22": _site_aligned(sites_r, last["sites"])})
                     return outs
         return outs
 

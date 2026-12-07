@@ -25,6 +25,7 @@ import operator
 import sys
 
 EXTRA = [0]
+SITES = []        # (site, occurrence-free) modelled cost per executed comparison, for site-aligned typing (v2.2)
 LOG = []          # comparison operands seen during a replay (input-to-state guidance)
 LOG_MAX = 256
 _OPS = {ast.Eq: "eq", ast.NotEq: "ne", ast.In: "in", ast.NotIn: "notin"}
@@ -67,7 +68,8 @@ def _log(a, b):
             _log(x, y)
 
 
-def sk_cmp(op, a, b):
+def sk_cmp(op, a, b, site=None):
+    e0 = EXTRA[0]
     if op in ("eq", "ne"):
         _log(a, b)
         EXTRA[0] += _eqcost(a, b)
@@ -77,22 +79,28 @@ def sk_cmp(op, a, b):
             EXTRA[0] += _eqcost(a, e)
             if type(e) is type(a) and e == a:
                 break
+    if len(SITES) < 100000:
+        SITES.append((site, EXTRA[0] - e0))
     return _FN[op](a, b)
 
 
 class _Rewrite(ast.NodeTransformer):
+    def __init__(self, filename=""):
+        self.filename = filename
+
     def visit_Compare(self, node):
         self.generic_visit(node)
         if len(node.ops) != 1 or type(node.ops[0]) not in _OPS:
             return node
+        site = f"{self.filename}:{node.lineno}:{node.col_offset}"
         call = ast.Call(func=ast.Name(id="__sk_cmp__", ctx=ast.Load()),
-                        args=[ast.Constant(_OPS[type(node.ops[0])]), node.left, node.comparators[0]],
+                        args=[ast.Constant(_OPS[type(node.ops[0])]), node.left, node.comparators[0], ast.Constant(site)],
                         keywords=[])
         return ast.copy_location(call, node)
 
 
 def rewrite_source(src, filename):
-    tree = _Rewrite().visit(ast.parse(src, filename))
+    tree = _Rewrite(filename).visit(ast.parse(src, filename))
     ast.fix_missing_locations(tree)
     return compile(tree, filename, "exec")
 
