@@ -36,8 +36,22 @@ def _site_aligned(a, b):
             out[(site, seen[site])] = c
             seen[site] += 1
         return out
-    ia, ib = index(a), index(b)
+    ia, ib = index([(x[0], x[1]) for x in a]), index([(x[0], x[1]) for x in b])
     return "comparison" if any(ia[k] != ib[k] for k in ia.keys() & ib.keys()) else "path"
+
+
+def _tainted_sites(a, b):
+    """Taint baseline: comparison sites (same site, same occurrence, both runs) whose operand values
+    differ between the two secrets on the same public input, i.e. a secret-dependent operand."""
+    from collections import defaultdict
+    def index(seq):
+        seen, out = defaultdict(int), {}
+        for site, _, fa, fb in seq:
+            out[(site, seen[site])] = (fa, fb)
+            seen[site] += 1
+        return out
+    ia, ib = index(a), index(b)
+    return {k[0] for k in ia.keys() & ib.keys() if ia[k] != ib[k]}
 
 
 def _env_ok(s):
@@ -154,6 +168,7 @@ def _replay(run_dir, seed, expand=True):
         return envs
 
     candidates, n_alt_tried = [], 0
+    taint = {}   # site -> first input name where a secret-dependent operand was seen
 
     def consider(t, name, args, out, cost, source):
         nonlocal n_alt_tried
@@ -166,6 +181,8 @@ def _replay(run_dir, seed, expand=True):
                 n_alt_tried += 1
                 out2, _, cost2, _ = run(inst(env), args)
                 outs.append(out2)
+                for st in _tainted_sites(sites_r, last["sites"]):
+                    taint.setdefault(st, name)
                 if out2 == out and cost2 != cost:
                     candidates.append({"t": max(t, 0.0), "input": name, "args": args,
                                        "alt_env": env, "alt_kind": kind, "cost": cost,
@@ -242,7 +259,7 @@ def _replay(run_dir, seed, expand=True):
         frontier[:MAX_CANDIDATES // 2] + frontier[-(MAX_CANDIDATES // 2):])
     return {"meta": meta, "curve": curve, "final_arcs": len(covered), "corpus_size": len(items),
             "n_candidates": len(candidates), "n_derived_candidates": sum(c["alt_kind"] == "derived" for c in candidates),
-            "n_alt_tried": n_alt_tried, "tested": tested}
+            "n_alt_tried": n_alt_tried, "tested": tested, "taint_sites": taint}
 
 
 # ---------------------------------------------------------------- stage 2: timing (unmodified code)

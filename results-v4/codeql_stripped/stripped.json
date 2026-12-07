@@ -1,0 +1,721 @@
+{
+ "ctl_ct_api_keys_any": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bcrypt": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bearer_prefix_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_bytes_compare_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_compare_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_dict_lookup": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_django_ctc": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_double_hmac": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "ctl_ct_hmac_webhook": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_len_then_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_lower_both_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_pbkdf2_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_secrets_compare": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_set_membership": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_ct_sha256_eq": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "hashlib.sha256(t.encode('utf-8', 'replace')).digest() == hashlib.sha256(SECRET.encode()).digest()"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "ctl_ct_sha256_hex_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_split_basic_digest": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_user_dummy_hash": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_xor_bytes": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_ct_xor_loop": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "ctl_lk_eq": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "t == SECRET"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_in_list": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_loop_early_exit": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "x != y"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_lower_eq": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "t.lower() == SECRET.lower()"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_startswith": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 2,
+   "rules": [
+    "t[:8] == SECRET[:8]",
+    "t == SECRET"
+   ]
+  },
+  "codeql": {
+   "n": 4,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "ctl_lk_user_enum": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_anymail_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_anymail_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_baipw_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_baipw_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == configured_password"
+   ]
+  },
+  "codeql": {
+   "n": 5,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_jose_fixed": {
+  "dropped_lines": 2,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_jose_vuln": {
+  "dropped_lines": 2,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "sig == self.sign(msg)"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-against-hash"
+   ]
+  }
+ },
+ "rc_adv_lightrag_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_lightrag_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "stored_password == plain_password"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_mailman_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_mailman_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == config.webservice.admin_pass"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_octoprint_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_octoprint_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "apikey == settings().get(['api', 'key'])"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_openwebui_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_openwebui_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_richie_fixed": {
+  "dropped_lines": 2,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_richie_vuln": {
+  "dropped_lines": 2,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "authorization_header == get_signature(message, secret)"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-against-hash",
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_vllm_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_vllm_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_adv_wagtail_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_adv_wagtail_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "data != self.restriction.password"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_ho_gradio_analytics_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_analytics_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_login_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_gradio_login_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "app.auth[username] == password"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_ho_vantage6_fixed": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_ho_vantage6_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_aiohttp_basicauth_patched": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_aiohttp_basicauth_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == self.password"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_new_flask_basicauth_patched": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 0,
+   "rules": []
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_flask_basicauth_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 1,
+   "rules": [
+    "password == correct_password"
+   ]
+  },
+  "codeql": {
+   "n": 2,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ },
+ "rc_new_oidc_provider_patched": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 2,
+   "rules": [
+    "self.code.client == self.client",
+    "new_code_challenge == self.code.code_challenge"
+   ]
+  },
+  "codeql": {
+   "n": 0,
+   "rules": []
+  }
+ },
+ "rc_new_oidc_provider_vuln": {
+  "dropped_lines": 1,
+  "screen": {
+   "n": 3,
+   "rules": [
+    "self.client.client_secret == self.params['client_secret']",
+    "self.code.client == self.client",
+    "new_code_challenge == self.code.code_challenge"
+   ]
+  },
+  "codeql": {
+   "n": 1,
+   "rules": [
+    "py/possible-timing-attack-sensitive-info"
+   ]
+  }
+ }
+}

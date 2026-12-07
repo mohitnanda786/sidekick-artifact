@@ -1,0 +1,26 @@
+⛔️ Error on line 7 in doc.py
+PY005: Observable Timing Discrepancy
+Comparing digests with the '==' operator is vulnerable to timing attacks.
+  6 digest = hmac.digest(key, password, digest="sha224")                        
+❱ 7 print(digest == received_digest)                                            
+  8                                                                             
+Suggested fix: Use the 'hmac.compare_digest' function instead of the '==' 
+operator to reduce the vulnerability to timing attacks.
+  6 digest = hmac.digest(key, password, digest="sha224")                        
+❱ 7 print(hmac.compare_digest(digest, received_digest))                         
+  8                                                                             
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━┓
+┃ Files analyzed         ┃   1 ┃ Lines analyzed       ┃  7 ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━╋━━━━━╋━━━━━━━━━━━━━━━━━━━━━━╋━━━━┫
+┃ Errors                 ┃   1 ┃                      ┃    ┃
+┃ Warnings               ┃   0 ┃                      ┃    ┃
+┃ Notes                  ┃   0 ┃                      ┃    ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━┻━━━━━┻━━━━━━━━━━━━━━━━━━━━━━┻━━━━┛
+┏━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┳━━━━┓
+┃ Files analyzed         ┃   1 ┃ Lines analyzed       ┃  8 ┃
+┣━━━━━━━━━━━━━━━━━━━━━━━━╋━━━━━╋━━━━━━━━━━━━━━━━━━━━━━╋━━━━┫
+┃ Errors                 ┃   0 ┃                      ┃    ┃
+┃ Warnings               ┃   0 ┃                      ┃    ┃
+┃ Notes                  ┃   0 ┃                      ┃    ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━┻━━━━━┻━━━━━━━━━━━━━━━━━━━━━━┻━━━━┛

@@ -68,6 +68,19 @@ def _log(a, b):
             _log(x, y)
 
 
+_PLAIN = (str, bytes, int, float, bool, type(None))
+
+
+def _fp(v):
+    """Value fingerprint for differential taint: plain values (and flat tuples/lists of them) by value,
+    anything else by type only, so object identities and addresses never count as a difference."""
+    if isinstance(v, _PLAIN):
+        return hash(v)
+    if isinstance(v, (tuple, list)) and len(v) <= 64 and all(isinstance(x, _PLAIN) for x in v):
+        return hash(tuple(v))
+    return type(v).__name__
+
+
 def sk_cmp(op, a, b, site=None):
     e0 = EXTRA[0]
     if op in ("eq", "ne"):
@@ -80,7 +93,7 @@ def sk_cmp(op, a, b, site=None):
             if type(e) is type(a) and e == a:
                 break
     if len(SITES) < 100000:
-        SITES.append((site, EXTRA[0] - e0))
+        SITES.append((site, EXTRA[0] - e0, _fp(a), _fp(b)))
     return _FN[op](a, b)
 
 
